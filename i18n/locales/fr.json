@@ -1,0 +1,1473 @@
+{
+  "app.name": "Lexikongo — Dictionnaire Kikongo",
+  "app.tagline": "Kikongo · Français · Anglais · Phonétique",
+
+  "home.title": "Lexikongo — Dictionnaire Kikongo",
+  "home.description": "Dictionnaire Kikongo en ligne : mots, verbes, expressions, traductions en français et en anglais, avec prononciation et phonétique.",
+  "home.keywords": "lexikongo, dictionnaire kikongo, kikongo français, kikongo anglais, lexique kikongo, phonétique kikongo",
+
+  "layout.contact.phone": "Téléphone",
+  "layout.contact.email": "E-mail",
+
+  "nav.home": "Accueil",
+  "nav.verbs": "Verbes",
+  "nav.words": "Mots",
+  "nav.expressions": "Expressions",
+  "nav.login": "Connexion",
+  "nav.logout": "Déconnexion",
+  "nav.profile": "Mon profil",
+  "nav.dashboard": "Tableau de bord",
+  "nav.contributor": "Espace contributeur",
+  "nav.admin": "Administration",
+  "nav.profileTitle": "Voir mon profil",
+  "nav.connectedAs": "Connecté en tant que",
+  "nav.openMenu": "Ouvrir le menu",
+  "nav.closeMenu": "Fermer le menu",
+  "nav.contribute": "Contribuer",
+
+  "verbs.index.title": "Verbes en kikongo",
+  "verbs.index.description": "Liste des verbes kikongo avec leur traduction en français, en anglais et la phonétique.",
+  "verbs.index.keywords": "verbes kikongo, conjugaison kikongo, dictionnaire de verbes",
+
+  "verbs.detail.title": "Verbe kikongo : {verb}",
+  "verbs.detail.description": "Définition, exemples et traductions du verbe kikongo « {verb} » en français et en anglais.",
+  "verbs.detail.keywords": "verbe kikongo {verb}, dictionnaire kikongo, conjugaison kikongo",
+
+  "words.index.title": "Mots en kikongo",
+  "words.index.description": "Lexique kikongo : mots, sens, traductions en français et en anglais, et phonétique.",
+  "words.index.keywords": "mots kikongo, vocabulaire kikongo, lexique kikongo",
+
+  "words.detail.title": "Mot kikongo : {word}",
+  "words.detail.description": "Définition et traductions du mot kikongo « {word} » en français et en anglais.",
+  "words.detail.keywords": "mot kikongo {word}, dictionnaire kikongo, vocabulaire kikongo",
+  "words": {
+  "cards": {
+    "titleSuffix": "– vue cartes",
+    "viewTable": "Vue tableau",
+    "viewTableAria": "Afficher les mots sous forme de tableau",
+    "viewDetails": "Voir la fiche",
+    "viewCards": "Vue cartes",
+     "bottomCtaTitle": "Vous ne trouvez pas un mot dans le lexique ?",
+    "bottomCtaText": "Lexikongo est un dictionnaire vivant. Proposez de nouveaux mots, expressions ou verbes pour enrichir la langue Kikongo en ligne."
+  },
+   "page": {
+      "eyebrow": "Lexikongo · Liste des mots en kikongo",
+      "title": "Découvrir les mots en Kikongo",
+      "subtitle": "Parcourez le lexique des mots en Kikongo avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais. Construit et enrichi par la communauté.",
+      "primaryCta": "Commencer une recherche",
+      "secondaryCta": "Contribuer au dictionnaire",
+      "metaLanguages": "Kikongo · Français · Anglais · Phonétique"
+    },
+     "meta": {
+    "title": "Liste des mots en Kikongo – Lexikongo",
+    "description": "Découvrez la liste des mots en Kikongo avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais."
+  }
+}
+
+,
+  "expressions.index.title": "Expressions en kikongo",
+  "expressions.index.description": "Expressions idiomatiques et phrases utiles en kikongo avec traduction en français et en anglais.",
+  "expressions.index.keywords": "expressions kikongo, phrases kikongo, conversation kikongo",
+
+  "login.title": "Connexion",
+  "login.description": "Connectez-vous pour gérer votre profil et contribuer au dictionnaire.",
+  "register.title": "Inscription",
+  "register.description": "Créez un compte pour contribuer au dictionnaire Lexikongo.",
+  "profile.title": "Mon profil",
+  "profile.description": "Consultez et mettez à jour les informations de votre compte Lexikongo.",
+
+  "home": {
+    "hero": {
+      "badge": "Dictionnaire Kikongo · FR · EN",
+      "subtitle": "Dictionnaire Kikongo · Français · Anglais avec phonétique. Une base vivante pour apprendre, explorer et contribuer au patrimoine linguistique kikongo.",
+      "ctaWords": "Explorer les mots",
+      "ctaVerbs": "Découvrir les verbes",
+      "hintPrefix": "Vous pouvez aussi parcourir",
+      "hintExpressions": "les expressions",
+      "hintSeparator": "ou consulter",
+      "hintDoc": "la documentation contributeur",
+       "sideAria": "Accès rapide et informations complémentaires"
+    },
+    "cards": {
+      "contribute": {
+        "title": "Contribuer au lexique",
+        "body": "Ajoutez de nouveaux mots, verbes ou expressions et aidez la communauté à enrichir la base.",
+        "link": "Accéder à l’espace contributeur"
+      },
+      "login": {
+        "title": "Se connecter",
+        "body": "Retrouvez votre tableau de bord, vos propositions et votre activité.",
+        "link": "Se connecter"
+      },
+      "account": {
+        "adminTitle": "Espace administrateur",
+        "adminBody": "Accédez aux outils de modération et de gestion du dictionnaire (mots, verbes, utilisateurs…).",
+        "adminCta": "Ouvrir le tableau de bord admin"
+      }
+    },
+    "seo": {
+      "title": "Lexikongo — Dictionnaire Kikongo · Français · Anglais",
+      "description": "Lexikongo est un dictionnaire en ligne Kikongo · Français · Anglais avec phonétique. Explorez les mots, verbes et expressions du Kikongo et contribuez à la préservation de la langue.",
+      "ogTitle": "Lexikongo — Dictionnaire Kikongo en ligne",
+      "ogDescription": "Une ressource moderne pour découvrir, pratiquer et transmettre la langue kikongo : mots, verbes, expressions et phonétique."
+    },
+      "lastExpressions": {
+    "loading": "Chargement des dernières contributions…",
+    "error": "Impossible de récupérer les dernières contributions.",
+    "total": "{total} nouvelles expressions",
+    "details": "dont {words} mots et {verbs} verbes !"
+  }
+    
+  }
+  ,
+  "common.langLine": "Kikongo · Français · Anglais · Phonétique"
+,
+"layout.header.logoAlt": "Site logo"
+,
+  "words.list.title": "Liste des mots",
+  "words.list.subtitle": "Explorez les mots en kikongo, avec leur pluriel, leur phonétique et leurs traductions en français et en anglais.",
+  "words.list.count": "{n} mot en base | {n} mots en base",
+  "words.list.searchLabel": "Rechercher un mot",
+  "words.list.searchPlaceholder": "Mot, pluriel, traduction FR ou EN…",
+  "words.list.viewCards": "Vue cartes",
+  "words.list.viewCardsAria": "Afficher les mots sous forme de cartes",
+  "words.list.loading": "Chargement des mots…",
+  "words.list.empty": "Aucun mot trouvé pour le moment.",
+  "words.list.caption": "Chaque ligne présente un mot en kikongo au singulier, au pluriel, sa transcription phonétique, ainsi que ses traductions en français et en anglais.",
+  "words.list.column.singular": "Mot",
+  "words.list.column.plural": "Pluriel",
+  "words.list.column.phonetic": "Phonétique",
+  "words.list.column.fr": "Français",
+  "words.list.column.en": "Anglais",
+  "words.list.rowAria": "Voir la fiche du mot {word}",
+  "words.cards.titleSuffix": "– vue cartes",
+"words.cards.viewTable": "Vue tableau",
+"words.cards.viewCards": "Vue carte",
+
+"words.cards.viewTableAria": "Afficher les mots sous forme de tableau",
+ "verbs.list.title": "Liste des verbes",
+  "verbs.list.subtitle.prefix": "Explorez les verbes en kikongo, avec la particule",
+  "verbs.list.subtitle.suffix": "de l’infinitif, leur phonétique et leurs traductions en français et en anglais.",
+  "verbs.list.count": "{n} verbe en base | {n} verbes en base",
+  "verbs.list.searchLabel": "Rechercher un verbe",
+  "verbs.list.searchPlaceholder": "Verbe, traduction FR ou EN…",
+  "verbs.list.viewCards": "Vue cartes",
+  "verbs.list.viewCardsAria": "Afficher les verbes sous forme de cartes",
+  "verbs.list.loading": "Chargement des verbes…",
+  "verbs.list.empty": "Aucun verbe trouvé pour le moment.",
+  "verbs.list.caption": "Chaque ligne présente un verbe en kikongo à l’infinitif, sa transcription phonétique ainsi que ses traductions en français et en anglais.",
+  "verbs.list.column.verb": "Verbe",
+  "verbs.list.column.phonetic": "Phonétique",
+  "verbs.list.column.fr": "Français",
+  "verbs.list.column.en": "Anglais",
+  "verbs.list.rowAria": "Voir la fiche du verbe ku {verb}",
+  "verbs.cards.titleSuffix": "– vue cartes",
+"verbs.cards.viewTable": "Vue tableau",
+"verbs.cards.viewTableAria": "Afficher les verbes sous forme de tableau",
+"verbs.list.viewOneVerb": "Voir le verbe",
+
+"expressions.list.title": "Toutes les expressions",
+"expressions.list.subtitle": "Explorez d’un coup d’œil les mots et les verbes en kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+"expressions.list.count": "{n} expression affichée | {n} expressions affichées",
+
+"expressions.list.filterAll": "Tous",
+"expressions.list.filterWords": "Mots",
+"expressions.list.filterVerbs": "Verbes",
+
+"expressions.list.searchLabel": "Rechercher",
+"expressions.list.searchPlaceholder": "Mot, verbe, traduction FR ou EN…",
+
+"expressions.list.viewCards": "Vue cartes",
+"expressions.list.viewCardsAria": "Afficher les expressions sous forme de cartes",
+
+"expressions.list.loading": "Chargement des expressions…",
+"expressions.list.empty": "Aucune expression trouvée pour ces critères.",
+"expressions.list.caption": "Chaque ligne représente soit un mot, soit un verbe en kikongo, avec sa transcription phonétique et ses traductions en français et en anglais.",
+
+"expressions.list.column.type": "Type",
+"expressions.list.column.expression": "Expression",
+"expressions.list.column.phonetic": "Phonétique",
+"expressions.list.column.fr": "Français",
+"expressions.list.column.en": "Anglais",
+
+"expressions.list.badge.word": "Mot",
+"expressions.list.badge.verb": "Verbe",
+
+"expressions.list.rowAriaWord": "Voir la fiche du mot {word}",
+"expressions.list.rowAriaVerb": "Voir la fiche du verbe ku {verb}",
+"expressions.cards.viewDetails": "Voir la fiche",
+"expressions.cards.titleSuffix": "– vue cartes",
+"expressions.cards.subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+"expressions.cards.count": "{n} expression trouvée | {n} expressions trouvées",
+"expressions.cards.viewTable": "Vue tableau",
+"expressions.cards.viewTableAria": "Afficher les expressions sous forme de tableau",
+"expressions.cards.cta": "Voir la fiche",
+ "verbs": {
+    "page": {
+      "eyebrow": "Lexikongo . Liste des verbes en Kikongo",
+      "title": "Liste des verbes",
+      "subtitle": "Explorez les verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais. Idéal pour l’apprentissage, la révision et la préparation de supports pédagogiques.",
+      "ctaTitle": "Vous ne trouvez pas le verbe que vous cherchez ?",
+      "ctaText": "Contribuez à enrichir le lexique en proposant de nouveaux verbes en Kikongo, avec leurs traductions et exemples d’usage. Chaque contribution aide la communauté à mieux apprendre et transmettre la langue.",
+      "ctaButton": "Devenir contributeur"
+    },
+    "meta": {
+      "title": "Liste des verbes en Kikongo – Lexikongo",
+      "description": "Découvrez la liste des verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais. Outil idéal pour apprendre et enseigner la langue."
+    },  "cards": {
+    "titleSuffix": "– vue cartes",
+    "viewTable": "Vue tableau",
+    "viewTableAria": "Afficher les verbes sous forme de tableau",
+    "viewDetails": "Voir le verbe"
+  }
+ 
+  },
+  
+  "expressions": {
+    "page": {
+      "eyebrow": "Lexikongo · Liste des mots & verbes",
+      "title": "Liste des mots et verbes en Kikongo",
+      "subtitle": "Découvrez la liste des mots et des verbes en Kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+      "ctaSearch": "Commencer une recherche",
+      "ctaContribute": "Contribuer au dictionnaire",
+      "metaLanguages": "Kikongo · Français · Anglais · Phonétique",
+      "listTitle": "Toutes les expressions",
+      "listSubtitle": "Vue d’ensemble des mots et des verbes en Kikongo actuellement présents dans le dictionnaire Lexikongo.",
+      "bottomCtaTitle": "Vous ne trouvez pas l’expression que vous cherchez ?",
+      "bottomCtaText": "Contribuez à enrichir le lexique en ajoutant de nouveaux mots ou verbes en Kikongo, avec leurs traductions et exemples d’usage."
+    },
+    "meta": {
+      "title": "Liste des mots et verbes en Kikongo – Lexikongo",
+      "description": "Découvrez la liste complète des mots et verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais."
+    },
+     "cards": {
+      "titleSuffix": "– vue cartes",
+      "subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+      "count": "{count} expression affichée | {count} expressions affichées",
+      "viewTable": "Vue tableau",
+      "viewTableAria": "Afficher les expressions sous forme de tableau",
+      "cta": "Voir la fiche"
+    }
+  },
+   "details": {
+    "common": {
+      "loading": "Chargement de la fiche…",
+      "backToList": "Revenir à la liste des expressions",
+      "author": "Auteur",
+      "unknown": "Inconnu",
+      "createdAt": "Date de création",
+      "kikongoData": "Données en kikongo",
+      "phonetic": "Phonétique",
+      "translations": "Traductions",
+      "fr": "Français",
+      "en": "Anglais",
+      "translationHint": "Les traductions peuvent proposer plusieurs nuances de sens, séparées par des virgules.",
+      "backExpressions": "Voir la liste des mots & verbes",
+      "searchWords": "Rechercher des mots",
+      "searchVerbs": "Rechercher des verbes"
+    },
+    "word": {
+      "label": "Mot",
+      "subtitle": "Fiche détaillée d’un mot en kikongo avec sa phonétique, sa classe nominale et ses traductions.",
+      "singular": "Singulier",
+      "plural": "Pluriel",
+      "nominalClass": "Classe nominale",
+       "root": "Racine possible",
+    "numberVariability": {
+      "label": "Variabilité du nombre",
+      "singular_only": "Singulier uniquement",
+      "plural_only": "Pluriel uniquement",
+      "invariable": "Invariable",
+      "variable": "Variable",
+      "singularOnly": "Singulier uniquement",
+        "pluralOnly": "Pluriel uniquement"
+    },
+    "editCta": "Éditer ce mot"
+  
+    },
+    
+    "verb": {
+      "label": "Verbe",
+      "subtitle": "Fiche détaillée d’un verbe en kikongo avec sa phonétique, son radical verbal et ses traductions.",
+      "infinitive": "Infinitif",
+      "root": "Radical verbal",
+      "suffix": "Suffixe",
+      "editCta": "Éditer ce verbe"
+    }
+  },
+  "common.lang.fr": "Français",
+"common.lang.en": "Anglais",
+
+  "actionsBar": {
+    "global": {
+      "ariaLabel": "Actions rapides et raccourcis du dictionnaire"
+    },
+    "admin": {
+      "title": "Actions administrateur",
+      "ariaLabel": "Actions administrateur Lexikongo",
+      "addWord": "Ajouter un mot",
+      "addVerb": "Ajouter un verbe",
+      "addUser": "Ajouter un utilisateur"
+    },
+    "contrib": {
+      "title": "Actions contributeur",
+      "ariaLabel": "Actions contributeur Lexikongo",
+      "addWord": "Ajouter un mot",
+      "addVerb": "Ajouter un verbe",
+      "board": "Espace contributeur"
+    },
+    "shortcuts": {
+      "title": "Raccourcis de recherche et listes",
+      "ariaLabel": "Raccourcis de recherche et listes",
+      "searchWords": "Rechercher des mots",
+      "searchVerbs": "Rechercher des verbes",
+      "listWords": "Liste des mots",
+      "listVerbs": "Liste des verbes",
+      "listExpressions": "Liste de mots & verbes",
+      "contribute": "Contribuer sur Lexikongo"
+    },
+    "common": {
+      "backHome": "Retour à l'accueil"
+    }
+  },
+  "pageHero": {
+  "sideAria": "Accès rapide et informations complémentaires"
+},
+
+"auth": {
+  "login": {
+    "title": "Connexion",
+     "meta": {
+        "title": "Connexion · Lexikongo",
+        "description": "Connectez-vous à votre compte Lexikongo pour contribuer au dictionnaire kikongo, gérer vos ajouts et retrouver vos favoris."
+      },
+    "subtitle": "Connectez-vous pour accéder à votre espace Lexikongo.",
+    "identifierLabel": "Email ou nom d'utilisateur",
+    "identifierPlaceholder": "Entrez votre email ou nom d’utilisateur",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "Entrez votre mot de passe",
+    "submit": "Connexion",
+    "submitting": "Connexion…",
+    "registerLink": "Créer un compte",
+    "forgotLink": "Mot de passe oublié ?",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Cacher le mot de passe",
+    "showPasswordText": "Voir",
+    "hidePasswordText": "Cacher",
+    "error": {
+      "requiredFields": "Veuillez remplir tous les champs.",
+      "generic": "Échec de la connexion. Veuillez vérifier vos identifiants."
+    },
+     "kicker": "Lexikongo · Espace membre",
+      "pageTitle": "Connexion à votre compte Lexikongo",
+      "heroDescription": "Connectez-vous pour proposer des mots, verbes et expressions en kikongo, suivre vos contributions et retrouver vos favoris.",
+      "sideAria": "Formulaire de connexion et accès à votre espace Lexikongo",
+      "metaSecurity": "Votre adresse e-mail sert uniquement à la gestion de votre compte et à l’activation de votre profil Lexikongo.",
+      "sideTitle": "Retrouvez votre espace Lexikongo",
+      "sideBenefit1": "Poursuivez vos contributions au dictionnaire kikongo.",
+      "sideBenefit2": "Consultez l’historique de vos ajouts et modifications.",
+      "sideBenefit3": "Retrouvez plus rapidement vos entrées favorites."
+
+     
+  },
+   "register": {
+      "meta": {
+        "title": "Inscription · Lexikongo",
+        "description": "Créez un compte Lexikongo pour proposer des mots, verbes et expressions en Kikongo et suivre vos contributions."
+      },
+      "pageTitle": "Créer un compte",
+      "intro": "Rejoignez la communauté Lexikongo pour contribuer au dictionnaire et retrouver vos favoris.",
+      "emailConfirmLabel": "Confirmation par e-mail",
+      "emailConfirmHint": "Après l’inscription, vous recevrez un e-mail contenant un lien de confirmation. Votre compte sera activé dès que vous aurez cliqué dessus.",
+      "title": "Inscription",
+      "subtitle": "Créez votre compte pour accéder à votre espace Lexikongo.",
+      "usernameLabel": "Nom d’utilisateur",
+      "usernamePlaceholder": "Choisissez un nom d’utilisateur",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "Entrez une adresse e-mail valide",
+      "passwordLabel": "Mot de passe",
+      "passwordPlaceholder": "Choisissez un mot de passe sécurisé",
+      "submit": "Créer mon compte",
+      "loginLink": "Déjà un compte ? Se connecter",
+      "success": "Inscription réussie ! Vérifiez votre boîte mail pour activer votre compte.",
+      "error": {
+        "requiredFields": "Veuillez remplir tous les champs obligatoires.",
+        "generic": "Une erreur est survenue pendant l’inscription. Veuillez réessayer."
+      }
+    }
+},
+
+  "profile": {
+    "eyebrow": "Espace membre · Profil",
+    "title": "Profil utilisateur",
+    "subtitle": "Gérez les informations de votre compte Lexikongo.",
+    "sideAria": "Résumé du compte, rôles et raccourcis du dictionnaire Lexikongo",
+    "fallbackName": "Utilisateur Lexikongo",
+    "actions": {
+      "expressions": "Explorer les mots & verbes",
+         "editProfile": "Modifier mon profil",
+      "deleteAccount": "Supprimer mon compte"
+    },
+    "meta": {
+      "title": "Profil utilisateur | Lexikongo",
+      "description": "Consultez et gérez les informations de votre compte Lexikongo (profil, rôles et sécurité).",
+      "ogTitle": "Profil utilisateur – Lexikongo",
+      "ogDescription": "Espace membre Lexikongo : profil, rôles et informations de compte."
+    },
+    "metaSecurity": "Vos informations personnelles restent privées et ne sont jamais partagées.",
+    "summary": {
+      "title": "Résumé du compte",
+      "username": "Nom d’utilisateur",
+      "email": "Adresse e-mail",
+      "emailUnknown": "Non renseignée",
+      "memberSince": "Membre depuis",
+      "roles": "Rôles",
+      "editProfile": "Modifier mon profil"
+    },
+    "memberSince": {
+      "unknown": "Date inconnue"
+    },
+    "section": {
+      "account": {
+        "title": "Informations du compte",
+        "subtitle": "Ces informations proviennent de votre compte Lexikongo actuel.",
+        "username": "Nom d’utilisateur",
+        "usernameHint": "Ce nom peut apparaître à côté de vos éventuelles contributions publiques.",
+        "email": "Adresse e-mail",
+        "emailUnknown": "Non renseignée",
+        "emailHint": "Nous l’utilisons uniquement pour la connexion et la sécurité de votre compte."
+      },
+      "roles": {
+        "title": "Rôles et permissions",
+        "subtitle": "Les rôles déterminent les actions que vous pouvez effectuer sur Lexikongo."
+      },
+      "security": {
+        "title": "Sécurité du compte",
+        "subtitle": "Protégez votre compte avec un mot de passe robuste et unique."
+      }
+    },
+    "roleLabels": {
+      "user": "Utilisateur",
+      "contributor": "Contributeur",
+      "admin": "Administrateur"
+    },
+    "roles": {
+      "user": {
+        "desc": "Peut consulter le dictionnaire et utiliser les outils de recherche."
+      },
+      "contributor": {
+        "desc": "Peut proposer de nouveaux mots, verbes et expressions en Kikongo."
+      },
+      "admin": {
+        "desc": "Peut gérer les utilisateurs, les contenus et la configuration du dictionnaire."
+      }
+    },
+    "delete": {
+      "title": "Supprimer mon compte",
+      "message": "Cette action est définitive. Votre compte Lexikongo et vos informations associées seront supprimés. Cette opération ne peut pas être annulée.",
+      "confirm": "Supprimer définitivement mon compte",
+      "cancel": "Annuler",
+      "success": "Votre compte a été supprimé avec succès.",
+      "error": "Une erreur est survenue lors de la suppression de votre compte. Veuillez réessayer."
+    }
+  },
+
+  "contrib": {
+    "dashboard": {
+      "hero": {
+        "eyebrow": "Espace membre · Contributeur",
+        "titleWithName": "Espace contributeur · {name}",
+        "description": "Proposez de nouveaux mots, verbes et expressions en kikongo et suivez vos contributions.",
+        "sideAria": "Raccourcis contributeur et actions rapides",
+        "meta": "Chaque contribution est relue avant publication afin de préserver la qualité du dictionnaire.",
+        "actionsAria": "Actions rapides Lexikongo (mode contributeur)",
+         "ctaWords": "Explorer les mots",
+      "ctaVerbs": "Explorer les verbes"
+      },
+      "actions": {
+        "title": "Contribuer au dictionnaire",
+        "intro": "Choisissez ce que vous souhaitez proposer ou améliorer sur Lexikongo.",
+        "words": {
+          "title": "Proposer un mot",
+          "text": "Ajoutez un nouveau mot en kikongo avec sa traduction et sa phonétique.",
+          "link": "Accéder aux mots"
+        },
+         "submissions": {
+        "title": "Gérer vos contributions",
+        "text": "Retrouvez tous les mots et verbes que vous avez proposés, pour les modifier ou les compléter.",
+        "link": "Voir vos contributions"
+      },
+        "verbs": {
+          "title": "Proposer un verbe",
+          "text": "Ajoutez un verbe ou proposez une meilleure conjugaison.",
+          "link": "Accéder aux verbes"
+        },
+        "expressions": {
+          "title": "Proposer une expression",
+          "text": "Partagez des expressions idiomatiques, proverbes ou tournures fréquentes.",
+          "link": "Accéder aux expressions"
+        },
+        "doc": {
+          "title": "Lire la documentation",
+          "text": "Découvrez comment structurer vos propositions et les bonnes pratiques.",
+          "link": "Voir la documentation"
+        }
+      },
+      "summary": {
+        "title": "Résumé de votre compte",
+        "intro": "Un rappel des informations principales liées à votre profil.",
+        "username": "Nom d’utilisateur",
+        "role": "Rôle",
+        "roleLabel": "Contributeur",
+        "memberSince": "Membre depuis",
+        "memberSinceUnknown": "Date inconnue",
+        "fallbackName": "Contributeur Lexikongo"
+      },
+      "seo": {
+        "title": "Espace contributeur – Lexikongo",
+        "description": "Proposez et suivez vos contributions dans le dictionnaire kikongo Lexikongo."
+      }
+    }
+ 
+
+
+}
+,
+
+  "admin": {
+    "verb": {
+      "add": {
+        "title": "Ajouter un verbe en kikongo",
+        "subtitle": "Ajoutez un nouveau verbe en kikongo avec sa phonétique et ses traductions en français et en anglais.",
+        "meta": "Admin · Ajout de verbe",
+        "legendKikongo": "Données en kikongo",
+        "legendTranslations": "Traductions",
+        "fields": {
+          "infinitive": "Infinitif",
+          "root": "Radical verbal",
+          "suffix": "Suffixe",
+          "phonetic": "Phonétique",
+          "translationFr": "Français",
+          "translationEn": "Anglais"
+        },
+        "placeholders": {
+          "infinitive": "longa, bala…",
+          "root": "Radical verbal",
+          "suffix": "-a, -ama…",
+          "phonetic": "[lónga]…",
+          "translationFr": "Sens FR séparés par des virgules…",
+          "translationEn": "EN meanings separated by commas…"
+        },
+        "actions": {
+          "submit": "Enregistrer le verbe",
+          "reset": "Réinitialiser le formulaire",
+          "saving": "Enregistrement…"
+        },
+        "messages": {
+          "success": "Verbe ajouté avec succès.",
+          "errorRequiredInfinitive": "L’infinitif du verbe est obligatoire.",
+          "errorGeneric": "Une erreur est survenue lors de l’ajout du verbe."
+        },
+        "seoTitle": "Admin · Ajouter un verbe en kikongo – Lexikongo",
+        "seoDescription": "Tableau de bord admin · ajout d’un verbe en kikongo (infinitif, phonétique, traductions)."
+      }
+    },
+      "common": {
+      "mustBeLoggedIn": "Vous devez être connecté en tant qu’administrateur pour accéder à cette page."
+    },
+    "editPendingWord": {
+      "eyebrow": "Espace admin · Mots en attente",
+      "title": "Éditer un mot proposé",
+      "subtitle": "Corrigez les informations d’un mot soumis par un contributeur avant de prendre une décision.",
+      "meta": {
+        "label": "Administration · Édition de mot en attente",
+        "title": "Admin · Éditer un mot proposé – Lexikongo",
+        "description": "Page d’administration pour éditer un mot en kikongo soumis par un contributeur (forme, classe nominale, phonétique, dérivations et traductions).",
+        "submittedAtLabel": "Soumis le"
+      },
+      "help": "Vous pouvez ajuster la forme en kikongo, la classe nominale, les liens de dérivation et les traductions avant validation ou rejet.",
+      "reviewNotice": "Les décisions d’approbation ou de rejet se feront depuis la page de gestion des soumissions en attente.",
+      "cardTitleFallback": "Mot en kikongo proposé",
+      "actions": {
+        "save": "Enregistrer les modifications",
+        "saving": "Enregistrement en cours…",
+        "reset": "Réinitialiser",
+        "delete": "Supprimer cette soumission",
+        "approve": "Approuver cette soumission",
+      "reject": "Rejeter cette soumission"
+      },
+      "confirmTitle": "Supprimer cette soumission ?",
+      "confirmDelete": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+      "deleted": "La soumission a été supprimée.",
+      "success": "Les modifications ont bien été enregistrées.",
+      "errors": {
+        "generic": "Erreur lors de la mise à jour de ce mot en attente.",
+        "requiredSingular": "Merci de renseigner au moins le singulier.",
+        "requiredClassId": "Merci d’indiquer la classe nominale.",
+        "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
+        "delete": "Erreur lors de la suppression de la soumission."
+      }
+    },
+      "managePendings": {
+      "eyebrow": "Espace admin · Soumissions",
+      "title": "Soumissions en attente",
+      "subtitle": "Visualisez et filtrez les mots et verbes proposés par les contributeurs.",
+      "meta": {
+        "label": "Administration · Soumissions en attente",
+        "title": "Admin · Soumissions en attente – Lexikongo",
+        "description": "Liste des soumissions de mots et verbes en kikongo en attente de modération (filtres, recherche, pagination).",
+        "submittedAtLabel": "Soumis le"
+      },
+      "help": "Filtrez par type (mot / verbe), statut et recherche, puis ouvrez la fiche d’édition admin pour décider du sort de chaque soumission.",
+      "reviewNotice": "Les actions d’approbation, de rejet ou de suppression se font depuis les pages d’édition détaillées.",
+      "loading": "Chargement des soumissions en attente…",
+      "empty": "Aucune soumission ne correspond à ces filtres.",
+          "successApproved": "Soumission approuvée et intégrée au dictionnaire.",
+    "successRejected": "Soumission marquée comme rejetée.",
+    "deleted": "La soumission a été supprimée.",
+    "confirmDeleteTitle": "Supprimer cette soumission ?",
+    "confirmDeleteMessage": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+    "unknownUser": "Contributeur inconnu",
+           "count": "{total} soumissions trouvées",
+    "countWords": "{totalWords} mot(s)",
+    "countVerbs": "{totalVerbs} verbe(s)",
+      "actions": {
+        "editWord": "Éditer le mot",
+        "editVerb": "Éditer le verbe",
+         "approve": "Approuver",
+      "reject": "Rejeter",
+      "delete": "Supprimer"
+      },
+      "search": {
+        "label": "Rechercher dans les soumissions",
+        "placeholder": "Recherchez par lemme, traduction ou contributeur…"
+      },
+      "pagination": {
+        "prev": "Précédent",
+        "next": "Suivant",
+        "info": "Page {page} / {pageCount}"
+      },
+      "error": {
+        "generic": "Impossible de récupérer les soumissions en attente pour le moment."
+      },
+       "errors": {
+      "generic": "Impossible de traiter cette soumission.",
+      "delete": "Impossible de supprimer cette soumission.",
+      "notPending": "Cette soumission n’est plus en statut « en attente »."
+    }
+   
+    },
+      "hero": {
+        "eyebrow": "Espace administrateur · Tableau de bord",
+        "title": "Tableau de bord Lexikongo",
+        "description": "Modérez les contributions, gérez le dictionnaire et pilotez l’activité de la communauté.",
+        "sideAria": "Résumé des accès administrateur et raccourcis vers les sections de gestion Lexikongo",
+        "ctaWords": "Gérer les mots",
+        "ctaVerbs": "Gérer les verbes",
+        "meta": "Tableau de bord administrateur Lexikongo",
+        "actionsAria": "Raccourcis vers les sections de gestion pour les administrateurs"
+      },
+       "dashboard": {
+      "hero": {
+        "eyebrow": "Espace administrateur · Tableau de bord",
+        "title": "Tableau de bord Lexikongo",
+        "description": "Modérez les contributions, gérez le dictionnaire et pilotez l’activité de la communauté.",
+        "sideAria": "Résumé des accès administrateur et raccourcis vers les sections de gestion Lexikongo",
+        "ctaWords": "Gérer les mots",
+        "ctaVerbs": "Gérer les verbes",
+        "meta": "Tableau de bord administrateur Lexikongo",
+        "actionsAria": "Raccourcis vers les sections de gestion pour les administrateurs"
+      },
+
+      "access": {
+        "title": "Accès rapides",
+        "intro": "Choisissez une section pour gérer les contenus et les comptes.",
+        "words": {
+          "title": "Mots du dictionnaire",
+          "text": "Consulter, rechercher et modifier les entrées de mots en kikongo.",
+          "link": "Ouvrir la gestion des mots"
+        },
+        "verbs": {
+          "title": "Verbes du dictionnaire",
+          "text": "Consulter, rechercher et modifier les verbes en kikongo.",
+          "link": "Ouvrir la gestion des verbes"
+        },
+        "users": {
+          "title": "Utilisateurs",
+          "text": "Gérer les comptes, rôles et accès des utilisateurs.",
+          "link": "Ouvrir la gestion des utilisateurs"
+        },
+        "submissions": {
+          "title": "Soumissions contributeurs",
+          "text": "Parcourir, filtrer et modérer les soumissions de mots et de verbes.",
+          "link": "Ouvrir la gestion des soumissions"
+        }
+      },
+
+      "stats": {
+        "title": "Statistiques rapides",
+        "intro": "Un aperçu des chiffres-clés du dictionnaire et de la communauté.",
+        "usersLabel": "Comptes utilisateurs",
+        "usersHint": "Nombre total d’utilisateurs inscrits sur Lexikongo.",
+        "wordsLabel": "Mots publiés",
+        "wordsHint": "Nombre total d’entrées de mots actuellement en ligne.",
+        "verbsLabel": "Verbes publiés",
+        "verbsHint": "Nombre total de verbes actuellement en ligne."
+      },
+
+      "session": {
+        "text": "Connecté en tant qu’administrateur.",
+        "logout": "Se déconnecter"
+      },
+
+      "seo": {
+        "title": "Tableau de bord administrateur · Lexikongo",
+        "description": "Accédez au tableau de bord administrateur Lexikongo pour modérer les soumissions, gérer les mots, verbes et comptes utilisateurs."
+      }
+    }
+  
+  },
+  
+"contributor": {
+  "addVerb": {
+    "eyebrow": "Espace contributeur · Verbes",
+    "title": "Proposer un verbe en kikongo",
+    "cardTitleFallback": "Proposition de verbe en kikongo",
+    "subtitle": "Proposez un verbe en kikongo avec son radical verbal, sa phonétique et ses traductions.",
+    
+    "meta": {
+      "label": "Contributeur · Ajout de verbe",
+      "title": "Contributeur · Proposer un verbe en kikongo – Lexikongo",
+      "description": "Soumettez un nouveau verbe en kikongo pour revue par l’équipe Lexikongo."
+    },
+   "helpRequired": "Les champs marqués d’une astérisque (*) sont obligatoires. Merci de donner au moins une traduction.",
+  "reviewNotice": "Votre proposition sera examinée par l’équipe Lexikongo avant une éventuelle publication dans le dictionnaire.",
+
+    "sections": {
+      "kikongo": "Forme en kikongo",
+      "translations": "Traductions",
+      "derived": "Verbe dérivé",
+      "derivedOptional": "optionnel"
+    },
+    "fields": {
+      "infinitive": "Infinitif (sans « ku »)",
+      "root": "Radical verbal",
+      "suffix": "Suffixe",
+      "phonetic": "Phonétique",
+      "translationFr": "Traductions en français",
+      "translationEn": "Traductions en anglais",
+      "derivedVerb": "Ce verbe est dérivé d’un autre verbe",
+      "derivedFrom": "ID du verbe de base",
+    
+       "derivedVerbType": "Type de verbe dérivé"
+    },
+    "hints": {
+      "infinitive": "Écrivez l’infinitif sans « ku » (ex. longa, bala…).",
+      "root": "Indiquez le radical verbal (ex. long-, bal-…).",
+      "phonetic": "Vous pouvez utiliser des crochets et des accents pour préciser la prononciation.",
+      "translationFr": "Vous pouvez proposer plusieurs sens en français, séparés par des virgules.",
+      "translationEn": "Vous pouvez proposer plusieurs sens en anglais, séparés par des virgules.",
+      "derivedVerb": "Cochez si ce verbe est construit à partir d’un autre (dérivé morphologique).",
+      "derivedFrom": "ID interne du verbe de base, si vous le connaissez (sinon, laissez vide).",
+        "derivedVerbType": "Sélectionnez le type de dérivation (passive, causative, etc.), si vous le connaissez."
+    },
+    "actions": {
+      "saving": "Envoi de votre proposition…",
+      "submit": "Proposer ce verbe",
+      "reset": "Réinitialiser le formulaire"
+    },
+    "success": "Merci ! Votre verbe a été soumis et sera vérifié par un administrateur.",
+    "errors": {
+      "missingCore": "Merci de remplir au moins l’infinitif et le radical verbal.",
+      "missingUser": "Vous devez être connecté pour proposer un verbe.",
+      "missingTranslations": "Merci de proposer au moins une traduction (FR ou EN).",
+      "generic": "Erreur lors de l’envoi de votre proposition de verbe."
+    }
+  },
+    "errors": {
+      "mustBeLoggedIn": "Vous devez être connecté pour pouvoir proposer un contenu."
+    },
+    "addWord": {
+      "eyebrow": "Espace contributeur · Mots",
+      "title": "Proposer un mot en kikongo",
+      "cardTitleFallback": "Proposition de mot en kikongo",
+      "subtitle": "Proposez un mot en kikongo avec sa classe nominale, sa phonétique et ses traductions.",
+      "meta": {
+        "label": "Contributeur · Ajout de mot",
+        "title": "Contributeur · Proposer un mot en kikongo – Lexikongo",
+        "description": "Formulaire contributeur pour proposer un nouveau mot en kikongo avec classe nominale, phonétique et traductions françaises et anglaises."
+      },
+      "helpRequired": "Les champs marqués d’une astérisque (*) sont obligatoires. Merci de donner au moins une traduction.",
+      "reviewNotice": "Votre proposition sera examinée par l’équipe Lexikongo avant une éventuelle publication dans le dictionnaire.",
+      
+      "placeholders": {
+        "singular": "Muana, Kikuku…",
+        "plural": "Bakento, Bikoba…",
+        "classId": "Choisissez une classe nominale…",
+        "phonetic": "[mùnkéntò]…",
+        "translationFr": "Sens FR séparés par des virgules…",
+        "translationEn": "EN meanings separated by commas…",
+         "baseWordSearch": "Rechercher un mot de base…",
+  "baseVerbSearch": "Rechercher un verbe de base…"
+      },
+      "hints": {
+        "singular": "Le mot au singulier, tel qu’il est utilisé en kikongo (forme de base).",
+        "plural": "Indiquez le pluriel si vous le connaissez. Sinon, vous pouvez laisser ce champ vide.",
+        "classId": "Sélectionnez une classe nominale.",
+        "numberVariability": "Optionnel : précisez si le mot ne s’emploie qu’au singulier, au pluriel, ou s’il est invariable.",
+    
+        "translationFr": "Vous pouvez proposer plusieurs sens en français, séparés par des virgules ou sur plusieurs lignes.",
+        "translationEn": "Vous pouvez proposer plusieurs sens en anglais, séparés par des virgules ou sur plusieurs lignes.",
+          "phonetic": "Vous pouvez utiliser les crochets et les accents pour préciser la prononciation.",
+        "derivedWord": "Cochez si ce mot est construit à partir d’un autre mot ou d’un verbe (nom d’action, résultat, personne, etc.).",
+        "numberVariabilityShort": "Variable : Singulier/Pluriel différents (Mukento/Bankento). Invariable : mots qui ne changent pas (adverbes, conjonctions, etc.)."
+,
+         
+
+  "derivedFromVerb": "Recherchez le verbe de base dans le dictionnaire (infinitif en « ku… » ou traduction).",
+    "baseWordSearch": "Tapez quelques lettres du mot (kikongo, français ou anglais) puis choisissez le bon résultat.",
+  "baseVerbSearch": "Tapez quelques lettres du verbe (kikongo, français ou anglais) puis choisissez le bon résultat."
+
+
+  
+      },
+      "numberVariability": {
+        "default": "— Laisser par défaut —"
+      },
+      "actions": {
+        "submit": "Proposer ce mot",
+        "saving": "Envoi de votre proposition…",
+        "reset": "Réinitialiser le formulaire",
+        "viewSubmission": "Voir votre soumission"
+      },
+      "errors": {
+        "requiredSingular": "Merci de remplir au moins le singulier du mot en kikongo.",
+        "requiredClassId": "Merci d’indiquer la classe nominale (au minimum une estimation).",
+        "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
+        "generic": "Erreur lors de l’envoi de votre proposition de mot. Merci de réessayer plus tard."
+      },
+      "success": "Merci ! Votre mot a été soumis et sera vérifié par un administrateur avant publication éventuelle.",
+      "sections": {
+        "kikongo": "Forme en kikongo",
+        "translations": "Traductions",
+        "derived": "Mot dérivé",
+        "derivedOptional": "optionnel"
+      },
+       "fields": {
+    
+   "derivedWord": "Ce mot est dérivé d’un autre mot ou d’un verbe",
+  "derivedFromWord": "Mot de base dans le dictionnaire",
+  "derivedFromVerb": "Verbe de base (option avancée)"
+      },
+      
+      "details": {
+  "word": {
+    "nominalClass": "Classe nominale",
+    "numberVariability": {
+      "label": "Variabilité du nombre",
+      "variable": "Variable (singulier/pluriel distincts)",
+      "singularOnly": "Singulier uniquement",
+      "pluralOnly": "Pluriel uniquement",
+      "invariable": "Invariable"
+    }
+  },
+  "common": {
+    "phonetic": "Phonétique"
+  }
+},
+"baseWordNoResults": "Aucun mot ne correspond à cette recherche pour l’instant.",
+"baseWordSelected": "Mot de base sélectionné : {word}",
+"baseVerbNoResults": "Aucun verbe ne correspond à cette recherche pour l’instant.",
+"baseVerbSelected": "Verbe de base sélectionné : {verb}"
+
+      
+    },
+    "submissions": {
+    "eyebrow": "Espace contributeur · Soumissions",
+    "title": "Vos soumissions en kikongo",
+    "subtitle": "Retrouvez ici l’historique de vos mots et verbes proposés.",
+    "meta": {
+      "label": "Historique des soumissions",
+      "title": "Contributeur · Soumissions – Lexikongo",
+      "description": "Consultez et filtrez vos soumissions de mots et verbes en kikongo (en attente, approuvées, rejetées).",
+      "createdAt": "Soumis le ",
+      "decidedAt": "Décision le ",
+      "adminReason": "Commentaire de la modération :",
+      "reviewedBy": "modéré par {admin}"
+    },
+    "help": "Vous pouvez filtrer vos soumissions par type (mot / verbe) et par statut (en attente, approuvée, rejetée).",
+    "reviewNotice": "Une fois validées par l’équipe Lexikongo, vos contributions rejoignent le dictionnaire.",
+    "mustBeLoggedIn": "Vous devez être connecté pour voir vos soumissions.",
+    "loading": "Chargement de vos soumissions…",
+    "empty": "Vous n’avez encore aucune soumission de mot ou de verbe.",
+    "error": {
+      "generic": "Impossible de récupérer vos soumissions pour le moment."
+    },
+    "filters": {
+      "status": "Statut",
+      "type": "Type"
+    },
+    "status": {
+      "all": "Tous les statuts",
+      "pending": "En attente",
+      "approved": "Approuvée",
+      "rejected": "Rejetée"
+    },
+    "types": {
+      "all": "Mots & verbes",
+      "word": "Mots uniquement",
+      "verb": "Verbes uniquement"
+    },
+    "search": {
+      "label": "Rechercher dans vos soumissions",
+      "placeholder": "Recherchez par mot, verbe, traduction ou phonétique…"
+    },
+    "badges": {
+      "word": "Mot proposé",
+      "verb": "Verbe proposé"
+    },
+   
+    "count": "{total} soumissions trouvées",
+    "actions": {
+      "edit": "Voir / modifier",
+      "delete": "Supprimer"
+    }
+   
+  },
+
+
+   "editPendingWord": {
+  "eyebrow": "Espace contributeur · Édition",
+  "title": "Modifier un mot proposé",
+  "subtitle": "Corrigez ou complétez les informations de votre mot avant validation par l’équipe Lexikongo.",
+  "meta": {
+    "label": "Édition d’un mot en attente",
+    "title": "Modifier un mot proposé | Lexikongo",
+    "description": "Modifiez un mot en kikongo que vous avez soumis sur Lexikongo (forme, classe nominale, phonétique, lien avec un verbe de base et traductions).",
+    "submittedAtLabel": "Soumis le"
+  },
+   "confirmTitle": "Supprimer cette soumission ?",
+  
+
+  "help": "Vous pouvez ajuster la forme en kikongo, la classe nominale, la phonétique, les liens de dérivation et les traductions.",
+  "reviewNotice": "Les modifications ne sont possibles que tant que la soumission est en attente. Une fois approuvée ou rejetée, elle rejoint l’historique de vos contributions.",
+  "cardTitleFallback": "Mot en kikongo en attente",
+
+  "locked": "Cette soumission a déjà été traitée et n’est plus modifiable.",
+  "loading": "Chargement de votre soumission…",
+
+  "actions": {
+    "save": "Enregistrer les modifications",
+    "saving": "Enregistrement en cours…",
+    "reset": "Réinitialiser le formulaire",
+    "delete": "Supprimer cette soumission",
+    "backToSubmissions": "Retour à mes soumissions"
+  },
+   
+
+  "success": "Les modifications de votre mot ont bien été enregistrées et seront revues par l’équipe Lexikongo.",
+  "deleted": "Votre soumission a bien été supprimée.",
+  "confirmDelete": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+
+  "error": {
+    "generic": "Impossible de charger cette soumission.",
+    "delete": "Impossible de supprimer cette soumission."
+  },
+
+  "errors": {
+    "generic": "Erreur lors de la mise à jour de votre mot.",
+    "mustBeLoggedIn": "Vous devez être connecté pour modifier ce mot.",
+    "requiredSingular": "Merci de renseigner au moins le singulier.",
+    "requiredClassId": "Merci d’indiquer la classe nominale.",
+    "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
+    "notEditable": "Cette soumission n’est plus modifiable (elle a déjà été approuvée ou rejetée)."
+  }
+
+
+},
+"editPendingVerb": {
+  "eyebrow": "Espace contributeur · Édition",
+  "title": "Modifier un verbe proposé",
+  "subtitle": "Corrigez ou complétez les informations de votre verbe avant validation par l’équipe Lexikongo.",
+  "meta": {
+    "label": "Édition d’un verbe en attente",
+    "title": "Modifier un verbe proposé | Lexikongo",
+    "description": "Modifiez un verbe en kikongo que vous avez soumis sur Lexikongo (infinitif, radical verbal, phonétique, dérivation et traductions).",
+    "submittedAtLabel": "Soumis le"
+  },
+  "help": "Vous pouvez ajuster l’infinitif, le radical verbal, la phonétique, les liens de dérivation et les traductions.",
+  "reviewNotice": "Les modifications ne sont possibles que tant que la soumission est en attente. Une fois approuvée ou rejetée, elle rejoint l’historique de vos contributions.",
+  "cardTitleFallback": "Verbe en kikongo en attente",
+  "locked": "Cette soumission a déjà été traitée et n’est plus modifiable.",
+  "loading": "Chargement de votre soumission…",
+  "actions": {
+    "save": "Enregistrer les modifications",
+    "saving": "Enregistrement en cours…",
+    "reset": "Réinitialiser",
+    "delete": "Supprimer cette soumission de verbe",
+    "confirmDelete": "Supprimer la soumission"
+  },
+  "errors": {
+    "generic": "Erreur lors de la mise à jour de votre verbe.",
+    "notEditable": "Cette soumission n’est plus modifiable (elle a déjà été approuvée ou rejetée).",
+    "missingName": "Merci d’indiquer l’infinitif du verbe (sans « ku »).",
+    "missingRoot": "Merci d’indiquer le radical verbal.",
+    "missingTranslations": "Merci de proposer au moins une traduction (FR ou EN).",
+    "delete": "Impossible de supprimer cette soumission."
+  },
+  "success": "Les modifications de votre verbe ont bien été enregistrées et seront revues par l’équipe Lexikongo.",
+  "confirmTitle": "Supprimer cette soumission ?",
+  "confirmDelete": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+  "deleted": "Votre soumission de verbe a été supprimée."
+}
+  
+},
+  "common": {
+  "actions": {
+    "delete": "Supprimer",
+    "cancel": "Annuler"
+  }
+},
+"pagination": {
+  "ariaLabel": "Pagination des résultats",
+  "prev": "Précédent",
+  "next": "Suivant",
+  "gotoLabel": "Page",
+  "gotoAriaLabel": "Aller à la page (1 à {total})",
+  "summary": "{start}–{end} sur {total} résultat(s)",
+  "summaryNoPageSize": "{total} résultat(s)",
+  "empty": "Aucun résultat à afficher"
+},
+"layout": {
+  "skipToContent": "Aller au contenu principal",
+  "theme": {
+    "light": "Mode clair",
+    "dark": "Mode sombre"
+  }
+},
+"search": {
+  "word": {
+    "eyebrow": "Recherche · Mots",
+    "title": "Rechercher un mot en kikongo",
+    "subtitle": "Cherchez un mot par forme, phonétique ou traduction française / anglaise.",
+    "metaKikongo": "Kikongo · Français · Anglais · Phonétique",
+    "formTitle": "Filtrer les mots en base",
+    "formSubtitle": "Tapez au moins une partie du mot ou de sa traduction.",
+    "inputLabel": "Mot ou traduction à rechercher",
+    "inputPlaceholder": "Ex. nzo, maison, house…",
+    "hint": "La recherche s'applique sur le singulier, le pluriel et les traductions FR/EN.",
+    "loading": "Chargement des mots…",
+    "idle": "Saisissez un mot pour lancer la recherche.",
+    "emptyForQuery": "Aucun mot ne correspond à « {query} ».",
+    "resultsCount": "{count} résultat trouvé | {count} résultats trouvés",
+    "resultsCaption": "Résultats de la recherche de mots",
+    "paginationAria": "Pagination des résultats de recherche de mots",
+    "metaTitle": "Rechercher des mots en Kikongo | Lexikongo",
+    "metaDescription": "Recherchez des mots en Kikongo avec leurs traductions en français, en anglais et leur phonétique dans le dictionnaire Lexikongo."
+  },
+  "verb": {
+    "eyebrow": "Recherche · Verbes",
+    "title": "Rechercher un verbe en kikongo",
+    "subtitle": "Cherchez un verbe par infinitif (ku + racine) ou par traduction française / anglaise.",
+    "metaKikongo": "Verbes en kikongo · FR · EN · Phonétique",
+    "formTitle": "Filtrer les verbes en base",
+    "formSubtitle": "Tapez au moins une partie du verbe ou de sa traduction.",
+    "inputLabel": "Verbe ou traduction à rechercher",
+    "inputPlaceholder": "Ex. ku longa, enseigner, to teach…",
+    "hint": "La recherche s'applique sur l'infinitif et les traductions FR/EN.",
+    "loading": "Chargement des verbes…",
+    "idle": "Saisissez un verbe pour lancer la recherche.",
+    "emptyForQuery": "Aucun verbe ne correspond à « {query} ».",
+    "resultsCount": "{count} résultat trouvé | {count} résultats trouvés",
+    "resultsCaption": "Résultats de la recherche de verbes",
+    "paginationAria": "Pagination des résultats de recherche de verbes",
+    "metaTitle": "Rechercher des verbes en Kikongo | Lexikongo",
+    "metaDescription": "Recherchez des verbes en Kikongo (infinitif ku + racine) avec leurs traductions en français et en anglais dans le dictionnaire Lexikongo."
+  }
+},
+"privacy": {
+  "page": {
+    "eyebrow": "Lexikongo · Confidentialité",
+    "title": "Politique de confidentialité",
+    "subtitle": "Découvrez comment nous protégeons vos données et vos contributions sur Lexikongo.",
+    "primaryCta": "Rechercher un mot",
+    "secondaryCta": "Nous contacter",
+    "metaHighlight": "Vos données et vos contributions sont traitées avec soin."
+  },
+  "meta": {
+    "title": "Politique de confidentialité | Lexikongo",
+    "description": "Politique de confidentialité de Lexikongo – dictionnaire Kikongo en ligne."
+  },
+  "sections": {
+    "intro": {
+      "title": "Protection de vos données",
+      "lead": "Cette page décrit comment Lexikongo collecte et utilise vos données lorsque vous consultez le dictionnaire ou contribuez au lexique."
+    },
+    "responsible": {
+      "title": "Responsable du traitement",
+      "body": "👉 Ici tu recolle le texte exact de l’ancien site (organisation, contact, etc.)."
+    },
+    "data": {
+      "title": "Données collectées",
+      "items": {
+        "account": "Données de compte : adresse e-mail, nom d’utilisateur et informations de profil.",
+        "usage": "Données d’usage : pages consultées, recherches effectuées, préférences d’affichage.",
+        "contributions": "Contenus de contribution : mots, verbes, traductions, commentaires soumis sur Lexikongo.",
+        "technical": "Données techniques : informations de navigateur, adresse IP raccourcie, cookies strictement nécessaires."
+      }
+    },
+    "purposes": {
+      "title": "Finalités de la collecte",
+      "body": "👉 Ici tu insères les finalités exactes de l’ancien texte (amélioration du service, modération, statistiques, etc.)."
+    },
+    "cookies": {
+      "title": "Cookies et traceurs",
+      "body": "👉 Texte de ta section cookies (techniques, mesure d’audience, choix de l’utilisateur)."
+    },
+    "rights": {
+      "title": "Vos droits",
+      "body": "👉 Texte concernant les droits d’accès, rectification, suppression, opposition, portabilité, etc."
+    },
+    "contact": {
+      "title": "Nous contacter",
+      "body": "👉 Coordonnées ou adresse e-mail que tu utilisais déjà pour les demandes RGPD."
+    },
+    "update": {
+      "title": "Mises à jour de cette politique",
+      "body": "👉 Phrase qui explique que la politique peut évoluer, avec la date de dernière mise à jour."
+    }
+  }
+},
+"faq": {
+  "page": {
+    "eyebrow": "Aide · FAQ",
+    "title": "Questions fréquentes",
+    "subtitle": "Comprenez en un coup d’œil comment fonctionne Lexikongo : comptes, rôles, contributions, modération et confidentialité.",
+    "meta": "Lexikongo est un dictionnaire collaboratif dédié au Kikongo : voici comment l’utiliser sereinement.",
+    "primaryCta": "Rechercher un mot ou un verbe",
+    "secondaryCta": "Découvrir l’espace contributeur"
+  },
+  "meta": {
+    "title": "FAQ Lexikongo – Questions fréquentes",
+    "description": "Tout savoir sur Lexikongo : comptes, rôles, contributions, validation des mots et verbes, confidentialité et prochaines évolutions."
+  },
+  "sections": {
+    "general": {
+      "title": "Général",
+      "description": "Les bases pour comprendre ce qu’est Lexikongo et à quoi sert la plateforme.",
+      "items": {
+        "whatIsLexikongo": {
+          "q": "Qu’est-ce que Lexikongo ?",
+          "a": "Lexikongo est un dictionnaire collaboratif dédié à la langue Kikongo, avec des traductions en français et en anglais, et une phonétique simplifiée pour faciliter l’apprentissage."
+        },
+        "whichLanguages": {
+          "q": "Quelles langues sont prises en charge ?",
+          "a": "Aujourd’hui, Lexikongo se concentre sur le Kikongo avec des traductions vers le français et l’anglais. D’autres langues pourront être ajoutées progressivement."
+        },
+        "whoIsItFor": {
+          "q": "À qui s’adresse Lexikongo ?",
+          "a": "Lexikongo s’adresse aux apprenants, aux locuteurs natifs, aux enseignants, aux chercheurs et à toute personne curieuse de découvrir la langue Kikongo."
+        },
+        "isItFree": {
+          "q": "L’utilisation de Lexikongo est-elle gratuite ?",
+          "a": "La consultation du lexique et la création d’un compte utilisateur sont actuellement gratuites. Vous pouvez soutenir le projet via les contributions et dons si vous le souhaitez."
+        }
+      }
+    },
+    "accounts": {
+      "title": "Comptes & rôles",
+      "description": "Comprendre la différence entre utilisateur, contributeur et administrateur.",
+      "items": {
+        "roles": {
+          "q": "Quels sont les rôles disponibles sur Lexikongo ?",
+          "a": {
+            "user": "• Utilisateur : peut consulter les mots, verbes et fiches publiques.",
+            "contributor": "• Contributeur : peut proposer de nouveaux mots et verbes qui seront validés par un administrateur.",
+            "admin": "• Administrateur : gère les soumissions, valide ou rejette les contenus et supervise la plateforme."
+          }
+        },
+        "needAccount": {
+          "q": "Ai-je besoin d’un compte pour utiliser Lexikongo ?",
+          "a": "Vous pouvez consulter le dictionnaire sans compte. En revanche, un compte est nécessaire pour proposer de nouveaux mots, verbes ou suivre vos soumissions."
+        },
+        "becomeContributor": {
+          "q": "Comment devenir contributeur ou contributrice ?",
+          "a": "Créez un compte, puis signalez votre intérêt pour contribuer. Selon les besoins du projet, un administrateur pourra vous attribuer le rôle de contributeur."
+        },
+        "emailVerification": {
+          "q": "Pourquoi dois-je vérifier mon adresse e-mail ?",
+          "a": "La vérification d’e-mail permet de sécuriser votre compte et de limiter les abus. Elle est utilisée uniquement pour l’authentification et la sécurité."
+        }
+      }
+    },
+    "contributions": {
+      "title": "Contributions : mots & verbes",
+      "description": "Tout ce qu’il faut savoir pour proposer des mots et des verbes en Kikongo.",
+      "items": {
+        "whatCanISubmit": {
+          "q": "Que puis-je proposer comme contribution ?",
+          "a": {
+            "words": "• Des mots (noms) : avec leur forme singulière, plurielle, classe nominale, phonétique et traductions.",
+            "verbs": "• Des verbes : avec l’infinitif, le radical verbal, le suffixe, la phonétique et les traductions."
+          }
+        },
+        "wordDetails": {
+          "q": "Quelles informations sont nécessaires pour un mot ?",
+          "a": "Idéalement : le singulier, le pluriel, la classe nominale, la phonétique et au moins une traduction en français ou en anglais."
+        },
+        "verbDetails": {
+          "q": "Quelles informations sont nécessaires pour un verbe ?",
+          "a": "L’infinitif, le radical verbal, le suffixe éventuel, la phonétique et au moins une traduction en français ou en anglais."
+        },
+        "differenceAdminContributor": {
+          "q": "Quelle est la différence entre un ajout admin et une contribution ?",
+          "a": "Les administrateurs peuvent ajouter des mots et verbes directement dans le dictionnaire. Les contributeurs, eux, envoient des soumissions qui passent par une étape de validation avant d’être publiées."
+        }
+      }
+    },
+    "moderation": {
+      "title": "Modération & validation",
+      "description": "Comment sont traitées les soumissions envoyées par les contributeurs.",
+      "items": {
+        "statuses": {
+          "q": "Que signifient les statuts « en attente », « approuvé », « rejeté » ?",
+          "a": {
+            "pending": "• En attente : la soumission a été reçue et doit encore être examinée par un administrateur.",
+            "approved": "• Approuvé : le mot ou le verbe a été validé et ajouté au dictionnaire public.",
+            "rejected": "• Rejeté : la soumission n’a pas été retenue (souvent avec une raison pour vous aider à l’améliorer)."
+          }
+        },
+        "howLong": {
+          "q": "Combien de temps prend la validation d’un mot ou d’un verbe ?",
+          "a": "Le délai dépend de l’activité des administrateurs et du volume de soumissions. L’objectif est de traiter les contributions dans des délais raisonnables, sans sacrifier la qualité linguistique."
+        },
+        "editSubmission": {
+          "q": "Puis-je modifier une soumission après l’avoir envoyée ?",
+          "a": "Tant qu’une soumission est en attente, il est possible de la corriger ou de la compléter via l’interface contributeur. Si elle est rejetée, vous pouvez généralement en proposer une nouvelle version améliorée."
+        },
+        "archiving": {
+          "q": "Que deviennent les soumissions après validation ou rejet ?",
+          "a": "Les soumissions approuvées ou rejetées sont archivées pendant une période limitée afin de garder un historique de modération, puis nettoyées pour alléger la base de données."
+        }
+      }
+    },
+    "privacy": {
+      "title": "Confidentialité & sécurité",
+      "description": "Vos données personnelles et la sécurité des comptes.",
+      "items": {
+        "whatData": {
+          "q": "Quelles données personnelles sont stockées ?",
+          "a": "Lexikongo stocke les informations nécessaires au fonctionnement du compte (nom d’utilisateur, e-mail, mot de passe chiffré, rôles et quelques métadonnées comme les dates de création et de connexion)."
+        },
+        "passwords": {
+          "q": "Comment mes mots de passe sont-ils protégés ?",
+          "a": "Les mots de passe sont chiffrés côté serveur à l’aide de bonnes pratiques de sécurité avant d’être enregistrés en base de données. Ils ne sont jamais stockés en clair."
+        },
+        "cookies": {
+          "q": "Comment fonctionne la connexion (cookies, jetons, etc.) ?",
+          "a": "La session utilise un jeton sécurisé (JWT) stocké dans un cookie HttpOnly afin de limiter les risques d’attaque côté navigateur."
+        },
+        "privacyPage": {
+          "q": "Où puis-je consulter la politique de confidentialité complète ?",
+          "a": "Vous pouvez consulter tous les détails sur la page dédiée : Politique de confidentialité / Confidentialité & données."
+        }
+      }
+    },
+    "future": {
+      "title": "Évolutions du projet",
+      "description": "Ce qui est prévu pour les prochaines versions de Lexikongo.",
+      "items": {
+        "newLanguages": {
+          "q": "De nouvelles langues seront-elles ajoutées ?",
+          "a": "Oui, la structure de Lexikongo permet d’ajouter d’autres langues de traduction à l’avenir afin de toucher un public encore plus large."
+        },
+        "notifications": {
+          "q": "Y aura-t-il des notifications pour les contributeurs ?",
+          "a": "Un système de notifications (par exemple pour signaler qu’une soumission est approuvée ou rejetée) fait partie des pistes d’amélioration prévues."
+        },
+        "statsAndTools": {
+          "q": "D’autres outils sont-ils prévus (statistiques, cours, etc.) ?",
+          "a": "Oui, l’objectif est d’enrichir Lexikongo avec des outils pédagogiques, des statistiques de contribution et, à terme, des fonctionnalités complémentaires pour l’apprentissage du Kikongo."
+        }
+      }
+    }
+  },
+  "cta": {
+    "title": "Envie de participer à l’aventure Lexikongo ?",
+    "subtitle": "Créez un compte, devenez contributeur et aidez-nous à enrichir le dictionnaire Kikongo pour les générations futures.",
+    "primary": "Créer un compte gratuit",
+    "secondary": "Découvrir l’espace contributeur"
+  }
+}
+,
+"documentation": {
+  "page": {
+    "eyebrow": "Lexikongo · Guides",
+    "title": "Documentation de Lexikongo",
+    "subtitle": "Retrouvez tous les guides pour comprendre, utiliser et contribuer au dictionnaire Kikongo.",
+    "metaHighlight": "Une documentation adaptée à chaque rôle : utilisateur, contributeur, administrateur, développeur.",
+    "primaryCta": "Rechercher un mot ou un verbe",
+    "secondaryCta": "Devenir contributeur"
+  },
+  "meta": {
+    "title": "Documentation Lexikongo",
+    "description": "Documentation complète de Lexikongo, organisée par profils : utilisateurs, contributeurs, administrateurs et développeurs."
+  },
+  "sections": {
+    "intro": {
+      "title": "Bienvenue dans la documentation de Lexikongo",
+      "lead": "Lexikongo est une plateforme collaborative pour la préservation et l’apprentissage du Kikongo.",
+      "body": "Cette documentation présente le fonctionnement du dictionnaire, les rôles des différents profils et la manière de contribuer à l’enrichissement du lexique."
+    },
+    "guides": {
+      "title": "Choisissez votre guide",
+      "lead": "Chaque rôle dispose de son propre guide détaillé.",
+      "users": {
+        "title": "Guide des utilisateurs",
+        "body": "Apprenez à rechercher des mots, consulter les fiches détaillées et profiter au mieux du dictionnaire.",
+        "link": "Ouvrir le guide des utilisateurs"
+      },
+      "contributors": {
+        "title": "Guide des contributeurs",
+        "body": "Découvrez comment proposer de nouveaux mots, verbes et traductions et suivre vos soumissions.",
+        "link": "Ouvrir le guide des contributeurs"
+      },
+      "admins": {
+        "title": "Guide des administrateurs",
+        "body": "Comprenez les outils de modération, de validation des soumissions et de gestion de la base.",
+        "link": "Ouvrir le guide des administrateurs"
+      },
+      "devs": {
+        "title": "Documentation développeurs",
+        "body": "Architecture technique, API, schéma de la base et bonnes pratiques pour contribuer au code.",
+        "link": "Ouvrir la doc développeur"
+      }
+    },
+    "help": {
+      "title": "Besoin d’aide supplémentaire ?",
+      "subtitle": "Si vous ne trouvez pas votre réponse dans la documentation, nous sommes là pour vous aider.",
+      "actions": {
+        "faq": "Consulter la FAQ",
+        "contact": "Nous contacter"
+      }
+    }
+  }
+}
+,
+"docContrib": {
+  "page": {
+    "eyebrow": "Lexikongo · Contributeurs",
+    "title": "Guide des contributeurs",
+    "subtitle": "Comprenez comment rejoindre la communauté Lexikongo, soumettre des mots et verbes et suivre vos contributions.",
+    "metaHighlight": "Préserver, enrichir et moderniser la langue Kikongo grâce à vos contributions.",
+    "primaryCta": "Créer un compte contributeur",
+    "secondaryCta": "Soutenir financièrement le projet"
+  },
+  "meta": {
+    "title": "Guide des contributeurs | Lexikongo",
+    "description": "Rejoignez la communauté des contributeurs Lexikongo pour enrichir le lexique Kikongo et participer à un projet culturel et éducatif ambitieux."
+  },
+  "side": {
+    "title": "Espace contributeur",
+    "text": "Accédez rapidement aux outils de soumission, au suivi des statuts et à la documentation associée."
+  }
+},
+"docAdmins": {
+  "page": {
+    "eyebrow": "Lexikongo · Administrateurs",
+    "title": "Guide des administrateurs",
+    "subtitle": "Comprenez vos responsabilités de modération, les outils disponibles et les bonnes pratiques pour maintenir la qualité du lexique.",
+    "metaHighlight": "Modérer, valider et archiver les contributions pour garantir un dictionnaire fiable.",
+    "primaryCta": "Accéder au tableau de bord admin",
+    "secondaryCta": "Voir le guide des contributeurs"
+  },
+  "meta": {
+    "title": "Guide des administrateurs | Lexikongo",
+    "description": "Guide complet pour les administrateurs de Lexikongo : conditions d’accès, modération des contributions, archivage et outils d’administration."
+  },
+  "side": {
+    "title": "Espace administrateur",
+    "text": "Accédez rapidement au tableau de bord, à la liste des soumissions en attente et aux outils de gestion.",
+    "actions": {
+      "dashboard": "Tableau de bord admin",
+      "pendings": "Soumissions en attente"
+    }
+  }
+},
+"docUsers": {
+  "page": {
+    "eyebrow": "Lexikongo · Utilisateurs",
+    "title": "Guide des utilisateurs",
+    "subtitle": "Découvrez les fonctionnalités accessibles à tous, et ce que vous débloquez en créant un compte sur Lexikongo.",
+    "metaHighlight": "Consulter le lexique Kikongo – Français – Anglais, avec ou sans compte.",
+    "primaryCta": "Explorer les expressions",
+    "secondaryCta": "Créer un compte"
+  },
+  "meta": {
+    "title": "Guide des utilisateurs | Lexikongo",
+    "description": "Guide pour les utilisateurs de Lexikongo : consultation du lexique, recherche d’expressions et avantages d’un compte utilisateur."
+  },
+  "side": {
+    "title": "Espace utilisateur",
+    "text": "Accédez rapidement à la recherche du lexique, créez un compte et préparez-vous à rejoindre la communauté.",
+    "actions": {
+      "explore": "Explorer les expressions",
+      "register": "Créer un compte"
+    }
+  }
+},
+"footer": {
+  "tagline": "Un lexique kikongo–français–anglais collaboratif, vivant et accessible à tous.",
+  "sections": {
+    "discover": "Découvrir",
+    "community": "Communauté",
+    "legal": "Légal",
+    "social": "Réseaux sociaux"
+  },
+  "links": {
+    "home": "Accueil",
+    "searchWords": "Rechercher des mots",
+    "searchVerbs": "Rechercher des verbes",
+    "expressions": "Mots & verbes",
+    "contribute": "Contribuer sur Lexikongo",
+    "memberArea": "Espace membre",
+    "documentation": "Documentation",
+    "faq": "FAQ",
+    "privacy": "Mentions légales",
+    "terms": "Conditions d’utilisation",
+    "contact": "Contact",
+    "admin": "Espace admin"
+  },
+  "socialText": "Suivez Lexikongo sur les réseaux sociaux.",
+  "rights": "Tous droits réservés.",
+  "madeBy": "Site conçu et maintenu par"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

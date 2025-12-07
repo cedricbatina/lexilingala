@@ -1,0 +1,801 @@
+{
+  "app.name": "Lexikongo — Kikongo Dictionary",
+  "app.tagline": "Kikongo · French · English · Phonetics",
+
+  "home.title": "Lexikongo — Kikongo Dictionary",
+  "home.description": "Online Kikongo dictionary: words, verbs, expressions, with translations in French and English, pronunciation and phonetics.",
+  "home.keywords": "lexikongo, kikongo dictionary, kikongo french, kikongo english, kikongo lexicon, kikongo phonetics",
+
+  "layout.contact.phone": "Phone",
+  "layout.contact.email": "Email",
+
+  "nav.home": "Home",
+  "nav.verbs": "Verbs",
+  "nav.words": "Words",
+  "nav.expressions": "Expressions",
+  "nav.login": "Login",
+  "nav.logout": "Logout",
+  "nav.profile": "My profile",
+  "nav.dashboard": "Dashboard",
+  "nav.contributor": "Contributor area",
+  "nav.admin": "Administration",
+  "nav.profileTitle": "View my profile",
+  "nav.connectedAs": "Logged in as",
+  "nav.openMenu": "Open menu",
+  "nav.closeMenu": "Close menu",
+  "nav.contribute": "Contribute",
+
+  "verbs.index.title": "Kikongo verbs",
+  "verbs.index.description": "List of Kikongo verbs with their translation in French and English and their phonetic transcription.",
+  "verbs.index.keywords": "kikongo verbs, kikongo conjugation, verb dictionary",
+
+  "verbs.detail.title": "Kikongo verb: {verb}",
+  "verbs.detail.description": "Definition, examples and translations of the Kikongo verb “{verb}” in French and English.",
+  "verbs.detail.keywords": "kikongo verb {verb}, kikongo dictionary, kikongo conjugation",
+
+  "words.index.title": "Kikongo words",
+  "words.index.description": "Kikongo lexicon: words, meanings, translations in French and English, and phonetics.",
+  "words.index.keywords": "kikongo words, kikongo vocabulary, kikongo lexicon",
+
+  "words.detail.title": "Kikongo word: {word}",
+  "words.detail.description": "Definition and translations of the Kikongo word “{word}” in French and English.",
+  "words.detail.keywords": "kikongo word {word}, kikongo dictionary, kikongo vocabulary",
+
+  "expressions.index.title": "Kikongo expressions",
+  "expressions.index.description": "Idiomatic expressions and useful phrases in Kikongo with translations in French and English.",
+  "expressions.index.keywords": "kikongo expressions, kikongo phrases, kikongo conversation",
+
+  "login.title": "Login",
+  "login.description": "Log in to manage your profile and contribute to the dictionary.",
+  "register.title": "Sign up",
+  "register.description": "Create an account to contribute to the Lexikongo dictionary.",
+  "profile.title": "My profile",
+  "profile.description": "View and update your Lexikongo account information.",
+
+  "home": {
+    "hero": {
+      "badge": "Kikongo Dictionary · FR · EN",
+      "subtitle": "Kikongo · French · English dictionary with phonetics. A living resource to learn, explore and contribute to the Kikongo linguistic heritage.",
+      "ctaWords": "Browse words",
+      "ctaVerbs": "Discover verbs",
+      "hintPrefix": "You can also explore",
+      "hintExpressions": "expressions",
+      "hintSeparator": "or read",
+      "hintDoc": "the contributor documentation",
+      "sideAria": "Quick access and additional information"
+    },
+    "cards": {
+      "contribute": {
+        "title": "Contribute to the lexicon",
+        "body": "Add new words, verbs or expressions and help the community enrich the database.",
+        "link": "Go to the contributor area"
+      },
+      "login": {
+        "title": "Log in",
+        "body": "Access your dashboard, your submissions and your activity.",
+        "link": "Log in"
+      }
+    },
+    "seo": {
+      "title": "Lexikongo — Kikongo · French · English Dictionary",
+      "description": "Lexikongo is an online Kikongo · French · English dictionary with phonetics. Explore Kikongo words, verbs and expressions and help preserve the language.",
+      "ogTitle": "Lexikongo — Online Kikongo Dictionary",
+      "ogDescription": "A modern resource to discover, practice and transmit the Kikongo language: words, verbs, expressions and phonetics."
+    },
+     "lastExpressions": {
+    "loading": "Chargement des dernières contributions…",
+    "error": "Impossible de récupérer les dernières contributions.",
+    "total": "{total} nouvelles expressions",
+    "details": "dont {words} mots et {verbs} verbes !"
+  }
+  
+  }
+  ,
+  "common.langLine": "Kikongo · French · English · Phonetics"
+,
+"layout.header.logoAlt": "Logo du site"
+,
+    "words.list.title": "Word list",
+  "words.list.subtitle": "Browse Kikongo words with their plural form, phonetics, and translations in French and English.",
+  "words.list.count": "{n} word in the database | {n} words in the database",
+  "words.list.searchLabel": "Search a word",
+  "words.list.searchPlaceholder": "Word, plural, FR or EN translation…",
+  "words.list.viewCards": "Cards view",
+  "words.list.viewCardsAria": "Show words as cards",
+  "words.list.loading": "Loading words…",
+  "words.list.empty": "No words found at the moment.",
+  "words.list.caption": "Each row shows a Kikongo word in singular and plural form, its phonetic transcription, and its translations in French and English.",
+  "words.list.column.singular": "Word",
+  "words.list.column.plural": "Plural",
+  "words.list.column.phonetic": "Phonetics",
+  "words.list.column.fr": "French",
+  "words.list.column.en": "English",
+  "words.list.rowAria": "View details for the word {word}",
+  "words.cards.titleSuffix": "– cards view",
+"words.cards.viewTable": "Table view",
+"words.cards.viewTableAria": "Show words as a table",
+"words": {
+  "cards": {
+    "titleSuffix": "– cards view",
+    "viewTable": "Table view",
+    "viewTableAria": "Show words as a table",
+    "viewDetails": "View details"
+  },
+   "page": {
+      "eyebrow": "Lexikongo · Kikongo words List",
+      "title": "Discover Kikongo words",
+      "subtitle": "Browse Kikongo words with their plurals, phonetic transcription, and translations into French and English. Built and enriched by the community.",
+      "primaryCta": "Start a search",
+      "secondaryCta": "Contribute to the dictionary"
+    },
+    "meta": {
+    "title": "List of Kikongo words – Lexikongo",
+    "description": "Discover the list of Kikongo words with their plural forms, phonetic transcriptions, and translations into French and English."
+  }
+}
+,
+
+  "verbs.list.title": "Verb list",
+  "verbs.list.subtitle.prefix": "Browse Kikongo verbs with the particle",
+  "verbs.list.subtitle.suffix": "of the infinitive, their phonetics, and their translations into French and English.",
+  "verbs.list.count": "{n} verb in the database | {n} verbs in the database",
+  "verbs.list.searchLabel": "Search a verb",
+  "verbs.list.searchPlaceholder": "Verb, FR or EN translation…",
+  "verbs.list.viewCards": "Cards view",
+  "verbs.list.viewCardsAria": "Show verbs as cards",
+  "verbs.list.loading": "Loading verbs…",
+  "verbs.list.empty": "No verbs found at the moment.",
+  "verbs.list.caption": "Each row shows a Kikongo verb in the infinitive (with ku), its phonetic transcription, and its translations into French and English.",
+  "verbs.list.column.verb": "Verb",
+  "verbs.list.column.phonetic": "Phonetics",
+  "verbs.list.column.fr": "French",
+  "verbs.list.column.en": "English",
+  "verbs.list.rowAria": "View details for the verb ku {verb}",
+  "verbs.cards.titleSuffix": "– cards view",
+"verbs.cards.viewTable": "Table view",
+"verbs.cards.viewTableAria": "Show verbs as a table",
+"verbs.list.viewOneVerb": "View verb",
+
+"expressions.list.title": "All expressions",
+"expressions.list.subtitle": "Browse at a glance the words and verbs in Kikongo, with their phonetics and translations into French and English.",
+"expressions.list.count": "{n} expression shown | {n} expressions shown",
+
+"expressions.list.filterAll": "All",
+"expressions.list.filterWords": "Words",
+"expressions.list.filterVerbs": "Verbs",
+
+"expressions.list.searchLabel": "Search",
+"expressions.list.searchPlaceholder": "Word, verb, FR or EN translation…",
+
+"expressions.list.viewCards": "Cards view",
+"expressions.list.viewCardsAria": "Show expressions as cards",
+
+"expressions.list.loading": "Loading expressions…",
+"expressions.list.empty": "No expressions found for these filters.",
+"expressions.list.caption": "Each row represents either a word or a verb in Kikongo, with its phonetic transcription and its translations into French and English.",
+
+"expressions.list.column.type": "Type",
+"expressions.list.column.expression": "Expression",
+"expressions.list.column.phonetic": "Phonetics",
+"expressions.list.column.fr": "French",
+"expressions.list.column.en": "English",
+
+"expressions.list.badge.word": "Word",
+"expressions.list.badge.verb": "Verb",
+
+"expressions.list.rowAriaWord": "View details for the word {word}",
+"expressions.list.rowAriaVerb": "View details for the verb ku {verb}",
+"expressions.cards.titleSuffix": "– cards view",
+"expressions.cards.viewTable": "Table view",
+"expressions.cards.viewTableAria": "Return to the table view of expressions",
+"expressions.cards.viewDetails": "View details",
+
+
+"expressions.cards.subtitle": "Browse Kikongo words and verbs at a glance, with their phonetics and their translations into French and English.",
+"expressions.cards.count": "{n} expression found | {n} expressions found",
+
+"expressions.cards.cta": "View entry",
+ "verbs": {
+    "page": {
+      "eyebrow": "Kikongo verb list",
+      "title": "Verb list",
+      "subtitle": "Browse Kikongo verbs with their phonetic transcription and translations into French and English. Perfect for learning, revision and teaching material.",
+      "ctaTitle": "Can’t find the verb you are looking for?",
+      "ctaText": "Help enrich the lexicon by contributing new Kikongo verbs with their translations and usage examples. Every contribution helps the community learn and pass on the language.",
+      "ctaButton": "Become a contributor"
+    },
+    "meta": {
+      "title": "Kikongo verb list – Lexikongo",
+      "description": "Explore Kikongo verbs with their phonetics and translations into French and English. A useful tool for learning and teaching the language."
+    },
+      "cards": {
+    "titleSuffix": "– cards view",
+    "viewTable": "Table view",
+    "viewTableAria": "Show verbs as a table",
+    "viewDetails": "View verb"
+  }
+  },
+  
+  "expressions": {
+    "page": {
+      "eyebrow": "Lexikongo · Kikongo words & verbs list",
+      "title": "Kikongo words and verbs list",
+      "subtitle": "Browse Kikongo words and verbs from the Lexikongo database, with their phonetic transcription and translations into French and English.",
+      "ctaSearch": "Start a search",
+      "ctaContribute": "Contribute to the dictionary",
+      "metaLanguages": "Kikongo · French · English · Phonetics",
+      "listTitle": "All expressions",
+      "listSubtitle": "An overview of all Kikongo word and verb entries currently available in the Lexikongo dictionary.",
+      "bottomCtaTitle": "Can’t find the expression you’re looking for?",
+      "bottomCtaText": "Help enrich the lexicon by adding new Kikongo words or verbs with their translations and usage examples."
+    },
+    "meta": {
+      "title": "Kikongo words and verbs list – Lexikongo",
+      "description": "Discover the full list of Kikongo words and verbs with their phonetics and translations into French and English."
+    },
+     "cards": {
+      "titleSuffix": "– cards view",
+      "subtitle": "Browse Kikongo words and verbs at a glance, with their phonetics and their translations into French and English.",
+      "count": "{count} expression found | {count} expressions found",
+      "viewTable": "Table view",
+      "viewTableAria": "Show expressions as a table",
+      "cta": "View entry"
+    }
+  },
+    "details": {
+    "common": {
+      "loading": "Loading entry…",
+      "backToList": "Back to expressions list",
+      "author": "Author",
+      "unknown": "Unknown",
+      "createdAt": "Created on",
+      "kikongoData": "Kikongo data",
+      "phonetic": "Phonetics",
+      "translations": "Translations",
+      "fr": "French",
+      "en": "English",
+      "translationHint": "Translations may list several nuances of meaning, separated by commas.",
+      "backExpressions": "View the list of words & verbs",
+      "searchWords": "Search words",
+      "searchVerbs": "Search verbs"
+    },
+    "word": {
+      "label": "Word",
+      "subtitle": "Detailed entry for a Kikongo word with phonetics, nominal class and translations.",
+      "singular": "Singular",
+      "plural": "Plural",
+      "nominalClass": "Nominal class",
+        "root": "Root",
+    "numberVariability": {
+      "label": "Number variability",
+      "singular_only": "Singular only",
+      "plural_only": "Plural only",
+      "invariable": "Invariable",
+      "variable": "Variable"
+    },
+    "editCta": "Edit this word"
+    },
+    "verb": {
+      "label": "Verb",
+      "subtitle": "Detailed entry for a Kikongo verb with phonetics, root and translations.",
+      "infinitive": "Infinitive",
+      "root": "Root",
+      "suffix": "Suffix", 
+      "editCta": "Edit this verb"
+    }
+  },
+  "common.lang.fr": "French",
+"common.lang.en": "English",
+ "actionsBar": {
+    "global": {
+      "ariaLabel": "Quick actions and dictionary shortcuts"
+    },
+    "admin": {
+      "title": "Administrator actions",
+      "ariaLabel": "Lexikongo administrator actions",
+      "addWord": "Add a word",
+      "addVerb": "Add a verb",
+      "addUser": "Add a user"
+    },
+    "contrib": {
+      "title": "Contributor actions",
+      "ariaLabel": "Lexikongo contributor actions",
+      "addWord": "Add a word",
+      "addVerb": "Add a verb",
+      "board": "Contributor dashboard"
+    },
+    "shortcuts": {
+      "title": "Search and list shortcuts",
+      "ariaLabel": "Shortcuts to search and lists",
+      "searchWords": "Search words",
+      "searchVerbs": "Search verbs",
+      "listWords": "Word list",
+      "listVerbs": "Verb list",
+      "listExpressions": "Words & verbs list",
+      "contribute": "Contribute on Lexikongo"
+    },
+    "common": {
+      "backHome": "Back to homepage"
+    }
+  },
+  "pageHero": {
+  "sideAria": "Quick access and additional information"
+},
+  "auth": {
+      "login": {
+        "title": "Log in",
+         "meta": {
+        "title": "Log in · Lexikongo",
+        "description": "Log in to your Lexikongo account to contribute to the Kikongo dictionary, manage your entries and find your favourites."
+      },
+       "kicker": "Lexikongo · Member area",
+      "pageTitle": "Log in to your Lexikongo account",
+      "heroDescription": "Log in to suggest Kikongo words, verbs and expressions, track your contributions and find your favourites.",
+      "sideAria": "Login form and access to your Lexikongo space",
+      "metaSecurity": "Your email address is only used to manage your account and activate your Lexikongo profile.",
+      "sideTitle": "Access your Lexikongo space",
+      "sideBenefit1": "Continue contributing to the Kikongo dictionary.",
+      "sideBenefit2": "Review the history of your additions and edits.",
+      "sideBenefit3": "Quickly find your favourite entries.",
+        "subtitle": "Log in to access your Lexikongo space.",
+        "identifierLabel": "Email or username",
+        "identifierPlaceholder": "Enter your email or username",
+        "passwordLabel": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "submit": "Log in",
+        "submitting": "Logging in…",
+        "registerLink": "Create an account",
+        "forgotLink": "Forgot your password?",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "showPasswordText": "Show",
+        "hidePasswordText": "Hide",
+        "error": {
+          "requiredFields": "Please fill in all fields.",
+          "generic": "Login failed. Please check your credentials."
+        }
+      },
+       "register": {
+      "meta": {
+        "title": "Sign up · Lexikongo",
+        "description": "Create your Lexikongo account to suggest Kikongo words, verbs and expressions, and keep track of your contributions."
+      },
+      "pageTitle": "Create an account",
+      "intro": "Join the Lexikongo community to contribute to the dictionary and save your favourites.",
+      "emailConfirmLabel": "Email confirmation",
+      "emailConfirmHint": "After signing up, you will receive an email with a confirmation link. Your account will be activated once you click it.",
+      "title": "Sign up",
+      "subtitle": "Create your account to access your Lexikongo space.",
+      "usernameLabel": "Username",
+      "usernamePlaceholder": "Choose a username",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "Enter a valid email address",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Choose a secure password",
+      "submit": "Create my account",
+      "loginLink": "Already have an account? Log in",
+      "success": "Sign up successful! Please check your inbox to activate your account.",
+      "error": {
+        "requiredFields": "Please fill in all required fields.",
+        "generic": "An error occurred while creating your account. Please try again."
+      }
+    }
+    },
+    
+  "profile": {
+    "eyebrow": "Member area · Profile",
+    "title": "User profile",
+    "subtitle": "Manage your Lexikongo account information.",
+    "sideAria": "Account summary, roles and shortcuts for the Lexikongo dictionary",
+    "fallbackName": "Lexikongo user",
+    "actions": {
+      "expressions": "Browse words & verbs",
+       "editProfile": "Edit my profile",
+      "deleteAccount": "Delete my account"
+    },
+    "meta": {
+      "title": "User profile | Lexikongo",
+      "description": "View and manage your Lexikongo account information (profile, roles and security).",
+      "ogTitle": "User profile – Lexikongo",
+      "ogDescription": "Lexikongo member area: profile, roles and account information."
+    },
+    "metaSecurity": "Your personal information remains private and is never shared.",
+    "summary": {
+      "title": "Account summary",
+      "username": "Username",
+      "email": "Email address",
+      "emailUnknown": "Not provided",
+      "memberSince": "Member since",
+      "roles": "Roles",
+       "editProfile": "Edit my profile"
+    },
+    "memberSince": {
+      "unknown": "Unknown date"
+    },
+    "section": {
+      "account": {
+        "title": "Account information",
+        "subtitle": "These details come from your current Lexikongo account.",
+        "username": "Username",
+        "usernameHint": "This name may appear next to any public contributions you make.",
+        "email": "Email address",
+        "emailUnknown": "Not provided",
+        "emailHint": "We only use it for login and security purposes."
+      },
+      "roles": {
+        "title": "Roles and permissions",
+        "subtitle": "Roles determine what you can do on Lexikongo."
+      },
+      "security": {
+        "title": "Account security",
+        "subtitle": "Protect your account with a strong, unique password."
+      }
+    },
+    "roleLabels": {
+      "user": "User",
+      "contributor": "Contributor",
+      "admin": "Administrator"
+    },
+    "roles": {
+      "user": {
+        "desc": "Can browse the dictionary and use search tools."
+      },
+      "contributor": {
+        "desc": "Can suggest new Kikongo words, verbs and expressions."
+      },
+      "admin": {
+        "desc": "Can manage users, content and dictionary configuration."
+      }
+    },
+     "delete": {
+      "title": "Delete my account",
+      "message": "This action is permanent. Your Lexikongo account and its associated information will be deleted. This operation cannot be undone.",
+      "confirm": "Permanently delete my account",
+      "cancel": "Cancel",
+      "success": "Your account has been successfully deleted.",
+      "error": "An error occurred while deleting your account. Please try again."
+    }
+  },
+    "admin": {
+    "dashboard": {
+      "hero": {
+        "eyebrow": "Member area · Admin",
+        "fallbackName": "Lexikongo admin",
+        "title": "Admin dashboard · {name}",
+        "description": "Access Lexikongo admin tools: words, verbs, users and submissions.",
+        "sideAria": "Admin shortcuts and quick actions",
+        "ctaWords": "Manage words",
+        "ctaVerbs": "Manage verbs",
+        "meta": "You only see information reserved to your administrator role here.",
+        "actionsAria": "Lexikongo quick actions (admin mode)"
+      },
+      "access": {
+        "title": "Section access",
+        "intro": "Quick links to dictionary areas and account management.",
+        "words": {
+          "title": "Word management",
+          "text": "Browse, filter and edit dictionary word entries.",
+          "link": "View words",
+      "viewTable": "View table"
+   
+
+
+        },
+        "verbs": {
+          "title": "Verb management",
+          "text": "Browse, filter and edit registered verbs.",
+          "link": "View verbs"
+        },
+        "users": {
+          "title": "User management",
+          "text": "List and manage user accounts (roles, access, deletion).",
+          "link": "View users"
+        },
+        "submissions": {
+          "title": "Submission management",
+          "text": "Approve or reject new word, verb and expression proposals.",
+          "link": "View submissions"
+        }
+      },
+      "stats": {
+        "title": "Quick stats",
+        "intro": "A global overview of activity on Lexikongo.",
+        "usersLabel": "Users",
+        "usersHint": "Registered accounts in the database.",
+        "wordsLabel": "Words",
+        "wordsHint": "Word entries currently available.",
+        "verbsLabel": "Verbs",
+        "verbsHint": "Verb entries currently available."
+      },
+      "session": {
+        "text": "You are signed in with an administrator account.",
+        "logout": "Sign out"
+      },
+      "seo": {
+        "title": "Administration · Lexikongo",
+        "description": "Lexikongo admin dashboard: manage words, verbs and user accounts."
+      }
+    },
+      "word": {
+    "add": {
+      "meta": "Admin · Add word",
+      "pageTitle": "Admin · Add a word",
+      "submit": "Create this word",
+      "saving": "Saving…",
+      "reset": "Reset",
+      "success": "Word successfully created.",
+      "errorRequiredSingular": "The singular form is required.",
+      "errorSave": "Error while creating the word.",
+      "seoTitle": "Admin · Add a word – Lexikongo",
+      "seoDescription": "Admin dashboard · add a Kikongo word (form, nominal class, phonetics, translations)."
+    },
+    "placeholders": {
+      "translationFr": "French meanings separated by commas",
+      "translationEn": "English meanings separated by commas"
+    }
+  }
+  },
+  "contrib": {
+    "dashboard": {
+      "hero": {
+        "eyebrow": "Member area · Contributor",
+        "titleWithName": "Contributor area · {name}",
+        "description": "Suggest new Kikongo words, verbs and expressions and track your contributions.",
+        "sideAria": "Contributor shortcuts and quick actions",
+        "meta": "Every contribution is reviewed before publication to preserve the dictionary’s quality.",
+        "actionsAria": "Lexikongo quick actions (contributor mode)"
+      },
+      "actions": {
+        "title": "Contribute to the dictionary",
+        "intro": "Choose what you want to propose or improve on Lexikongo.",
+        "words": {
+          "title": "Suggest a word",
+          "text": "Add a new Kikongo word with its translation and phonetics.",
+          "link": "Go to words"
+        },
+          "submissions": {
+        "title": "Manage your contributions",
+        "text": "See all the words and verbs you have submitted, and update or complete them.",
+        "link": "View your contributions"
+      },
+        "verbs": {
+          "title": "Suggest a verb",
+          "text": "Add a new verb or suggest a better conjugation.",
+          "link": "Go to verbs"
+        },
+        "expressions": {
+          "title": "Suggest an expression",
+          "text": "Share idiomatic expressions, proverbs or frequent turns of phrase.",
+          "link": "Go to expressions"
+        },
+        "doc": {
+          "title": "Read the documentation",
+          "text": "Learn how to structure your proposals and follow best practices.",
+          "link": "Open documentation"
+        }
+      },
+      "summary": {
+        "title": "Your account summary",
+        "intro": "Key information related to your profile.",
+        "username": "Username",
+        "role": "Role",
+        "roleLabel": "Contributor",
+        "memberSince": "Member since",
+        "memberSinceUnknown": "Unknown date",
+        "fallbackName": "Lexikongo contributor"
+      },
+      "seo": {
+        "title": "Contributor area – Lexikongo",
+        "description": "Suggest and track your contributions in the Lexikongo Kikongo dictionary."
+      }
+    }
+  },
+   "contributor": {
+    "addWord": {
+      "eyebrow": "Contributor area · Word",
+      "title": "Submit a new word",
+      "subtitle": "Add a Kikongo word with its noun class and its translations into French and/or English.",
+      "helpRequired": "Fields marked with * are required.",
+      "sections": {
+        "word": "Kikongo word",
+        "translations": "Translations",
+        "translationsHint": "Add at least one translation in French or English."
+      },
+      "fields": {
+        "singular": {
+          "label": "Singular"
+        },
+        "plural": {
+          "label": "Plural",
+          "hint": "Leave empty if the word has no specific plural form."
+        },
+        "phonetic": {
+          "label": "Phonetics",
+          "placeholder": "/…/",
+          "hint": "You can indicate an approximate pronunciation (IPA or simple notation)."
+        },
+        "classId": {
+          "label": "Noun class",
+          "placeholderSelect": "— Select a class —",
+          "placeholderInput": "Noun class ID",
+          "hint": "Choose or enter the noun class associated with this word."
+        },
+        "meaningFr": {
+          "label": "French"
+        },
+        "meaningEn": {
+          "label": "English"
+        }
+      },
+      "actions": {
+        "submit": "Submit contribution",
+        "submitting": "Submitting…",
+        "cancel": "Cancel and go back to the contributor area"
+      },
+      "errors": {
+        "singularRequired": "The singular form is required.",
+        "classIdRequired": "The noun class is required.",
+        "classIdInvalid": "The noun class must be a valid identifier.",
+        "translationsRequired": "Add at least one translation in French or English.",
+        "mustBeLoggedIn": "You must be logged in to submit a word."
+      },
+      "messages": {
+        "success": "Your submission has been saved. Thank you for your contribution!",
+        "errorGeneric": "An error occurred while submitting the word."
+      }
+    },
+      "addVerb": {
+    "eyebrow": "Contributor area · Verb",
+    "title": "Submit a new verb",
+    "subtitle": "Add a Kikongo verb with its root, possible derived forms and translations into French and/or English.",
+    "helpRequired": "Fields marked with * are required.",
+    "sections": {
+      "verb": "Kikongo verb",
+      "translations": "Translations",
+      "translationsHint": "Add at least one translation in French or English."
+    },
+    "fields": {
+      "name": {
+        "label": "Verb (base form)"
+      },
+      "root": {
+        "label": "Root",
+        "hint": "For example, the base of the verb without prefixes or suffixes."
+      },
+      "suffix": {
+        "label": "Suffix",
+        "hint": "Leave empty if the verb has no specific suffix."
+      },
+      "phonetic": {
+        "label": "Phonetics",
+        "placeholder": "/…/",
+        "hint": "You can indicate an approximate pronunciation (IPA or simple notation)."
+      },
+      "flags": {
+        "label": "Verb type",
+        "active": "Base / active verb",
+        "derived": "Derived verb",
+        "hint": "Check “derived verb” if this verb is formed from another one."
+      },
+      "derivedFrom": {
+        "label": "Source verb (if derived)",
+        "placeholder": "ID or reference of the source verb",
+        "hint": "Optional: specify the verb from which this one is derived (ID or internal code, if known)."
+      },
+      "derivedVerbType": {
+        "label": "Derivation type",
+        "placeholder": "ID or type of derived verb",
+        "hint": "Optional: specify the type of derivation (causative, reciprocal, etc.) if you know it."
+      },
+      "meaningFr": {
+        "label": "French"
+      },
+      "meaningEn": {
+        "label": "English"
+      }
+    },
+    "actions": {
+      "submit": "Submit contribution",
+      "submitting": "Submitting…",
+      "cancel": "Cancel and go back to the contributor area"
+    },
+    "errors": {
+      "nameRequired": "The verb is required.",
+      "rootRequired": "The verb root is required.",
+      "translationsRequired": "Add at least one translation in French or English.",
+      "mustBeLoggedIn": "You must be logged in to submit a verb."
+    },
+    "messages": {
+      "success": "Your submission has been saved. Thank you for your contribution!",
+      "errorGeneric": "An error occurred while submitting the verb."
+    }
+  },
+   "submissions": {
+    "hero": {
+      "eyebrow": "Contributor area · Contributions",
+      "title": "Your contributions",
+      "subtitle": "View all the words and verbs you have submitted to Lexikongo.",
+      "meta": "Pending contributions can be edited or deleted until they are reviewed and validated.",
+      "ctaAddWord": "Submit a word",
+      "ctaAddVerb": "Submit a verb"
+    },
+    "seo": {
+      "title": "Your contributions – Lexikongo",
+      "description": "View and manage your contributions (words and verbs) in the Lexikongo dictionary."
+    },
+    "sections": {
+      "words": {
+        "title": "Submitted words",
+        "intro": "List of the words you have submitted to the dictionary.",
+        "loading": "Loading your submitted words…",
+        "empty": "You have not submitted any word yet.",
+        "error": "Unable to fetch your submitted words.",
+        "caption": "List of words submitted by the contributor."
+      },
+      "verbs": {
+        "title": "Submitted verbs",
+        "intro": "List of the verbs you have submitted to the dictionary.",
+        "loading": "Loading your submitted verbs…",
+        "empty": "You have not submitted any verb yet.",
+        "error": "Unable to fetch your submitted verbs.",
+        "caption": "List of verbs submitted by the contributor."
+      }
+    },
+    "table": {
+      "headers": {
+        "word": "Word",
+        "class": "Class",
+        "translations": "Translations",
+        "status": "Status",
+        "createdAt": "Created on",
+        "updatedAt": "Updated on",
+        "actions": "Actions",
+        "verb": "Verb",
+        "root": "Root"
+      },
+      "labels": {
+        "fr": "FR",
+        "en": "EN"
+      },
+      "noTranslations": "No translation provided",
+      "wordPlural": "Plural: {plural}",
+      "verbSuffix": "Suffix: {suffix}",
+      "actions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      }
+    },
+    "status": {
+      "pending": "Pending review"
+    },
+    "messages": {
+      "deleteConfirmWord": "Do you really want to delete the word “{word}”? This action cannot be undone.",
+      "deleteConfirmVerb": "Do you really want to delete the verb “{verb}”? This action cannot be undone.",
+      "deleteSuccessWord": "The word contribution has been deleted.",
+      "deleteSuccessVerb": "The verb contribution has been deleted.",
+      "deleteError": "An error occurred while deleting the contribution."
+    }
+  }
+  }
+  ,
+"pagination": {
+  "ariaLabel": "Results pagination",
+  "prev": "Previous",
+  "next": "Next",
+  "gotoLabel": "Page",
+  "gotoAriaLabel": "Go to page (1 to {total})",
+  "summary": "{start}–{end} of {total} result(s)",
+  "summaryNoPageSize": "{total} result(s)",
+  "empty": "No results to display"
+}
+
+
+
+
+
+
+
+
+
+
+}

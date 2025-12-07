@@ -1,0 +1,685 @@
+{
+  "app.name": "Lexikongo — Kikongo 词典",
+  "app.tagline": "Kikongo · 法语 · 英语 · 音标",
+
+  "home.title": "Lexikongo — Kikongo 词典",
+  "home.description": "在线 Kikongo 词典：单词、动词和表达，附法语和英语翻译，以及发音和音标。",
+  "home.keywords": "lexikongo, kikongo 词典, kikongo 法语, kikongo 英语, kikongo 词汇, kikongo 音标",
+
+  "layout.contact.phone": "电话",
+  "layout.contact.email": "电子邮箱",
+
+  "nav.home": "首页",
+  "nav.verbs": "动词",
+  "nav.words": "单词",
+  "nav.expressions": "表达",
+  "nav.login": "登录",
+  "nav.logout": "退出登录",
+  "nav.profile": "我的资料",
+  "nav.dashboard": "控制面板",
+  "nav.contributor": "贡献者专区",
+  "nav.admin": "后台管理",
+  "nav.profileTitle": "查看我的资料",
+  "nav.connectedAs": "当前登录为",
+  "nav.openMenu": "打开菜单",
+  "nav.closeMenu": "关闭菜单",
+  "nav.contribute": "参与贡献",
+
+  "verbs.index.title": "Kikongo 动词",
+  "verbs.index.description": "Kikongo 动词列表，包含法语和英语翻译以及音标转写。",
+  "verbs.index.keywords": "kikongo 动词, kikongo 变位, 动词词典",
+
+  "verbs.detail.title": "Kikongo 动词：{verb}",
+  "verbs.detail.description": "Kikongo 动词「{verb}」的释义、例句以及法语和英语翻译。",
+  "verbs.detail.keywords": "kikongo 动词 {verb}, kikongo 词典, kikongo 变位",
+
+  "words.index.title": "Kikongo 单词",
+  "words.index.description": "Kikongo 词汇表：单词、释义、法语和英语翻译以及音标。",
+  "words.index.keywords": "kikongo 单词, kikongo 词汇, kikongo 词汇表",
+
+  "words.detail.title": "Kikongo 单词：{word}",
+  "words.detail.description": "Kikongo 单词「{word}」的释义以及法语和英语翻译。",
+  "words.detail.keywords": "kikongo 单词 {word}, kikongo 词典, kikongo 词汇",
+
+  "expressions.index.title": "Kikongo 表达",
+  "expressions.index.description": "Kikongo 中的惯用语和实用短语，附法语和英语翻译。",
+  "expressions.index.keywords": "kikongo 表达, kikongo 短语, kikongo 会话",
+
+  "login.title": "登录",
+  "login.description": "登录以管理个人资料并为词典做出贡献。",
+  "register.title": "注册",
+  "register.description": "创建账号，为 Lexikongo 词典做出贡献。",
+  "profile.title": "我的资料",
+  "profile.description": "查看并更新你的 Lexikongo 账号信息。",
+
+  "home": {
+    "hero": {
+      "badge": "Kikongo 词典 · FR · EN",
+      "subtitle": "Kikongo · 法语 · 英语词典，附音标。一个用于学习、探索并共同保护 Kikongo 语言遗产的活跃资源库。",
+      "ctaWords": "浏览单词",
+      "ctaVerbs": "探索动词",
+      "hintPrefix": "你也可以浏览",
+      "hintExpressions": "表达",
+      "hintSeparator": "或查看",
+      "hintDoc": "贡献者文档",
+      "sideAria": "快速访问和附加信息"
+    },
+    "cards": {
+      "contribute": {
+        "title": "参与完善词汇库",
+        "body": "添加新的单词、动词或表达，帮助社区丰富数据库。",
+        "link": "进入贡献者专区"
+      },
+      "login": {
+        "title": "登录",
+        "body": "查看你的控制面板、提交记录和贡献活动。",
+        "link": "登录"
+      }
+    },
+    "seo": {
+      "title": "Lexikongo — Kikongo · 法语 · 英语词典",
+      "description": "Lexikongo 是一部在线 Kikongo · 法语 · 英语词典，附音标。探索 Kikongo 单词、动词和表达，并为语言保护做出贡献。",
+      "ogTitle": "Lexikongo — 在线 Kikongo 词典",
+      "ogDescription": "一个用于发现、练习和传承 Kikongo 语言的现代资源：单词、动词、表达和音标。"
+    },
+    "lastExpressions": {
+  "loading": "正在加载最新贡献…",
+  "error": "无法获取最新贡献。",
+  "total": "{total} 条新表达",
+  "details": "其中包含 {words} 个名词和 {verbs} 个动词！"
+}
+
+
+  },
+  "common.langLine": "基孔戈语 · 法语 · 英语 · 音标"
+,"layout.header.logoAlt": "站点标志"
+,
+    "words.list.title": "单词列表",
+  "words.list.subtitle": "浏览基孔戈语单词，包括复数形式、音标以及对应的法语和英语翻译。",
+  "words.list.count": "{n} 个词条 | {n} 个词条",
+  "words.list.searchLabel": "搜索单词",
+  "words.list.searchPlaceholder": "单词、复数形式、法语或英语翻译…",
+  "words.list.viewCards": "卡片视图",
+  "words.list.viewCardsAria": "以卡片形式显示单词",
+  "words.list.loading": "正在加载单词…",
+  "words.list.empty": "目前没有找到任何单词。",
+  "words.list.caption": "每一行展示一个基孔戈语单词（单数和复数）、其音标以及对应的法语和英语翻译。",
+  "words.list.column.singular": "单词",
+  "words.list.column.plural": "复数",
+  "words.list.column.phonetic": "音标",
+  "words.list.column.fr": "法语",
+  "words.list.column.en": "英语",
+  "words.list.rowAria": "查看单词 {word} 的详细信息",
+  "words.cards.titleSuffix": "– 卡片视图",
+"words.cards.viewTable": "表格视图",
+"words.cards.viewTableAria": "以表格形式显示单词",
+"words": {
+  "cards": {
+    "titleSuffix": "– 卡片视图",
+    "viewTable": "表格视图",
+    "viewTableAria": "以表格形式显示单词",
+    "viewDetails": "查看词条",
+    "viewCards": "卡片视图"
+  },
+    "page": {
+      "eyebrow": "Lexikongo · 基孔戈语单词列表",
+      "title": "探索基孔戈语单词",
+      "subtitle": "浏览基孔戈语单词及其复数形式、音标和法语、英语翻译。由社区共同建设和丰富。",
+      "primaryCta": "开始搜索",
+      "secondaryCta": "为词典做出贡献"
+    },
+     "meta": {
+    "title": "基孔戈语词汇列表 – Lexikongo",
+    "description": "查看基孔戈语词汇列表，包括其复数形式、音标转写，以及对应的法语和英语翻译。"
+  }
+}
+,
+
+  "verbs.list.title": "动词列表",
+  "verbs.list.subtitle.prefix": "浏览带有助词",
+  "verbs.list.subtitle.suffix": "的不定式基孔戈语动词，以及其发音和法语、英语翻译。",
+  "verbs.list.count": "数据库中有 {n} 个动词 | 数据库中有 {n} 个动词",
+  "verbs.list.searchLabel": "搜索动词",
+  "verbs.list.searchPlaceholder": "动词，法语或英语翻译…",
+  "verbs.list.viewCards": "卡片视图",
+  "verbs.list.viewCardsAria": "以卡片形式显示动词",
+  "verbs.list.loading": "正在加载动词…",
+  "verbs.list.empty": "目前没有找到任何动词。",
+  "verbs.list.caption": "每一行显示一个带 ku 的基孔戈语不定式动词，它的音标，以及对应的法语和英语翻译。",
+  "verbs.list.column.verb": "动词",
+  "verbs.list.column.phonetic": "音标",
+  "verbs.list.column.fr": "法语",
+  "verbs.list.column.en": "英语",
+  "verbs.list.rowAria": "查看动词 ku {verb} 的详细信息",
+  "verbs.cards.titleSuffix": "– 卡片视图",
+"verbs.cards.viewTable": "表格视图",
+"verbs.cards.viewTableAria": "以表格形式显示动词",
+"verbs.list.viewOneVerb": "查看动词",
+"expressions.list.title": "所有表达",
+"expressions.list.subtitle": "一目了然浏览基孔戈语的单词和动词，以及它们的音标和法语、英语翻译。",
+"expressions.list.count": "显示 {n} 条表达",
+
+"expressions.list.filterAll": "全部",
+"expressions.list.filterWords": "单词",
+"expressions.list.filterVerbs": "动词",
+
+"expressions.list.searchLabel": "搜索",
+"expressions.list.searchPlaceholder": "单词、动词、法语或英语翻译…",
+
+"expressions.list.viewCards": "卡片视图",
+"expressions.list.viewCardsAria": "以卡片形式显示表达",
+
+"expressions.list.loading": "正在加载表达…",
+"expressions.list.empty": "没有找到符合条件的表达。",
+"expressions.list.caption": "每一行表示一个基孔戈语的单词或动词，以及其音标和法语、英语翻译。",
+
+"expressions.list.column.type": "类型",
+"expressions.list.column.expression": "表达",
+"expressions.list.column.phonetic": "音标",
+"expressions.list.column.fr": "法语",
+"expressions.list.column.en": "英语",
+
+"expressions.list.badge.word": "单词",
+"expressions.list.badge.verb": "动词",
+
+"expressions.list.rowAriaWord": "查看单词 {word} 的详细信息",
+"expressions.list.rowAriaVerb": "查看动词 ku {verb} 的详细信息",
+"expressions.cards.titleSuffix": "– 卡片视图",
+"expressions.cards.viewTable": "表格视图",
+"expressions.cards.viewTableAria": "返回表达的表格视图",
+"expressions.cards.viewDetails": "查看详情",
+
+"expressions.cards.subtitle": "一目了然浏览 Kikongo 语中的单词和动词，以及它们的音标和法语、英语翻译。",
+"expressions.cards.count": "{n} 条表达 | {n} 条表达",
+"expressions.cards.cta": "查看条目",
+
+  "verbs": {
+    "page": {
+      "eyebrow": "Lexikongo · 基孔戈语动词列表",
+      "title": "动词列表",
+      "subtitle": "浏览基孔戈语动词及其音标转写，以及对应的法语和英语翻译。非常适合学习、复习和编写教学资料。",
+      "ctaTitle": "没找到你要查的动词？",
+      "ctaText": "通过提交新的基孔戈语动词、它们的翻译和用法示例，帮助丰富词库。每一份贡献都在帮助社区学习并传承这门语言。",
+      "ctaButton": "成为贡献者"
+    },
+    "meta": {
+      "title": "基孔戈语动词列表 – Lexikongo",
+      "description": "探索基孔戈语动词的读音以及其法语和英语翻译，是学习和教授这门语言的实用工具。"
+    },
+     "cards": {
+    "titleSuffix": "– 卡片视图",
+    "viewTable": "表格视图",
+    "viewTableAria": "以表格形式显示动词",
+    "viewDetails": "查看动词"
+  }
+  },
+  
+  "expressions": {
+    "page": {
+      "eyebrow": "Lexikongo · 基孔戈语单词和动词列表",
+      "title": "基孔戈语单词和动词列表",
+      "subtitle": "浏览 Lexikongo 数据库中的基孔戈语单词和动词，以及它们的音标转写和法语、英语翻译。",
+      "ctaSearch": "开始搜索",
+      "ctaContribute": "为词典做贡献",
+      "metaLanguages": "基孔戈语 · 法语 · 英语 · 音标",
+      "listTitle": "所有表达条目",
+      "listSubtitle": "当前在 Lexikongo 词典中可用的所有基孔戈语单词和动词条目总览。",
+      "bottomCtaTitle": "找不到你要查的表达？",
+      "bottomCtaText": "通过添加新的基孔戈语单词或动词及其翻译和用法示例，帮助丰富这个词汇表。"
+    },
+    "meta": {
+      "title": "基孔戈语单词和动词列表 – Lexikongo",
+      "description": "探索基孔戈语单词和动词，以及它们的音标和法语、英语翻译。"
+    },
+     "cards": {
+      "titleSuffix": "– 卡片视图",
+      "subtitle": "一目了然浏览基孔戈语的单词和动词及其发音，以及对应的法语和英语翻译。",
+      "count": "找到 {count} 条表达",
+      "viewTable": "表格视图",
+      "viewTableAria": "以表格形式显示表达",
+      "cta": "查看详情"
+    }
+  },
+  "common.lang.fr": "法语",
+"common.lang.en": "英语",
+ "actionsBar": {
+    "global": {
+      "ariaLabel": "字典的快速操作和快捷方式"
+    },
+    "admin": {
+      "title": "管理员操作",
+      "ariaLabel": "Lexikongo 管理员操作",
+      "addWord": "添加单词",
+      "addVerb": "添加动词",
+      "addUser": "添加用户"
+    },
+    "contrib": {
+      "title": "贡献者操作",
+      "ariaLabel": "Lexikongo 贡献者操作",
+      "addWord": "添加单词",
+      "addVerb": "添加动词",
+      "board": "贡献者空间",
+        "dashboard": {
+    "actions": {
+      "submissions": {
+        "title": "管理你的贡献",
+        "text": "查看你提交的所有单词和动词，并进行修改或补充说明。",
+        "link": "查看你的贡献"
+      }
+    }
+  }
+    },
+    "shortcuts": {
+      "title": "搜索和列表快捷方式",
+      "ariaLabel": "搜索和列表的快捷方式",
+      "searchWords": "搜索单词",
+      "searchVerbs": "搜索动词",
+      "listWords": "单词列表",
+      "listVerbs": "动词列表",
+      "listExpressions": "单词和动词列表",
+      "contribute": "在 Lexikongo 上贡献"
+    },
+    "common": {
+      "backHome": "返回首页"
+    }
+  }, 
+  "pageHero": {
+  "sideAria": "快捷访问和附加信息"
+},
+"auth": {
+      "login": {
+        "title": "登录",
+        "subtitle": "登录以访问你的 Lexikongo 空间。",
+        "identifierLabel": "邮箱或用户名",
+        "identifierPlaceholder": "请输入邮箱或用户名",
+        "passwordLabel": "密码",
+        "passwordPlaceholder": "请输入密码",
+        "submit": "登录",
+        "submitting": "正在登录…",
+        "registerLink": "创建账户",
+        "forgotLink": "忘记密码？",
+        "showPassword": "显示密码",
+        "hidePassword": "隐藏密码",
+        "showPasswordText": "显示",
+        "hidePasswordText": "隐藏",
+        "error": {
+          "requiredFields": "请填写所有字段。",
+          "generic": "登录失败，请检查你的账号信息。"
+        },
+"heroDescription": "登录你的 Lexikongo 空间，参与构建基孔戈语词典，管理你的投稿，并关注项目的发展。",
+"kicker": "会员空间 · 登录",
+"pageTitle": "登录 Lexikongo",
+"sideAria": "关于账号信息以及登录 Lexikongo 的优势",
+"sideBenefit1": "提交新的基孔戈语单词、动词和表达。",
+"sideBenefit2": "跟踪你的贡献及其审核状态。",
+"sideBenefit3": "帮助构建一个鲜活且协作的基孔戈语词典。",
+"sideTitle": "为什么要登录？",
+"meta": {
+  "title": "登录 · Lexikongo",
+  "description": "登录你的 Lexikongo 空间，提交新的基孔戈语单词、动词或表达，管理你的贡献，并关注协作词典的演变。"
+},
+"metaSecurity": "你的电子邮箱仅用于管理你的账号并激活你的 Lexikongo 个人资料。"
+
+      },
+       "register": {
+      "meta": {
+        "title": "注册 · Lexikongo",
+        "description": "创建你的 Lexikongo 帐号，提交基孔戈语的词汇、动词和表达，并跟踪你的贡献。"
+      },
+      "pageTitle": "创建帐号",
+      "intro": "加入 Lexikongo 社区，一起完善词典并保存你的收藏。",
+      "emailConfirmLabel": "邮箱验证",
+      "emailConfirmHint": "注册完成后，你会收到一封包含验证链接的邮件。点击链接后，你的帐号将会被激活。",
+      "title": "注册",
+      "subtitle": "创建帐号以访问你的 Lexikongo 空间。",
+      "usernameLabel": "用户名",
+      "usernamePlaceholder": "请选择一个用户名",
+      "emailLabel": "电子邮箱地址",
+      "emailPlaceholder": "请输入有效的邮箱地址",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "请选择一个安全的密码",
+      "submit": "创建我的帐号",
+      "loginLink": "已经有帐号？登录",
+      "success": "注册成功！请检查邮箱并激活你的帐号。",
+      "error": {
+        "requiredFields": "请填写所有必填字段。",
+        "generic": "创建帐号时出错，请稍后再试。"
+      }
+    }
+    },
+    
+"profile": {
+  "eyebrow": "会员区域 · 个人资料",
+  "title": "用户资料",
+  "subtitle": "管理你的 Lexikongo 账户信息。",
+  "sideAria": "账户摘要、角色以及 Lexikongo 词典快捷方式",
+  "fallbackName": "Lexikongo 用户",
+  "actions": {
+    "expressions": "浏览词汇和动词",
+     "editProfile": "编辑我的资料",
+      "deleteAccount": "删除我的账户"
+  },
+  "meta": {
+    "title": "用户资料 | Lexikongo",
+    "description": "查看并管理你的 Lexikongo 账户信息（资料、角色和安全）。",
+    "ogTitle": "用户资料 – Lexikongo",
+    "ogDescription": "Lexikongo 会员区域：资料、角色和账户信息。"
+  },
+  "metaSecurity": "你的个人信息会保持私密，绝不会被分享。",
+  "summary": {
+    "title": "账户摘要",
+    "username": "用户名",
+    "email": "电子邮箱地址",
+    "emailUnknown": "未填写",
+    "memberSince": "会员自",
+    "roles": "角色",
+    "editProfile": "编辑我的个人资料"
+  },
+  "memberSince": {
+    "unknown": "日期未知"
+  },
+  "section": {
+    "account": {
+      "title": "账户信息",
+      "subtitle": "这些信息来自你当前的 Lexikongo 账户。",
+      "username": "用户名",
+      "usernameHint": "此名称可能会显示在你公开贡献的内容旁边。",
+      "email": "电子邮箱地址",
+      "emailUnknown": "未填写",
+      "emailHint": "我们仅将其用于登录和账户安全。"
+    },
+    "roles": {
+      "title": "角色和权限",
+      "subtitle": "角色决定你在 Lexikongo 上可以执行的操作。"
+    },
+    "security": {
+      "title": "账户安全",
+      "subtitle": "使用强且唯一的密码来保护你的账户。"
+    }
+  },
+  "roleLabels": {
+    "user": "用户",
+    "contributor": "贡献者",
+    "admin": "管理员"
+  },
+  "roles": {
+    "user": {
+      "desc": "可以查看词典并使用搜索工具。"
+    },
+    "contributor": {
+      "desc": "可以提交新的 Kikongo 单词、动词和表达。"
+    },
+    "admin": {
+      "desc": "可以管理用户、内容以及词典配置。"
+    }
+  },
+    "delete": {
+      "title": "删除我的账户",
+      "message": "此操作不可撤销。您的 Lexikongo 账户及相关信息将被永久删除，无法恢复。",
+      "confirm": "永久删除我的账户",
+      "cancel": "取消",
+      "success": "您的账户已成功删除。",
+      "error": "删除账户时发生错误，请稍后重试。"
+    }
+},
+"details": {
+  "common": {
+    "loading": "正在加载词条…",
+    "backToList": "返回表达列表",
+    "author": "作者",
+    "unknown": "未知",
+    "createdAt": "创建日期",
+    "kikongoData": "基孔戈语数据",
+    "phonetic": "音标",
+    "translations": "翻译",
+    "fr": "法语",
+    "en": "英语",
+    "translationHint": "翻译中可能包含多个意义细微差别，用逗号分隔。",
+    "backExpressions": "查看单词和动词列表",
+    "searchWords": "搜索单词",
+    "searchVerbs": "搜索动词"
+  },
+  "word": {
+    "label": "单词",
+    "subtitle": "基孔戈语单词的详细词条，包括音标、名词类别及其翻译。",
+    "singular": "单数",
+    "plural": "复数",
+    "nominalClass": "名词类别",
+    "root": "词根",
+    "numberVariability": {
+      "label": "数的变化",
+      "singular_only": "仅单数",
+      "plural_only": "仅复数",
+      "invariable": "数不变",
+      "variable": "数可变"
+    },
+    "editCta": "编辑此词"
+  },
+  "verb": {
+    "label": "动词",
+    "subtitle": "基孔戈语动词的详细词条，包括音标、词根及其翻译。",
+    "infinitive": "不定式",
+    "root": "词根",
+    "suffix": "词尾",
+    "editCta": "编辑此动词"
+  }
+},
+ "contributor": {
+    "addWord": {
+      "eyebrow": "贡献者空间 · 词条",
+      "title": "提交新词",
+      "subtitle": "添加一个基孔戈语单词，并填写它的名词类别以及对应的法语和/或英语释义。",
+      "helpRequired": "带有 * 标记的字段为必填项。",
+      "sections": {
+        "word": "基孔戈语单词",
+        "translations": "翻译",
+        "translationsHint": "请至少添加一条法语或英语翻译。"
+      },
+      "fields": {
+        "singular": {
+          "label": "单数形式"
+        },
+        "plural": {
+          "label": "复数形式",
+          "hint": "如果该词没有特别的复数形式，可以留空。"
+        },
+        "phonetic": {
+          "label": "发音 / 音标",
+          "placeholder": "/…/",
+          "hint": "可以填写近似读音（IPA 或简单标注）。"
+        },
+        "classId": {
+          "label": "名词类别",
+          "placeholderSelect": "— 请选择一个类别 —",
+          "placeholderInput": "名词类别 ID",
+          "hint": "选择或填写与该词对应的名词类别。"
+        },
+        "meaningFr": {
+          "label": "法语"
+        },
+        "meaningEn": {
+          "label": "英语"
+        }
+      },
+      "actions": {
+        "submit": "提交词条",
+        "submitting": "正在提交…",
+        "cancel": "取消并返回贡献者空间"
+      },
+      "errors": {
+        "singularRequired": "单数形式为必填项。",
+        "classIdRequired": "名词类别为必填项。",
+        "classIdInvalid": "名词类别必须是有效的标识符。",
+        "translationsRequired": "请至少添加一条法语或英语翻译。",
+        "mustBeLoggedIn": "提交词条前需要先登录。"
+      },
+      "messages": {
+        "success": "您的词条已保存，感谢您的贡献！",
+        "errorGeneric": "提交词条时发生错误。"
+      }
+    },
+      "addVerb": {
+    "eyebrow": "贡献者空间 · 动词",
+    "title": "提交新动词",
+    "subtitle": "添加一个基孔戈语动词，填写它的词根、可能的派生形式，以及对应的法语和/或英语释义。",
+    "helpRequired": "带有 * 标记的字段为必填项。",
+    "sections": {
+      "verb": "基孔戈语动词",
+      "translations": "翻译",
+      "translationsHint": "请至少添加一条法语或英语翻译。"
+    },
+    "fields": {
+      "name": {
+        "label": "动词（基础形式）"
+      },
+      "root": {
+        "label": "词根",
+        "hint": "例如，不带前缀或后缀的动词词干。"
+      },
+      "suffix": {
+        "label": "词尾 / 后缀",
+        "hint": "如果该动词没有特殊词尾，可以留空。"
+      },
+      "phonetic": {
+        "label": "发音 / 音标",
+        "placeholder": "/…/",
+        "hint": "可以填写近似读音（IPA 或简单标注）。"
+      },
+      "flags": {
+        "label": "动词类型",
+        "active": "基础 / 主动动词",
+        "derived": "派生动词",
+        "hint": "如果该动词是由其他动词派生而来，请勾选“派生动词”。"
+      },
+      "derivedFrom": {
+        "label": "源动词（如为派生动词）",
+        "placeholder": "源动词 ID 或内部标识",
+        "hint": "可选：填写该动词所派生自的源动词（若知道，可使用 ID 或内部编码）。"
+      },
+      "derivedVerbType": {
+        "label": "派生类型",
+        "placeholder": "派生动词类型或 ID",
+        "hint": "可选：如已知，可说明派生类型（如使役、互相、反身等）。"
+      },
+      "meaningFr": {
+        "label": "法语"
+      },
+      "meaningEn": {
+        "label": "英语"
+      }
+    },
+    "actions": {
+      "submit": "提交动词",
+      "submitting": "正在提交…",
+      "cancel": "取消并返回贡献者空间"
+    },
+    "errors": {
+      "nameRequired": "动词为必填项。",
+      "rootRequired": "动词词根为必填项。",
+      "translationsRequired": "请至少添加一条法语或英语翻译。",
+      "mustBeLoggedIn": "提交动词前需要先登录。"
+    },
+    "messages": {
+      "success": "您的动词已保存，感谢您的贡献！",
+      "errorGeneric": "提交动词时发生错误。"
+    }
+  },
+    "submissions": {
+    "hero": {
+      "eyebrow": "贡献者空间 · 贡献记录",
+      "title": "你的贡献",
+      "subtitle": "查看你在 Lexikongo 提交的所有单词和动词。",
+      "meta": "在审核通过之前，你可以修改或删除这些待审核的贡献。",
+      "ctaAddWord": "提交新单词",
+      "ctaAddVerb": "提交新动词"
+    },
+    "seo": {
+      "title": "你的贡献 – Lexikongo",
+      "description": "在 Lexikongo 字典中查看并管理你提交的单词和动词。"
+    },
+    "sections": {
+      "words": {
+        "title": "已提交的单词",
+        "intro": "你提交到字典中的单词列表。",
+        "loading": "正在加载你提交的单词…",
+        "empty": "你还没有提交任何单词。",
+        "error": "无法获取你提交的单词。",
+        "caption": "贡献者提交的单词列表。"
+      },
+      "verbs": {
+        "title": "已提交的动词",
+        "intro": "你提交到字典中的动词列表。",
+        "loading": "正在加载你提交的动词…",
+        "empty": "你还没有提交任何动词。",
+        "error": "无法获取你提交的动词。",
+        "caption": "贡献者提交的动词列表。"
+      }
+    },
+    "table": {
+      "headers": {
+        "word": "单词",
+        "class": "类别",
+        "translations": "翻译",
+        "status": "状态",
+        "createdAt": "创建时间",
+        "updatedAt": "更新时间",
+        "actions": "操作",
+        "verb": "动词",
+        "root": "词根"
+      },
+      "labels": {
+        "fr": "法语",
+        "en": "英语"
+      },
+      "noTranslations": "尚未填写翻译",
+      "wordPlural": "复数形式：{plural}",
+      "verbSuffix": "词尾：{suffix}",
+      "actions": {
+        "edit": "编辑",
+        "delete": "删除"
+      }
+    },
+    "status": {
+      "pending": "待审核"
+    },
+    "messages": {
+      "deleteConfirmWord": "确定要删除单词「{word}」吗？此操作不可恢复。",
+      "deleteConfirmVerb": "确定要删除动词「{verb}」吗？此操作不可恢复。",
+      "deleteSuccessWord": "单词贡献已删除。",
+      "deleteSuccessVerb": "动词贡献已删除。",
+      "deleteError": "删除时发生错误。"
+    }
+  }
+  },
+  "admin": {
+  "word": {
+    "add": {
+      "meta": "管理 · 新增词语",
+      "pageTitle": "管理 · 新增词语",
+      "submit": "创建此词语",
+      "saving": "正在保存…",
+      "reset": "重置",
+      "success": "词语创建成功。",
+      "errorRequiredSingular": "单数形式为必填。",
+      "errorSave": "创建词语时出错。",
+      "seoTitle": "管理 · 新增词语 – Lexikongo",
+      "seoDescription": "管理面板 · 新增一条基孔戈词语（形式、名词类别、音标、翻译）。"
+    },
+    "placeholders": {
+      "translationFr": "法语含义，用逗号分隔",
+      "translationEn": "英语含义，用逗号分隔"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+}
+
+
