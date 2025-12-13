@@ -4,7 +4,7 @@ const SITE_URL =
   process.env.NUXT_PUBLIC_SITE_URL ||
   process.env.BASE_URL ||
   process.env.APP_URL ||
-  "https://lexikongo.fr";
+  "https://lexilingala.vercel.app";
 
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
@@ -46,7 +46,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      titleTemplate: "%s · Lexikongo",
+      titleTemplate: "%s · Lexilingala",
       meta: [
         { name: "viewport", content: "width=device-width, initial-scale=1" },
         { name: "theme-color", content: "#0f766e" },
@@ -54,7 +54,7 @@ export default defineNuxtConfig({
         {
           name: "description",
           content:
-            "Lexikongo · Dictionnaire Kikongo — Français/Anglais & phonétique",
+            "Lexilingala · Dictionnaire Lingala — Français/Anglais & phonétique",
         },
       ],
       link: [
@@ -74,10 +74,10 @@ export default defineNuxtConfig({
     // publiques (exposées au client)
     public: {
       siteUrl: SITE_URL,
-      siteName: process.env.NUXT_PUBLIC_SITE_NAME || "Lexikongo",
+      siteName: process.env.NUXT_PUBLIC_SITE_NAME || "Lexilingala",
       siteDescription:
         process.env.NUXT_PUBLIC_SITE_DESC ||
-        "Dictionnaire Kikongo · FR/EN & phonétique",
+        "Dictionnaire Lingala · FR/EN & phonétique",
       defaultLocale: process.env.NUXT_PUBLIC_DEFAULT_LOCALE || "fr",
 
       // Paiements
@@ -138,7 +138,7 @@ export default defineNuxtConfig({
     manifest: {
       name: "Lexikongo",
       short_name: "Lexikongo",
-      description: "Dictionnaire Kikongo — Français/Anglais & phonétique",
+      description: "Dictionnaire Lingala — Français/Anglais & phonétique",
       theme_color: "#0f766e",
       background_color: "#ffffff",
       display: "standalone",

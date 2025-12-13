@@ -238,7 +238,7 @@
 
             <h3 class="expr-card__title">
               <template v-if="expr.type === 'verb'">
-                <span class="expr-card__ku">ku</span>
+                <span class="expr-card__ku">ko</span>
                 <span class="expr-card__main expr-card__main--verb">
                   {{ expr.singular || '—' }}
                 </span>

@@ -1,682 +1,1752 @@
 {
-  "app.name": "Lexikongo — Словарь языка киконго",
-  "app.tagline": "Киконго · Французский · Английский · Фонетика",
-
-  "home.title": "Lexikongo — Словарь языка киконго",
-  "home.description": "Онлайн-словарь киконго: слова, глаголы, выражения, переводы на французский и английский языки, с произношением и фонетикой.",
-  "home.keywords": "lexikongo, словарь киконго, kikongo french, kikongo english, лексика киконго, фонетика киконго",
-
-  "layout.contact.phone": "Телефон",
-  "layout.contact.email": "Электронная почта",
-
-  "nav.home": "Главная",
-  "nav.verbs": "Глаголы",
-  "nav.words": "Слова",
-  "nav.expressions": "Выражения",
-  "nav.login": "Войти",
-  "nav.logout": "Выйти",
-  "nav.profile": "Мой профиль",
-  "nav.dashboard": "Панель управления",
-  "nav.contributor": "Раздел для участников",
-  "nav.admin": "Администрирование",
-  "nav.profileTitle": "Посмотреть мой профиль",
-  "nav.connectedAs": "Вы вошли как",
-  "nav.openMenu": "Открыть меню",
-  "nav.closeMenu": "Закрыть меню",
-  "nav.contribute": "Внести вклад",
-
-  "verbs.index.title": "Глаголы на киконго",
-  "verbs.index.description": "Список глаголов языка киконго с переводами на французский и английский языки и фонетической транскрипцией.",
-  "verbs.index.keywords": "глаголы киконго, спряжение киконго, словарь глаголов",
-
-  "verbs.detail.title": "Глагол на киконго: {verb}",
-  "verbs.detail.description": "Определение, примеры и переводы глагола на киконго «{verb}» на французский и английский языки.",
-  "verbs.detail.keywords": "глагол киконго {verb}, словарь киконго, спряжение киконго",
-
-  "words.index.title": "Слова на киконго",
-  "words.index.description": "Лексика языка киконго: слова, значения, переводы на французский и английский языки и фонетика.",
-  "words.index.keywords": "слова киконго, словарный запас киконго, лексика киконго",
-
-  "words.detail.title": "Слово на киконго: {word}",
-  "words.detail.description": "Определение и переводы слова на киконго «{word}» на французский и английский языки.",
-  "words.detail.keywords": "слово киконго {word}, словарь киконго, словарный запас киконго",
-
-  "expressions.index.title": "Выражения на киконго",
-  "expressions.index.description": "Идиоматические выражения и полезные фразы на киконго с переводами на французский и английский языки.",
-  "expressions.index.keywords": "выражения киконго, фразы киконго, разговорный киконго",
-
-  "login.title": "Войти",
-  "login.description": "Войдите, чтобы управлять своим профилем и вносить вклад в словарь.",
-  "register.title": "Регистрация",
-  "register.description": "Создайте учетную запись, чтобы вносить вклад в словарь Lexikongo.",
-  "profile.title": "Мой профиль",
-  "profile.description": "Просматривайте и обновляйте информацию своей учетной записи Lexikongo.",
-
+  "app.name": "Lexilingala — Dictionnaire Lingala",
+  "app.tagline": "Lingala · Français · Anglais · Phonétique",
+  "home.title": "Lexilingala — Dictionnaire Lingala",
+  "home.description": "Dictionnaire Lingala en ligne : mots, verbes, expressions, traductions en français et en anglais, avec prononciation et phonétique.",
+  "home.keywords": "lexilingala, dictionnaire lingala, lingala français, lingala anglais, lexique lingala, phonétique lingala",
+  "layout.contact.phone": "Téléphone",
+  "layout.contact.email": "E-mail",
+  "nav.home": "Accueil",
+  "nav.verbs": "Verbes",
+  "nav.words": "Mots",
+  "nav.expressions": "Expressions",
+  "nav.login": "Connexion",
+  "nav.logout": "Déconnexion",
+  "nav.profile": "Mon profil",
+  "nav.dashboard": "Tableau de bord",
+  "nav.contributor": "Espace contributeur",
+  "nav.admin": "Administration",
+  "nav.profileTitle": "Voir mon profil",
+  "nav.connectedAs": "Connecté en tant que",
+  "nav.openMenu": "Ouvrir le menu",
+  "nav.closeMenu": "Fermer le menu",
+  "nav.contribute": "Contribuer",
+  "verbs.index.title": "Verbes en lingala",
+  "verbs.index.description": "Liste des verbes lingala avec leur traduction en français, en anglais et la phonétique.",
+  "verbs.index.keywords": "verbes lingala, conjugaison lingala, dictionnaire de verbes",
+  "verbs.detail.title": "Verbe lingala : {verb}",
+  "verbs.detail.description": "Définition, exemples et traductions du verbe lingala « {verb} » en français et en anglais.",
+  "verbs.detail.keywords": "verbe lingala {verb}, dictionnaire lingala, conjugaison lingala",
+  "words.index.title": "Mots en lingala",
+  "words.index.description": "Lexique lingala : mots, sens, traductions en français et en anglais, et phonétique.",
+  "words.index.keywords": "mots lingala, vocabulaire lingala, lexique lingala",
+  "words.detail.title": "Mot lingala : {word}",
+  "words.detail.description": "Définition et traductions du mot lingala « {word} » en français et en anglais.",
+  "words.detail.keywords": "mot lingala {word}, dictionnaire lingala, vocabulaire lingala",
+  "words": {
+    "cards": {
+      "titleSuffix": "– vue cartes",
+      "viewTable": "Vue tableau",
+      "viewTableAria": "Afficher les mots sous forme de tableau",
+      "viewDetails": "Voir la fiche",
+      "viewCards": "Vue cartes",
+      "bottomCtaTitle": "Vous ne trouvez pas un mot dans le lexique ?",
+      "bottomCtaText": "Lexilingala est un dictionnaire vivant. Proposez de nouveaux mots, expressions ou verbes pour enrichir la langue Lingala en ligne."
+    },
+    "page": {
+      "eyebrow": "Lexilingala · Liste des mots en lingala",
+      "title": "Découvrir les mots en Lingala",
+      "subtitle": "Parcourez le lexique des mots en Lingala avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais. Construit et enrichi par la communauté.",
+      "primaryCta": "Commencer une recherche",
+      "secondaryCta": "Contribuer au dictionnaire",
+      "metaLanguages": "Lingala · Français · Anglais · Phonétique",
+      "bottomCtaTitle": "Vous ne trouvez pas un mot dans le lexique ?",
+      "bottomCtaText": "Lexilingala est un dictionnaire vivant. Proposez de nouveaux mots, expressions ou verbes pour enrichir la langue Lingala en ligne."
+    },
+    "meta": {
+      "title": "Liste des mots en Lingala – Lexilingala",
+      "description": "Découvrez la liste des mots en Lingala avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais."
+    }
+  },
+  "expressions.index.title": "Expressions en lingala",
+  "expressions.index.description": "Expressions idiomatiques et phrases utiles en lingala avec traduction en français et en anglais.",
+  "expressions.index.keywords": "expressions lingala, phrases lingala, conversation lingala",
+  "login.title": "Connexion",
+  "login.description": "Connectez-vous pour gérer votre profil et contribuer au dictionnaire.",
+  "register.title": "Inscription",
+  "register.description": "Créez un compte pour contribuer au dictionnaire Lexilingala.",
+  "profile.title": "Mon profil",
+  "profile.description": "Consultez et mettez à jour les informations de votre compte Lexilingala.",
   "home": {
     "hero": {
-      "badge": "Словарь киконго · FR · EN",
-      "subtitle": "Словарь киконго · Французский · Английский с фонетикой. Живая база для изучения, исследования и сохранения языкового наследия киконго.",
-      "ctaWords": "Просмотреть слова",
-      "ctaVerbs": "Открыть глаголы",
-      "hintPrefix": "Вы также можете просматривать",
-      "hintExpressions": "выражения",
-      "hintSeparator": "или прочитать",
-      "hintDoc": "документацию для участников",
-      "sideAria": "Быстрый доступ и дополнительная информация"
+      "badge": "Dictionnaire Lingala · FR · EN",
+      "subtitle": "Dictionnaire Lingala · Français · Anglais avec phonétique. Une base vivante pour apprendre, explorer et contribuer au patrimoine linguistique lingala.",
+      "ctaWords": "Explorer les mots",
+      "ctaVerbs": "Découvrir les verbes",
+      "hintPrefix": "Vous pouvez aussi parcourir",
+      "hintExpressions": "les expressions",
+      "hintSeparator": "ou consulter",
+      "hintDoc": "la documentation contributeur",
+      "sideAria": "Accès rapide et informations complémentaires"
     },
     "cards": {
       "contribute": {
-        "title": "Внести вклад в лексикон",
-        "body": "Добавляйте новые слова, глаголы и выражения и помогайте сообществу пополнять базу.",
-        "link": "Перейти в раздел для участников"
+        "title": "Contribuer au lexique",
+        "body": "Ajoutez de nouveaux mots, verbes ou expressions et aidez la communauté à enrichir la base.",
+        "link": "Accéder à l’espace contributeur",
+        "lexiconCta": "Accéder à l’espace contributeur",
+        "lexiconAria": "Accéder à la documentation et à l’espace contributeur Lexilingala",
+        "supportCta": "Faire un don / soutenir Lexilingala",
+        "supportAria": "Accéder à la page de contributions et de dons pour Lexilingala"
       },
       "login": {
-        "title": "Войти",
-        "body": "Перейдите к своей панели, предложениям и активности.",
-        "link": "Войти"
+        "title": "Se connecter",
+        "body": "Retrouvez votre tableau de bord, vos propositions et votre activité.",
+        "link": "Se connecter"
+      },
+      "account": {
+        "adminTitle": "Espace administrateur",
+        "adminBody": "Accédez aux outils de modération et de gestion du dictionnaire (mots, verbes, utilisateurs…).",
+        "adminCta": "Ouvrir le tableau de bord admin"
       }
     },
     "seo": {
-      "title": "Lexikongo — Словарь киконго · Французский · Английский",
-      "description": "Lexikongo — онлайн-словарь киконго · французский · английский с фонетикой. Изучайте слова, глаголы и выражения на киконго и помогайте сохранять язык.",
-      "ogTitle": "Lexikongo — Онлайн-словарь киконго",
-      "ogDescription": "Современный ресурс для изучения, практики и передачи языка киконго: слова, глаголы, выражения и фонетика."
+      "title": "Lexilingala — Dictionnaire Lingala · Français · Anglais",
+      "description": "Lexilingala est un dictionnaire en ligne Lingala · Français · Anglais avec phonétique. Explorez les mots, verbes et expressions du Lingala et contribuez à la préservation de la langue.",
+      "ogTitle": "Lexilingala — Dictionnaire Lingala en ligne",
+      "ogDescription": "Une ressource moderne pour découvrir, pratiquer et transmettre la langue lingala : mots, verbes, expressions et phonétique."
     },
     "lastExpressions": {
-  "loading": "Загрузка последних вкладов…",
-  "error": "Не удалось получить последние вклады.",
-  "total": "{total} новых выражений",
-  "details": "среди них {words} слов и {verbs} глаголов!"
-}
-
-  
+      "loading": "Chargement des dernières contributions…",
+      "error": "Impossible de récupérer les dernières contributions.",
+      "total": "{total} nouvelles expressions",
+      "details": "dont {words} mots et {verbs} verbes !"
+    }
   },
-  "common.langLine": "Киконго · Французский · Английский · Фонетика"
-,"layout.header.logoAlt": "Логотип сайта"
-,
-  "words.list.title": "Список слов",
-  "words.list.subtitle": "Просматривайте слова на киконго с их формой множественного числа, фонетикой и переводами на французский и английский языки.",
-  "words.list.count": "{n} слово в базе данных | {n} слова в базе данных | {n} слов в базе данных",
-  "words.list.searchLabel": "Найти слово",
-  "words.list.searchPlaceholder": "Слово, множественное число, перевод FR или EN…",
-  "words.list.viewCards": "Вид карточками",
-  "words.list.viewCardsAria": "Показать слова в виде карточек",
-  "words.list.loading": "Загрузка слов…",
-  "words.list.empty": "Слова пока не найдены.",
-  "words.list.caption": "Каждая строка показывает слово на киконго в форме единственного и множественного числа, его фонетическую транскрипцию и переводы на французский и английский языки.",
-  "words.list.column.singular": "Слово",
-  "words.list.column.plural": "Множественное число",
-  "words.list.column.phonetic": "Фонетика",
-  "words.list.column.fr": "Французский",
-  "words.list.column.en": "Английский",
-  "words.cards.titleSuffix": "– режим карточек",
-"words.cards.viewTable": "Табличный вид",
-"words.cards.viewTableAria": "Показать слова в виде таблицы",
-"words": {
-  "cards": {
-    "titleSuffix": "– вид карточек",
-    "viewTable": "Табличный вид",
-    "viewTableAria": "Показать слова в виде таблицы",
-    "viewDetails": "Открыть карточку",
-    "viewCards": "Карточный вид"
-  },
-    "page": {
-      "eyebrow": "Lexikongo · Список слов на киконго",
-      "title": "Откройте для себя слова на киконго",
-      "subtitle": "Изучайте слова на киконго с их формами множественного числа, фонетической транскрипцией и переводами на французский и английский языки. Проект, создаваемый и развиваемый сообществом.",
-      "primaryCta": "Начать поиск",
-      "secondaryCta": "Внести вклад в словарь"
-    },
-      "meta": {
-    "title": "Список слов на киконго – Lexikongo",
-    "description": "Ознакомьтесь со списком слов на киконго с их формами множественного числа, фонетическими транскрипциями и переводами на французский и английский языки."
-  }
-}
-,
-
-  "verbs.list.title": "Список глаголов",
-  "verbs.list.subtitle.prefix": "Изучайте глаголы на киконго с частицей",
-  "verbs.list.subtitle.suffix": "инфинитива, их фонетикой и переводами на французский и английский языки.",
-  "verbs.list.count": "{n} глагол в базе данных | {n} глаголов в базе данных",
-  "verbs.list.searchLabel": "Найти глагол",
-  "verbs.list.searchPlaceholder": "Глагол, перевод на FR или EN…",
-  "verbs.list.viewCards": "Вид карточками",
-  "verbs.list.viewCardsAria": "Показать глаголы в виде карточек",
-  "verbs.list.loading": "Загрузка глаголов…",
-  "verbs.list.empty": "Пока не найдено ни одного глагола.",
-  "verbs.list.caption": "Каждая строка показывает глагол на киконго в инфинитиве (с ku), его фонетическую транскрипцию и переводы на французский и английский языки.",
-  "verbs.list.column.verb": "Глагол",
-  "verbs.list.column.phonetic": "Фонетика",
-  "verbs.list.column.fr": "Французский",
-  "verbs.list.column.en": "Английский",
-  "verbs.list.rowAria": "Посмотреть карточку глагола ku {verb}",
-  "verbs.cards.titleSuffix": "– просмотр карточками",
-"verbs.cards.viewTable": "Просмотр таблицей",
-"verbs.cards.viewTableAria": "Показать глаголы в виде таблицы",
-"verbs.list.viewOneVerb": "Посмотреть глагол",
-"expressions.list.title": "Все выражения",
-"expressions.list.subtitle": "Просматривайте слова и глаголы на языке киконго, а также их фонетику и переводы на французский и английский языки.",
-"expressions.list.count": "Показано {n} выражение | Показано {n} выражения | Показано {n} выражений",
-
-"expressions.list.filterAll": "Все",
-"expressions.list.filterWords": "Слова",
-"expressions.list.filterVerbs": "Глаголы",
-
-"expressions.list.searchLabel": "Поиск",
-"expressions.list.searchPlaceholder": "Слово, глагол, перевод FR или EN…",
-
-"expressions.list.viewCards": "Просмотр карточками",
-"expressions.list.viewCardsAria": "Показать выражения в виде карточек",
-
-"expressions.list.loading": "Загрузка выражений…",
-"expressions.list.empty": "По этим критериям выражения не найдены.",
-"expressions.list.caption": "Каждая строка представляет слово или глагол на языке киконго с его фонетической транскрипцией и переводами на французский и английский языки.",
-
-"expressions.list.column.type": "Тип",
-"expressions.list.column.expression": "Выражение",
-"expressions.list.column.phonetic": "Фонетика",
-"expressions.list.column.fr": "Французский",
-"expressions.list.column.en": "Английский",
-
-"expressions.list.badge.word": "Слово",
-"expressions.list.badge.verb": "Глагол",
-
-"expressions.list.rowAriaWord": "Открыть карточку слова {word}",
-"expressions.list.rowAriaVerb": "Открыть карточку глагола ku {verb}",
-"expressions.cards.titleSuffix": "– вид карточками",
-"expressions.cards.viewTable": "Табличный вид",
-"expressions.cards.viewTableAria": "Вернуться к табличному виду выражений",
-"expressions.cards.viewDetails": "Открыть карточку",
-
-"expressions.cards.subtitle": "Просматривайте слова и глаголы на языке киКонго одним взглядом, с их транскрипцией и переводами на французский и английский.",
-"expressions.cards.count": "{n} выражение найдено | {n} выражений найдено",
-"expressions.cards.cta": "Открыть запись",
-
+  "common.langLine": "Lingala · Français · Anglais · Phonétique",
+  "layout.header.logoAlt": "Site logo",
+  "words.list.title": "Liste des mots",
+  "words.list.subtitle": "Explorez les mots en lingala, avec leur pluriel, leur phonétique et leurs traductions en français et en anglais.",
+  "words.list.count": "{n} mot en base | {n} mots en base",
+  "words.list.searchLabel": "Rechercher un mot",
+  "words.list.searchPlaceholder": "Mot, pluriel, traduction FR ou EN…",
+  "words.list.viewCards": "Vue cartes",
+  "words.list.viewCardsAria": "Afficher les mots sous forme de cartes",
+  "words.list.loading": "Chargement des mots…",
+  "words.list.empty": "Aucun mot trouvé pour le moment.",
+  "words.list.caption": "Chaque ligne présente un mot en lingala au singulier, au pluriel, sa transcription phonétique, ainsi que ses traductions en français et en anglais.",
+  "words.list.column.singular": "Mot",
+  "words.list.column.plural": "Pluriel",
+  "words.list.column.phonetic": "Phonétique",
+  "words.list.column.fr": "Français",
+  "words.list.column.en": "Anglais",
+  "words.list.rowAria": "Voir la fiche du mot {word}",
+  "words.cards.titleSuffix": "– vue cartes",
+  "words.cards.viewTable": "Vue tableau",
+  "words.cards.viewCards": "Vue carte",
+  "words.cards.viewTableAria": "Afficher les mots sous forme de tableau",
+  "verbs.list.title": "Liste des verbes",
+  "verbs.list.subtitle.prefix": "Explorez les verbes en lingala, avec la particule",
+  "verbs.list.subtitle.suffix": "de l’infinitif, leur phonétique et leurs traductions en français et en anglais.",
+  "verbs.list.count": "{n} verbe en base | {n} verbes en base",
+  "verbs.list.searchLabel": "Rechercher un verbe",
+  "verbs.list.searchPlaceholder": "Verbe, traduction FR ou EN…",
+  "verbs.list.viewCards": "Vue cartes",
+  "verbs.list.viewCardsAria": "Afficher les verbes sous forme de cartes",
+  "verbs.list.loading": "Chargement des verbes…",
+  "verbs.list.empty": "Aucun verbe trouvé pour le moment.",
+  "verbs.list.caption": "Chaque ligne présente un verbe en lingala à l’infinitif, sa transcription phonétique ainsi que ses traductions en français et en anglais.",
+  "verbs.list.column.verb": "Verbe",
+  "verbs.list.column.phonetic": "Phonétique",
+  "verbs.list.column.fr": "Français",
+  "verbs.list.column.en": "Anglais",
+  "verbs.list.rowAria": "Voir la fiche du verbe ko {verb}",
+  "verbs.cards.titleSuffix": "– vue cartes",
+  "verbs.cards.viewTable": "Vue tableau",
+  "verbs.cards.viewTableAria": "Afficher les verbes sous forme de tableau",
+  "verbs.list.viewOneVerb": "Voir le verbe",
+  "expressions.list.title": "Toutes les expressions",
+  "expressions.list.subtitle": "Explorez d’un coup d’œil les mots et les verbes en lingala, avec leur phonétique et leurs traductions en français et en anglais.",
+  "expressions.list.count": "{n} expression affichée | {n} expressions affichées",
+  "expressions.list.filterAll": "Tous",
+  "expressions.list.filterWords": "Mots",
+  "expressions.list.filterVerbs": "Verbes",
+  "expressions.list.searchLabel": "Rechercher",
+  "expressions.list.searchPlaceholder": "Mot, verbe, traduction FR ou EN…",
+  "expressions.list.viewCards": "Vue cartes",
+  "expressions.list.viewCardsAria": "Afficher les expressions sous forme de cartes",
+  "expressions.list.loading": "Chargement des expressions…",
+  "expressions.list.empty": "Aucune expression trouvée pour ces critères.",
+  "expressions.list.caption": "Chaque ligne représente soit un mot, soit un verbe en lingala, avec sa transcription phonétique et ses traductions en français et en anglais.",
+  "expressions.list.column.type": "Type",
+  "expressions.list.column.expression": "Expression",
+  "expressions.list.column.phonetic": "Phonétique",
+  "expressions.list.column.fr": "Français",
+  "expressions.list.column.en": "Anglais",
+  "expressions.list.badge.word": "Mot",
+  "expressions.list.badge.verb": "Verbe",
+  "expressions.list.rowAriaWord": "Voir la fiche du mot {word}",
+  "expressions.list.rowAriaVerb": "Voir la fiche du verbe ko {verb}",
+  "expressions.cards.viewDetails": "Voir la fiche",
+  "expressions.cards.titleSuffix": "– vue cartes",
+  "expressions.cards.subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Lingala, avec leur phonétique et leurs traductions en français et en anglais.",
+  "expressions.cards.count": "{n} expression trouvée | {n} expressions trouvées",
+  "expressions.cards.viewTable": "Vue tableau",
+  "expressions.cards.viewTableAria": "Afficher les expressions sous forme de tableau",
+  "expressions.cards.cta": "Voir la fiche",
   "verbs": {
     "page": {
-      "eyebrow": "Список глаголов на киконго",
-      "title": "Список глаголов",
-      "subtitle": "Просматривайте глаголы на киконго с их фонетической транскрипцией и переводами на французский и английский языки. Идеально подходит для обучения, повторения и подготовки учебных материалов.",
-      "ctaTitle": "Не можете найти нужный вам глагол?",
-      "ctaText": "Помогите обогатить лексикон, добавляя новые глаголы на киконго с их переводами и примерами употребления. Каждый вклад помогает сообществу изучать и передавать язык.",
-      "ctaButton": "Стать участником"
+      "eyebrow": "Lexilingala . Liste des verbes en Lingala",
+      "title": "Liste des verbes",
+      "subtitle": "Explorez les verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais. Idéal pour l’apprentissage, la révision et la préparation de supports pédagogiques.",
+      "ctaTitle": "Vous ne trouvez pas le verbe que vous cherchez ?",
+      "ctaText": "Contribuez à enrichir le lexique en proposant de nouveaux verbes en Lingala, avec leurs traductions et exemples d’usage. Chaque contribution aide la communauté à mieux apprendre et transmettre la langue.",
+      "ctaButton": "Devenir contributeur"
     },
     "meta": {
-      "title": "Список глаголов на киконго – Lexikongo",
-      "description": "Изучайте глаголы на киконго с их фонетикой и переводами на французский и английский языки. Полезный инструмент для изучения и преподавания языка."
+      "title": "Liste des verbes en Lingala – Lexilingala",
+      "description": "Découvrez la liste des verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais. Outil idéal pour apprendre et enseigner la langue."
     },
-      "cards": {
-    "titleSuffix": "– вид карточек",
-    "viewTable": "Табличный вид",
-    "viewTableAria": "Показать глаголы в виде таблицы",
-    "viewDetails": "Посмотреть глагол"
-  }
-  },
-  
-  "expressions": {
-    "page": {
-      "eyebrow": "Lexikongo · Список слов и глаголов на киконго",
-      "title": "Список слов и глаголов на киконго",
-      "subtitle": "Ознакомьтесь со словами и глаголами на киконго из базы данных Lexikongo с их фонетической транскрипцией и переводами на французский и английский языки.",
-      "ctaSearch": "Начать поиск",
-      "ctaContribute": "Помочь развитию словаря",
-      "metaLanguages": "Киконго · Французский · Английский · Фонетика",
-      "listTitle": "Все выражения",
-      "listSubtitle": "Общий список слов и глаголов на киконго, которые сейчас доступны в словаре Lexikongo.",
-      "bottomCtaTitle": "Не находите нужное выражение?",
-      "bottomCtaText": "Помогите обогатить лексикон, добавляя новые слова или глаголы на киконго с их переводами и примерами употребления."
-    },
-    "meta": {
-      "title": "Список слов и глаголов на киконго – Lexikongo",
-      "description": "Изучайте полный список слов и глаголов на киконго с их фонетикой и переводами на французский и английский языки."
-    },
-     "cards": {
-      "titleSuffix": "– вид карточек",
-      "subtitle": "Просматривайте слова и глаголы на языке ки-конго, их произношение и переводы на французский и английский языки.",
-      "count": "Найдена {count} единица | Найдено {count} единицы | Найдено {count} единиц",
-      "viewTable": "Табличный вид",
-      "viewTableAria": "Показать выражения в виде таблицы",
-      "cta": "Открыть карточку"
-    }
-  },
-  "common.lang.fr": "Французский",
-"common.lang.en": "Английский",
-
-  "actionsBar": {
-    "global": {
-      "ariaLabel": "Быстрые действия и ярлыки словаря"
-    },
-    "admin": {
-      "title": "Действия администратора",
-      "ariaLabel": "Действия администратора Lexikongo",
-      "addWord": "Добавить слово",
-      "addVerb": "Добавить глагол",
-      "addUser": "Добавить пользователя"
-    },
-    "contrib": {
-      "title": "Действия участника",
-      "ariaLabel": "Действия участника Lexikongo",
-      "addWord": "Добавить слово",
-      "addVerb": "Добавить глагол",
-      "board": "Панель участника",
-      "dashboard": {
-    "actions": {
-      "submissions": {
-        "title": "Управление вашими материалами",
-        "text": "Посмотрите все слова и глаголы, которые вы предложили, чтобы отредактировать или дополнить их.",
-        "link": "Посмотреть ваши материалы"
-      }
-    }
-  }
-    },
-    "shortcuts": {
-      "title": "Ярлыки поиска и списков",
-      "ariaLabel": "Ярлыки для поиска и списков",
-      "searchWords": "Поиск слов",
-      "searchVerbs": "Поиск глаголов",
-      "listWords": "Список слов",
-      "listVerbs": "Список глаголов",
-      "listExpressions": "Список слов и глаголов",
-      "contribute": "Участвовать в проекте Lexikongo"
+    "cards": {
+      "titleSuffix": "– vue cartes",
+      "viewTable": "Vue tableau",
+      "viewTableAria": "Afficher les verbes sous forme de tableau",
+      "viewDetails": "Voir le verbe"
     },
     "common": {
-      "backHome": "Вернуться на главную страницу"
+      "unknownVerb": "verbe inconnu"
+    },
+    "search": {
+      "results": {
+        "ariaLabel": "Résultats de recherche pour les verbes",
+        "caption": "Liste des verbes correspondant à votre recherche",
+        "columns": {
+          "infinitive": "Infinitif",
+          "phonetic": "Phonétique",
+          "fr": "Français",
+          "en": "Anglais"
+        },
+        "rowAria": "Voir les détails du verbe {verb}",
+        "empty": "Aucun verbe trouvé pour votre recherche.",
+        "errors": {
+          "missingSlug": "Une erreur s'est produite : identifiant du verbe introuvable.",
+          "invalidPage": "Numéro de page invalide.",
+          "unexpectedFormat": "Format de données inattendu. Veuillez réessayer."
+        }
+      }
+    }
+  },
+  "expressions": {
+    "page": {
+      "eyebrow": "Lexilingala · Liste des mots & verbes",
+      "title": "Liste des mots et verbes en Lingala",
+      "subtitle": "Découvrez la liste des mots et des verbes en Lingala, avec leur phonétique et leurs traductions en français et en anglais.",
+      "ctaSearch": "Commencer une recherche",
+      "ctaContribute": "Contribuer au dictionnaire",
+      "metaLanguages": "Lingala · Français · Anglais · Phonétique",
+      "listTitle": "Toutes les expressions",
+      "listSubtitle": "Vue d’ensemble des mots et des verbes en Lingala actuellement présents dans le dictionnaire Lexilingala.",
+      "bottomCtaTitle": "Vous ne trouvez pas l’expression que vous cherchez ?",
+      "bottomCtaText": "Contribuez à enrichir le lexique en ajoutant de nouveaux mots ou verbes en Lingala, avec leurs traductions et exemples d’usage."
+    },
+    "meta": {
+      "title": "Liste des mots et verbes en Lingala – Lexilingala",
+      "description": "Découvrez la liste complète des mots et verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais."
+    },
+    "cards": {
+      "titleSuffix": "– vue cartes",
+      "subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Lingala, avec leur phonétique et leurs traductions en français et en anglais.",
+      "count": "{count} expression affichée | {count} expressions affichées",
+      "viewTable": "Vue tableau",
+      "viewTableAria": "Afficher les expressions sous forme de tableau",
+      "cta": "Voir la fiche"
+    }
+  },
+  "details": {
+    "common": {
+      "loading": "Chargement de la fiche…",
+      "backToList": "Revenir à la liste des expressions",
+      "author": "Auteur",
+      "unknown": "Inconnu",
+      "createdAt": "Date de création",
+      "kikongoData": "Données en lingala",
+      "phonetic": "Phonétique",
+      "translations": "Traductions",
+      "fr": "Français",
+      "en": "Anglais",
+      "translationHint": "Les traductions peuvent proposer plusieurs nuances de sens, séparées par des virgules.",
+      "backExpressions": "Voir la liste des mots & verbes",
+      "searchWords": "Rechercher des mots",
+      "searchVerbs": "Rechercher des verbes"
+    },
+    "word": {
+      "label": "Mot",
+      "subtitle": "Fiche détaillée d’un mot en lingala avec sa phonétique, sa classe nominale et ses traductions.",
+      "singular": "Singulier",
+      "plural": "Pluriel",
+      "nominalClass": "Classe nominale",
+      "root": "Racine possible",
+      "numberVariability": {
+        "label": "Variabilité du nombre",
+        "singular_only": "Singulier uniquement",
+        "plural_only": "Pluriel uniquement",
+        "invariable": "Invariable",
+        "variable": "Variable",
+        "singularOnly": "Singulier uniquement",
+        "pluralOnly": "Pluriel uniquement"
+      },
+      "editCta": "Éditer ce mot"
+    },
+    "verb": {
+      "label": "Verbe",
+      "subtitle": "Fiche détaillée d’un verbe en lingala avec sa phonétique, son radical verbal et ses traductions.",
+      "infinitive": "Infinitif",
+      "root": "Radical verbal",
+      "suffix": "Suffixe",
+      "editCta": "Éditer ce verbe",
+      "search": {
+        "form": {
+          "ariaLabel": "Formulaire de recherche de verbes dans le dictionnaire",
+          "label": {
+            "search": "Recherche de verbes",
+            "language": "Langue de recherche pour les verbes"
+          },
+          "ariaSearchInput": "Champ de recherche de verbes",
+          "ariaLanguageSelect": "Sélection de la langue de recherche pour les verbes",
+          "placeholder": "Rechercher un verbe en {language}",
+          "languageOptions": {
+            "kikongo": "Lingala",
+            "fr": "Français",
+            "en": "Anglais"
+          },
+          "buttons": {
+            "search": "Rechercher",
+            "clear": "Effacer"
+          }
+        }
+      }
+    }
+  },
+  "common.lang.fr": "Français",
+  "common.lang.en": "Anglais",
+  "actionsBar": {
+    "global": {
+      "ariaLabel": "Actions rapides et raccourcis du dictionnaire"
+    },
+    "admin": {
+      "title": "Actions administrateur",
+      "ariaLabel": "Actions administrateur Lexilingala",
+      "addWord": "Ajouter un mot",
+      "addVerb": "Ajouter un verbe",
+      "addUser": "Ajouter un utilisateur"
+    },
+    "contrib": {
+      "title": "Actions contributeur",
+      "ariaLabel": "Actions contributeur Lexilingala",
+      "addWord": "Ajouter un mot",
+      "addVerb": "Ajouter un verbe",
+      "board": "Espace contributeur"
+    },
+    "shortcuts": {
+      "title": "Raccourcis de recherche et listes",
+      "ariaLabel": "Raccourcis de recherche et listes",
+      "searchWords": "Rechercher des mots",
+      "searchVerbs": "Rechercher des verbes",
+      "listWords": "Liste des mots",
+      "listVerbs": "Liste des verbes",
+      "listExpressions": "Liste de mots & verbes",
+      "contribute": "Contribuer sur Lexilingala"
+    },
+    "common": {
+      "backHome": "Retour à l'accueil"
     }
   },
   "pageHero": {
-  "sideAria": "Быстрый доступ и дополнительная информация"
-},
- "auth": {
-      "login": {
-        "title": "Вход",
-        "subtitle": "Войдите, чтобы получить доступ к своему пространству Lexikongo.",
-        "identifierLabel": "Email или имя пользователя",
-        "identifierPlaceholder": "Введите свой email или имя пользователя",
-        "passwordLabel": "Пароль",
-        "passwordPlaceholder": "Введите свой пароль",
-        "submit": "Войти",
-        "submitting": "Вход…",
-        "registerLink": "Создать аккаунт",
-        "forgotLink": "Забыли пароль?",
-        "showPassword": "Показать пароль",
-        "hidePassword": "Скрыть пароль",
-        "showPasswordText": "Показать",
-        "hidePasswordText": "Скрыть",
-        "error": {
-          "requiredFields": "Пожалуйста, заполните все поля.",
-          "generic": "Не удалось войти. Проверьте свои учетные данные."
-        },
-        "heroDescription": "Войдите в свой кабинет Lexikongo, чтобы участвовать в создании словаря языка киконго, управлять своими предложениями и следить за развитием проекта.",
-"kicker": "Личный кабинет · Вход",
-"pageTitle": "Вход в Lexikongo",
-"sideAria": "Информация об учётной записи и преимущества входа в Lexikongo",
-"sideBenefit1": "Предлагать новые слова, глаголы и выражения на языке киконго.",
-"sideBenefit2": "Отслеживать свои вклады и статус их проверки.",
-"sideBenefit3": "Помогать создавать живой и коллективный словарь киконго.",
-"sideTitle": "Зачем входить в систему?",
-"meta": {
-  "title": "Вход · Lexikongo",
-  "description": "Войдите в свой кабинет Lexikongo, чтобы предлагать новые слова, глаголы и выражения на киконго, управлять своими вкладами и следить за развитием коллективного словаря."
-},
-"metaSecurity": "Ваш адрес электронной почты используется только для управления вашей учётной записью и активации профиля Lexikongo."
-      },
-      "register": {
+    "sideAria": "Accès rapide et informations complémentaires"
+  },
+  "auth": {
+    "login": {
+      "title": "Connexion",
       "meta": {
-        "title": "Регистрация · Lexikongo",
-        "description": "Создайте аккаунт Lexikongo, чтобы предлагать слова, глаголы и выражения на киконго и отслеживать свой вклад."
+        "title": "Connexion · Lexilingala",
+        "description": "Connectez-vous à votre compte Lexilingala pour contribuer au dictionnaire lingala, gérer vos ajouts et retrouver vos favoris."
       },
-      "pageTitle": "Создать аккаунт",
-      "intro": "Присоединяйтесь к сообществу Lexikongo, чтобы помогать развивать словарь и сохранять избранное.",
-      "emailConfirmLabel": "Подтверждение e-mail",
-      "emailConfirmHint": "После регистрации вы получите письмо со ссылкой для подтверждения. Аккаунт будет активирован, как только вы перейдёте по ссылке.",
-      "title": "Регистрация",
-      "subtitle": "Создайте аккаунт, чтобы получить доступ к своему пространству Lexikongo.",
-      "usernameLabel": "Имя пользователя",
-      "usernamePlaceholder": "Выберите имя пользователя",
-      "emailLabel": "Адрес электронной почты",
-      "emailPlaceholder": "Введите действительный адрес электронной почты",
-      "passwordLabel": "Пароль",
-      "passwordPlaceholder": "Придумайте надёжный пароль",
-      "submit": "Создать мой аккаунт",
-      "loginLink": "Уже есть аккаунт? Войти",
-      "success": "Регистрация прошла успешно! Проверьте свою почту, чтобы активировать аккаунт.",
+      "subtitle": "Connectez-vous pour accéder à votre espace Lexilingala.",
+      "identifierLabel": "Email ou nom d'utilisateur",
+      "identifierPlaceholder": "Entrez votre email Ex: kimbangu{'@'}gmail.com",
+      "passwordLabel": "Mot de passe",
+      "passwordPlaceholder": "Entrez votre mot de passe",
+      "submit": "Connexion",
+      "submitting": "Connexion…",
+      "registerLink": "Créer un compte",
+      "forgotLink": "Mot de passe oublié ?",
+      "showPassword": "Afficher le mot de passe",
+      "hidePassword": "Cacher le mot de passe",
+      "showPasswordText": "Voir",
+      "hidePasswordText": "Cacher",
       "error": {
-        "requiredFields": "Пожалуйста, заполните все обязательные поля.",
-        "generic": "Произошла ошибка при создании аккаунта. Попробуйте ещё раз."
+        "requiredFields": "Veuillez remplir tous les champs.",
+        "generic": "Échec de la connexion. Veuillez vérifier vos identifiants."
+      },
+      "kicker": "Lexilingala · Espace membre",
+      "pageTitle": "Connexion à votre compte Lexilingala",
+      "heroDescription": "Connectez-vous pour proposer des mots, verbes et expressions en lingala, suivre vos contributions et retrouver vos favoris.",
+      "sideAria": "Formulaire de connexion et accès à votre espace Lexilingala",
+      "metaSecurity": "Votre adresse e-mail sert uniquement à la gestion de votre compte et à l’activation de votre profil Lexilingala.",
+      "sideTitle": "Retrouvez votre espace Lexilingala",
+      "sideBenefit1": "Poursuivez vos contributions au dictionnaire lingala.",
+      "sideBenefit2": "Consultez l’historique de vos ajouts et modifications.",
+      "sideBenefit3": "Retrouvez plus rapidement vos entrées favorites."
+    },
+    "register": {
+      "meta": {
+        "title": "Inscription · Lexilingala",
+        "description": "Créez un compte Lexilingala pour proposer des mots, verbes et expressions en Lingala et suivre vos contributions."
+      },
+      "pageTitle": "Créer un compte",
+      "intro": "Rejoignez la communauté Lexilingala pour contribuer au dictionnaire et retrouver vos favoris.",
+      "emailConfirmLabel": "Confirmation par e-mail",
+      "emailConfirmHint": "Après l’inscription, vous recevrez un e-mail contenant un lien de confirmation. Votre compte sera activé dès que vous aurez cliqué dessus.",
+      "title": "Inscription",
+      "subtitle": "Créez votre compte pour accéder à votre espace Lexilingala.",
+      "usernameLabel": "Nom d’utilisateur",
+      "usernamePlaceholder": "Choisissez un nom d’utilisateur",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "Entrez une adresse e-mail valide",
+      "passwordLabel": "Mot de passe",
+      "passwordPlaceholder": "Choisissez un mot de passe sécurisé",
+      "submit": "Créer mon compte",
+      "loginLink": "Déjà un compte ? Se connecter",
+      "success": "Inscription réussie ! Vérifiez votre boîte mail pour activer votre compte.",
+      "error": {
+        "requiredFields": "Veuillez remplir tous les champs obligatoires.",
+        "generic": "Une erreur est survenue pendant l’inscription. Veuillez réessayer."
       }
     }
+  },
+  "profile": {
+    "eyebrow": "Espace membre · Profil",
+    "title": "Profil utilisateur",
+    "subtitle": "Gérez les informations de votre compte Lexilingala.",
+    "sideAria": "Résumé du compte, rôles et raccourcis du dictionnaire Lexilingala",
+    "fallbackName": "Utilisateur Lexilingala",
+    "actions": {
+      "expressions": "Explorer les mots & verbes",
+      "editProfile": "Modifier mon profil",
+      "deleteAccount": "Supprimer mon compte"
     },
-    "profile": {
-  "eyebrow": "Личный кабинет · Профиль",
-  "title": "Профиль пользователя",
-  "subtitle": "Управляйте информацией своей учетной записи Lexikongo.",
-  "sideAria": "Сводка по аккаунту, роли и ярлыки словаря Lexikongo",
-  "fallbackName": "Пользователь Lexikongo",
-  "actions": {
-    "expressions": "Просматривать слова и глаголы",
-       "editProfile": "Изменить профиль",
-      "deleteAccount": "Удалить аккаунт"
-  },
-  "meta": {
-    "title": "Профиль пользователя | Lexikongo",
-    "description": "Просматривайте и управляйте информацией своей учетной записи Lexikongo (профиль, роли и безопасность).",
-    "ogTitle": "Профиль пользователя – Lexikongo",
-    "ogDescription": "Личный кабинет Lexikongo: профиль, роли и информация об аккаунте."
-  },
-  "metaSecurity": "Ваша личная информация остается конфиденциальной и никогда не передается третьим лицам.",
-  "summary": {
-    "title": "Сводка по аккаунту",
-    "username": "Имя пользователя",
-    "email": "Адрес электронной почты",
-    "emailUnknown": "Не указано",
-    "memberSince": "Участник с",
-    "roles": "Роли",
-    "editProfile": "Редактировать мой профиль"
-  },
-  "memberSince": {
-    "unknown": "Неизвестная дата"
-  },
-  "section": {
-    "account": {
-      "title": "Информация об аккаунте",
-      "subtitle": "Эти данные берутся из вашей текущей учетной записи Lexikongo.",
-      "username": "Имя пользователя",
-      "usernameHint": "Это имя может отображаться рядом с вашими публичными материалами.",
-      "email": "Адрес электронной почты",
-      "emailUnknown": "Не указано",
-      "emailHint": "Мы используем его только для входа в систему и обеспечения безопасности вашего аккаунта."
+    "meta": {
+      "title": "Profil utilisateur | Lexilingala",
+      "description": "Consultez et gérez les informations de votre compte Lexilingala (profil, rôles et sécurité).",
+      "ogTitle": "Profil utilisateur – Lexilingala",
+      "ogDescription": "Espace membre Lexilingala : profil, rôles et informations de compte."
+    },
+    "metaSecurity": "Vos informations personnelles restent privées et ne sont jamais partagées.",
+    "summary": {
+      "title": "Résumé du compte",
+      "username": "Nom d’utilisateur",
+      "email": "Adresse e-mail",
+      "emailUnknown": "Non renseignée",
+      "memberSince": "Membre depuis",
+      "roles": "Rôles",
+      "editProfile": "Modifier mon profil"
+    },
+    "memberSince": {
+      "unknown": "Date inconnue"
+    },
+    "section": {
+      "account": {
+        "title": "Informations du compte",
+        "subtitle": "Ces informations proviennent de votre compte Lexilingala actuel.",
+        "username": "Nom d’utilisateur",
+        "usernameHint": "Ce nom peut apparaître à côté de vos éventuelles contributions publiques.",
+        "email": "Adresse e-mail",
+        "emailUnknown": "Non renseignée",
+        "emailHint": "Nous l’utilisons uniquement pour la connexion et la sécurité de votre compte."
+      },
+      "roles": {
+        "title": "Rôles et permissions",
+        "subtitle": "Les rôles déterminent les actions que vous pouvez effectuer sur Lexilingala."
+      },
+      "security": {
+        "title": "Sécurité du compte",
+        "subtitle": "Protégez votre compte avec un mot de passe robuste et unique."
+      }
+    },
+    "roleLabels": {
+      "user": "Utilisateur",
+      "contributor": "Contributeur",
+      "admin": "Administrateur"
     },
     "roles": {
-      "title": "Роли и права доступа",
-      "subtitle": "Роли определяют, что вы можете делать в Lexikongo."
+      "user": {
+        "desc": "Peut consulter le dictionnaire et utiliser les outils de recherche."
+      },
+      "contributor": {
+        "desc": "Peut proposer de nouveaux mots, verbes et expressions en Lingala."
+      },
+      "admin": {
+        "desc": "Peut gérer les utilisateurs, les contenus et la configuration du dictionnaire."
+      }
     },
-    "security": {
-      "title": "Безопасность аккаунта",
-      "subtitle": "Защитите свой аккаунт надежным и уникальным паролем."
+    "delete": {
+      "title": "Supprimer mon compte",
+      "message": "Cette action est définitive. Votre compte Lexilingala et vos informations associées seront supprimés. Cette opération ne peut pas être annulée.",
+      "confirm": "Supprimer définitivement mon compte",
+      "cancel": "Annuler",
+      "success": "Votre compte a été supprimé avec succès.",
+      "error": "Une erreur est survenue lors de la suppression de votre compte. Veuillez réessayer."
     }
   },
-  "roleLabels": {
-    "user": "Пользователь",
-    "contributor": "Участник",
-    "admin": "Администратор"
+  "contrib": {
+    "dashboard": {
+      "hero": {
+        "eyebrow": "Espace membre · Contributeur",
+        "titleWithName": "Espace contributeur · {name}",
+        "description": "Proposez de nouveaux mots, verbes et expressions en lingala et suivez vos contributions.",
+        "sideAria": "Raccourcis contributeur et actions rapides",
+        "meta": "Chaque contribution est relue avant publication afin de préserver la qualité du dictionnaire.",
+        "actionsAria": "Actions rapides Lexilingala (mode contributeur)",
+        "ctaWords": "Explorer les mots",
+        "ctaVerbs": "Explorer les verbes"
+      },
+      "actions": {
+        "title": "Contribuer au dictionnaire",
+        "intro": "Choisissez ce que vous souhaitez proposer ou améliorer sur Lexilingala.",
+        "words": {
+          "title": "Proposer un mot",
+          "text": "Ajoutez un nouveau mot en lingala avec sa traduction et sa phonétique.",
+          "link": "Accéder aux mots"
+        },
+        "submissions": {
+          "title": "Gérer vos contributions",
+          "text": "Retrouvez tous les mots et verbes que vous avez proposés, pour les modifier ou les compléter.",
+          "link": "Voir vos contributions"
+        },
+        "verbs": {
+          "title": "Proposer un verbe",
+          "text": "Ajoutez un verbe ou proposez une meilleure conjugaison.",
+          "link": "Accéder aux verbes"
+        },
+        "expressions": {
+          "title": "Proposer une expression",
+          "text": "Partagez des expressions idiomatiques, proverbes ou tournures fréquentes.",
+          "link": "Accéder aux expressions"
+        },
+        "doc": {
+          "title": "Lire la documentation",
+          "text": "Découvrez comment structurer vos propositions et les bonnes pratiques.",
+          "link": "Voir la documentation"
+        }
+      },
+      "summary": {
+        "title": "Résumé de votre compte",
+        "intro": "Un rappel des informations principales liées à votre profil.",
+        "username": "Nom d’utilisateur",
+        "role": "Rôle",
+        "roleLabel": "Contributeur",
+        "memberSince": "Membre depuis",
+        "memberSinceUnknown": "Date inconnue",
+        "fallbackName": "Contributeur Lexilingala"
+      },
+      "seo": {
+        "title": "Espace contributeur – Lexilingala",
+        "description": "Proposez et suivez vos contributions dans le dictionnaire lingala Lexilingala."
+      }
+    }
   },
-  "roles": {
+  "admin": {
+    "verb": {
+      "add": {
+        "title": "Ajouter un verbe en lingala",
+        "subtitle": "Ajoutez un nouveau verbe en lingala avec sa phonétique et ses traductions en français et en anglais.",
+        "meta": "Admin · Ajout de verbe",
+        "legendKikongo": "Données en lingala",
+        "legendTranslations": "Traductions",
+        "fields": {
+          "infinitive": "Infinitif",
+          "root": "Radical verbal",
+          "suffix": "Suffixe",
+          "phonetic": "Phonétique",
+          "translationFr": "Français",
+          "translationEn": "Anglais"
+        },
+        "placeholders": {
+          "infinitive": "longa, bala…",
+          "root": "Radical verbal",
+          "suffix": "-a, -ama…",
+          "phonetic": "[lónga]…",
+          "translationFr": "Sens FR séparés par des virgules…",
+          "translationEn": "EN meanings separated by commas…"
+        },
+        "actions": {
+          "submit": "Enregistrer le verbe",
+          "reset": "Réinitialiser le formulaire",
+          "saving": "Enregistrement…"
+        },
+        "messages": {
+          "success": "Verbe ajouté avec succès.",
+          "errorRequiredInfinitive": "L’infinitif du verbe est obligatoire.",
+          "errorGeneric": "Une erreur est survenue lors de l’ajout du verbe."
+        },
+        "seoTitle": "Admin · Ajouter un verbe en lingala – Lexilingala",
+        "seoDescription": "Tableau de bord admin · ajout d’un verbe en lingala (infinitif, phonétique, traductions)."
+      }
+    },
+    "common": {
+      "mustBeLoggedIn": "Vous devez être connecté en tant qu’administrateur pour accéder à cette page.",
+      "cancel": "Annuler"
+    },
+    "editPendingWord": {
+      "eyebrow": "Espace admin · Mots en attente",
+      "title": "Éditer un mot proposé",
+      "subtitle": "Corrigez les informations d’un mot soumis par un contributeur avant de prendre une décision.",
+      "meta": {
+        "label": "Administration · Édition de mot en attente",
+        "title": "Admin · Éditer un mot proposé – Lexilingala",
+        "description": "Page d’administration pour éditer un mot en lingala soumis par un contributeur (forme, classe nominale, phonétique, dérivations et traductions).",
+        "submittedAtLabel": "Soumis le"
+      },
+      "help": "Vous pouvez ajuster la forme en lingala, la classe nominale, les liens de dérivation et les traductions avant validation ou rejet.",
+      "reviewNotice": "Les décisions d’approbation ou de rejet se feront depuis la page de gestion des soumissions en attente.",
+      "cardTitleFallback": "Mot en lingala proposé",
+      "actions": {
+        "save": "Enregistrer les modifications",
+        "saving": "Enregistrement en cours…",
+        "reset": "Réinitialiser",
+        "delete": "Supprimer cette soumission",
+        "approve": "Approuver cette soumission",
+        "reject": "Rejeter cette soumission"
+      },
+      "confirmTitle": "Supprimer cette soumission ?",
+      "confirmDelete": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+      "deleted": "La soumission a été supprimée.",
+      "success": "Les modifications ont bien été enregistrées.",
+      "errors": {
+        "generic": "Erreur lors de la mise à jour de ce mot en attente.",
+        "requiredSingular": "Merci de renseigner au moins le singulier.",
+        "requiredClassId": "Merci d’indiquer la classe nominale.",
+        "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
+        "delete": "Erreur lors de la suppression de la soumission."
+      }
+    },
+    "managePendings": {
+      "eyebrow": "Espace admin · Soumissions",
+      "title": "Soumissions en attente",
+      "subtitle": "Visualisez et filtrez les mots et verbes proposés par les contributeurs.",
+      "meta": {
+        "label": "Administration · Soumissions en attente",
+        "title": "Admin · Soumissions en attente – Lexilingala",
+        "description": "Liste des soumissions de mots et verbes en lingala en attente de modération (filtres, recherche, pagination).",
+        "submittedAtLabel": "Soumis le"
+      },
+      "help": "Filtrez par type (mot / verbe), statut et recherche, puis ouvrez la fiche d’édition admin pour décider du sort de chaque soumission.",
+      "reviewNotice": "Les actions d’approbation, de rejet ou de suppression se font depuis les pages d’édition détaillées.",
+      "loading": "Chargement des soumissions en attente…",
+      "empty": "Aucune soumission ne correspond à ces filtres.",
+      "successApproved": "Soumission approuvée et intégrée au dictionnaire.",
+      "successRejected": "Soumission marquée comme rejetée.",
+      "deleted": "La soumission a été supprimée.",
+      "confirmDeleteTitle": "Supprimer cette soumission ?",
+      "confirmDeleteMessage": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+      "unknownUser": "Contributeur inconnu",
+      "count": "{total} soumissions trouvées",
+      "countWords": "{totalWords} mot(s)",
+      "countVerbs": "{totalVerbs} verbe(s)",
+      "actions": {
+        "editWord": "Éditer le mot",
+        "editVerb": "Éditer le verbe",
+        "approve": "Approuver",
+        "reject": "Rejeter",
+        "delete": "Supprimer"
+      },
+      "search": {
+        "label": "Rechercher dans les soumissions",
+        "placeholder": "Recherchez par lemme, traduction ou contributeur…"
+      },
+      "pagination": {
+        "prev": "Précédent",
+        "next": "Suivant",
+        "info": "Page {page} / {pageCount}"
+      },
+      "error": {
+        "generic": "Impossible de récupérer les soumissions en attente pour le moment."
+      },
+      "errors": {
+        "generic": "Impossible de traiter cette soumission.",
+        "delete": "Impossible de supprimer cette soumission.",
+        "notPending": "Cette soumission n’est plus en statut « en attente »."
+      }
+    },
+    "hero": {
+      "eyebrow": "Espace administrateur · Tableau de bord",
+      "title": "Tableau de bord Lexilingala",
+      "description": "Modérez les contributions, gérez le dictionnaire et pilotez l’activité de la communauté.",
+      "sideAria": "Résumé des accès administrateur et raccourcis vers les sections de gestion Lexilingala",
+      "ctaWords": "Gérer les mots",
+      "ctaVerbs": "Gérer les verbes",
+      "meta": "Tableau de bord administrateur Lexilingala",
+      "actionsAria": "Raccourcis vers les sections de gestion pour les administrateurs"
+    },
+    "dashboard": {
+      "hero": {
+        "eyebrow": "Espace administrateur · Tableau de bord",
+        "title": "Tableau de bord Lexilingala",
+        "description": "Modérez les contributions, gérez le dictionnaire et pilotez l’activité de la communauté.",
+        "sideAria": "Résumé des accès administrateur et raccourcis vers les sections de gestion Lexilingala",
+        "ctaWords": "Gérer les mots",
+        "ctaVerbs": "Gérer les verbes",
+        "meta": "Tableau de bord administrateur Lexilingala",
+        "actionsAria": "Raccourcis vers les sections de gestion pour les administrateurs"
+      },
+      "access": {
+        "title": "Accès rapides",
+        "intro": "Choisissez une section pour gérer les contenus et les comptes.",
+        "words": {
+          "title": "Mots du dictionnaire",
+          "text": "Consulter, rechercher et modifier les entrées de mots en lingala.",
+          "link": "Ouvrir la gestion des mots"
+        },
+        "verbs": {
+          "title": "Verbes du dictionnaire",
+          "text": "Consulter, rechercher et modifier les verbes en lingala.",
+          "link": "Ouvrir la gestion des verbes"
+        },
+        "users": {
+          "title": "Utilisateurs",
+          "text": "Gérer les comptes, rôles et accès des utilisateurs.",
+          "link": "Ouvrir la gestion des utilisateurs"
+        },
+        "submissions": {
+          "title": "Soumissions contributeurs",
+          "text": "Parcourir, filtrer et modérer les soumissions de mots et de verbes.",
+          "link": "Ouvrir la gestion des soumissions"
+        }
+      },
+      "stats": {
+        "title": "Statistiques rapides",
+        "intro": "Un aperçu des chiffres-clés du dictionnaire et de la communauté.",
+        "usersLabel": "Comptes utilisateurs",
+        "usersHint": "Nombre total d’utilisateurs inscrits sur Lexilingala.",
+        "wordsLabel": "Mots publiés",
+        "wordsHint": "Nombre total d’entrées de mots actuellement en ligne.",
+        "verbsLabel": "Verbes publiés",
+        "verbsHint": "Nombre total de verbes actuellement en ligne."
+      },
+      "session": {
+        "text": "Connecté en tant qu’administrateur.",
+        "logout": "Se déconnecter"
+      },
+      "seo": {
+        "title": "Tableau de bord administrateur · Lexilingala",
+        "description": "Accédez au tableau de bord administrateur Lexilingala pour modérer les soumissions, gérer les mots, verbes et comptes utilisateurs."
+      }
+    },
+    "users": {
+      "page": {
+        "eyebrow": "Administration · Utilisateurs",
+        "title": "Gestion des utilisateurs",
+        "subtitle": "Consultez les comptes, leurs rôles et le statut de vérification des emails.",
+        "meta": "Seuls les administrateurs autorisés peuvent consulter et modifier ces informations."
+      },
+      "meta": {
+        "title": "Administration · Utilisateurs",
+        "description": "Liste des comptes enregistrés sur Lexilingala (accès réservé aux administrateurs)."
+      },
+      "search": {
+        "label": "Filtrer les utilisateurs",
+        "placeholder": "Rechercher par nom, email ou rôle…",
+        "count": "{count} utilisateur·rice·s au total"
+      },
+      "states": {
+        "loading": "Chargement des utilisateurs…",
+        "error": "Impossible de récupérer la liste des utilisateurs. Veuillez réessayer plus tard.",
+        "emptySearch": "Aucun compte ne correspond à votre recherche.",
+        "emptyAll": "Aucun utilisateur n’a encore été enregistré."
+      },
+      "table": {
+        "title": "Liste des comptes",
+        "subtitle": "Vue d’ensemble des utilisateurs inscrits sur Lexilingala.",
+        "caption": "Tableau d’administration des comptes utilisateurs Lexilingala.",
+        "columns": {
+          "id": "ID",
+          "username": "Nom d’utilisateur",
+          "email": "Email",
+          "role": "Rôle(s)",
+          "createdAt": "Date de création",
+          "verified": "Email vérifié"
+        },
+        "rowAria": "Voir la fiche du compte {username}",
+        "role": {
+          "none": "Aucun rôle"
+        },
+        "verified": {
+          "yes": "Vérifié",
+          "no": "Non vérifié"
+        }
+      }
+    },
     "user": {
-      "desc": "Может просматривать словарь и пользоваться инструментами поиска."
-    },
-    "contributor": {
-      "desc": "Может предлагать новые слова, глаголы и выражения на языке киконго."
-    },
-    "admin": {
-      "desc": "Может управлять пользователями, контентом и настройками словаря."
-    }
-  },
-  "delete": {
-      "title": "Удалить мой аккаунт",
-      "message": "Это действие необратимо. Ваш аккаунт Lexikongo и связанная с ним информация будут удалены. Операцию нельзя отменить.",
-      "confirm": "Безвозвратно удалить мой аккаунт",
-      "cancel": "Отмена",
-      "success": "Ваш аккаунт был успешно удалён.",
-      "error": "Произошла ошибка при удалении аккаунта. Пожалуйста, попробуйте ещё раз."
-    }
-},
-"details": {
-  "common": {
-    "loading": "Загрузка карточки…",
-    "backToList": "Вернуться к списку выражений",
-    "author": "Автор",
-    "unknown": "Неизвестно",
-    "createdAt": "Дата создания",
-    "kikongoData": "Данные на языке киконго",
-    "phonetic": "Фонетика",
-    "translations": "Переводы",
-    "fr": "Французский",
-    "en": "Английский",
-    "translationHint": "Переводы могут содержать несколько оттенков значения, разделённых запятыми.",
-    "backExpressions": "Показать список слов и глаголов",
-    "searchWords": "Искать слова",
-    "searchVerbs": "Искать глаголы"
-  },
-  "word": {
-    "label": "Слово",
-    "subtitle": "Подробная карточка слова на языке киконго с его фонетикой, классом существительных и переводами.",
-    "singular": "Единственное число",
-    "plural": "Множественное число",
-    "nominalClass": "Класс существительных",
-    "root": "Корень",
-    "numberVariability": {
-      "label": "Изменяемость числа",
-      "singular_only": "Только единственное число",
-      "plural_only": "Только множественное число",
-      "invariable": "Неизменяемое",
-      "variable": "Изменяемое"
-    },
-    "editCta": "Редактировать это слово"
-  },
-  "verb": {
-    "label": "Глагол",
-    "subtitle": "Подробная карточка глагола на языке киконго с его фонетикой, корнем и переводами.",
-    "infinitive": "Инфинитив",
-    "root": "Корень",
-    "suffix": "Суффикс",
-    "editCta": "Редактировать этот глагол"
-  }
-},
- "contributor": {
-    "addWord": {
-      "eyebrow": "Раздел для участников · Слово",
-      "title": "Предложить новое слово",
-      "subtitle": "Добавьте слово на языке киконго с его именным классом и переводами на французский и/или английский.",
-      "helpRequired": "Поля, помеченные знаком *, обязательны для заполнения.",
+      "backToList": "Retour à la liste des utilisateurs",
+      "page": {
+        "eyebrow": "Administration · Fiche utilisateur",
+        "subtitle": "Détails du compte, rôles et activité récente.",
+        "meta": "Gestion avancée d’un compte utilisateur (réservée aux administrateurs)."
+      },
+      "meta": {
+        "title": "Compte de {username}",
+        "description": "Détails du compte Lexilingala de {username}."
+      },
       "sections": {
-        "word": "Слово на киконго",
-        "translations": "Переводы",
-        "translationsHint": "Добавьте хотя бы один перевод на французский или английский язык."
+        "account": "Informations du compte",
+        "roles": "Rôles & permissions",
+        "security": "Sécurité"
+      },
+      "labels": {
+        "id": "Identifiant interne",
+        "username": "Nom d’utilisateur",
+        "email": "Adresse email",
+        "createdAt": "Créé le",
+        "updatedAt": "Mis à jour le",
+        "lastSeen": "Dernière connexion",
+        "previousSeen": "Connexion précédente",
+        "roles": "Rôles attribués",
+        "noRoles": "Aucun rôle attribué",
+        "verifiedYes": "Email vérifié",
+        "verifiedNo": "Email non vérifié",
+        "unknownUser": "Utilisateur inconnu",
+        "noEmail": "Email non renseigné"
+      },
+      "actions": {
+        "edit": "Modifier le compte",
+        "delete": "Supprimer le compte",
+        "deleteConfirmTitle": "Supprimer ce compte ?",
+        "deleteConfirmBody": "Vous êtes sur le point de supprimer le compte « {username} ». Cette action est potentiellement définitive.",
+        "deleteConfirmCta": "Oui, supprimer"
+      },
+      "security": {
+        "passwordHint": "Le mot de passe est stocké de manière sécurisée (hash en base de données)."
+      },
+      "states": {
+        "loading": "Chargement des informations du compte…",
+        "error": "Impossible de charger les informations de cet utilisateur.",
+        "notFound": "Cet utilisateur n’existe pas ou n’est plus disponible.",
+        "deleteError": "Une erreur est survenue lors de la suppression du compte. Veuillez réessayer plus tard.",
+        "updated": "Le compte utilisateur a bien été mis à jour.",
+        "updateError": "Impossible de mettre à jour ce compte utilisateur.",
+        "deleted": "Le compte utilisateur a bien été supprimé."
+      },
+      "common": {
+        "cancel": "Annuler"
+      }
+    }
+  },
+  "contributor": {
+    "addVerb": {
+      "eyebrow": "Espace contributeur · Verbes",
+      "title": "Proposer un verbe en lingala",
+      "cardTitleFallback": "Proposition de verbe en lingala",
+      "subtitle": "Proposez un verbe en lingala avec son radical verbal, sa phonétique et ses traductions.",
+      "meta": {
+        "label": "Contributeur · Ajout de verbe",
+        "title": "Contributeur · Proposer un verbe en lingala – Lexilingala",
+        "description": "Soumettez un nouveau verbe en lingala pour revue par l’équipe Lexilingala."
+      },
+      "helpRequired": "Les champs marqués d’une astérisque (*) sont obligatoires. Merci de donner au moins une traduction.",
+      "reviewNotice": "Votre proposition sera examinée par l’équipe Lexilingala avant une éventuelle publication dans le dictionnaire.",
+      "sections": {
+        "kikongo": "Forme en lingala",
+        "translations": "Traductions",
+        "derived": "Verbe dérivé",
+        "derivedOptional": "optionnel"
       },
       "fields": {
-        "singular": {
-          "label": "Единственное число"
+        "infinitive": "Infinitif (sans « ko »)",
+        "root": "Radical verbal",
+        "suffix": "Suffixe",
+        "phonetic": "Phonétique",
+        "translationFr": "Traductions en français",
+        "translationEn": "Traductions en anglais",
+        "derivedVerb": "Ce verbe est dérivé d’un autre verbe",
+        "derivedFrom": "ID du verbe de base",
+        "derivedVerbType": "Type de verbe dérivé"
+      },
+      "hints": {
+        "infinitive": "Écrivez l’infinitif sans « ko » (ex. longa, bala…).",
+        "root": "Indiquez le radical verbal (ex. long-, bal-…).",
+        "phonetic": "Vous pouvez utiliser des crochets et des accents pour préciser la prononciation.",
+        "translationFr": "Vous pouvez proposer plusieurs sens en français, séparés par des virgules.",
+        "translationEn": "Vous pouvez proposer plusieurs sens en anglais, séparés par des virgules.",
+        "derivedVerb": "Cochez si ce verbe est construit à partir d’un autre (dérivé morphologique).",
+        "derivedFrom": "ID interne du verbe de base, si vous le connaissez (sinon, laissez vide).",
+        "derivedVerbType": "Sélectionnez le type de dérivation (passive, causative, etc.), si vous le connaissez."
+      },
+      "actions": {
+        "saving": "Envoi de votre proposition…",
+        "submit": "Proposer ce verbe",
+        "reset": "Réinitialiser le formulaire"
+      },
+      "success": "Merci ! Votre verbe a été soumis et sera vérifié par un administrateur.",
+      "errors": {
+        "missingCore": "Merci de remplir au moins l’infinitif et le radical verbal.",
+        "missingUser": "Vous devez être connecté pour proposer un verbe.",
+        "missingTranslations": "Merci de proposer au moins une traduction (FR ou EN).",
+        "generic": "Erreur lors de l’envoi de votre proposition de verbe."
+      }
+    },
+    "errors": {
+      "mustBeLoggedIn": "Vous devez être connecté pour pouvoir proposer un contenu."
+    },
+    "addWord": {
+      "eyebrow": "Espace contributeur · Mots",
+      "title": "Proposer un mot en lingala",
+      "cardTitleFallback": "Proposition de mot en lingala",
+      "subtitle": "Proposez un mot en lingala avec sa classe nominale, sa phonétique et ses traductions.",
+      "meta": {
+        "label": "Contributeur · Ajout de mot",
+        "title": "Contributeur · Proposer un mot en lingala – Lexilingala",
+        "description": "Formulaire contributeur pour proposer un nouveau mot en lingala avec classe nominale, phonétique et traductions françaises et anglaises."
+      },
+      "helpRequired": "Les champs marqués d’une astérisque (*) sont obligatoires. Merci de donner au moins une traduction.",
+      "reviewNotice": "Votre proposition sera examinée par l’équipe Lexilingala avant une éventuelle publication dans le dictionnaire.",
+      "placeholders": {
+        "singular": "Muana, Kikuku…",
+        "plural": "Bakento, Bikoba…",
+        "classId": "Choisissez une classe nominale…",
+        "phonetic": "[mùnkéntò]…",
+        "translationFr": "Sens FR séparés par des virgules…",
+        "translationEn": "EN meanings separated by commas…",
+        "baseWordSearch": "Rechercher un mot de base…",
+        "baseVerbSearch": "Rechercher un verbe de base…"
+      },
+      "hints": {
+        "singular": "Le mot au singulier, tel qu’il est utilisé en lingala (forme de base).",
+        "plural": "Indiquez le pluriel si vous le connaissez. Sinon, vous pouvez laisser ce champ vide.",
+        "classId": "Sélectionnez une classe nominale.",
+        "numberVariability": "Optionnel : précisez si le mot ne s’emploie qu’au singulier, au pluriel, ou s’il est invariable.",
+        "translationFr": "Vous pouvez proposer plusieurs sens en français, séparés par des virgules ou sur plusieurs lignes.",
+        "translationEn": "Vous pouvez proposer plusieurs sens en anglais, séparés par des virgules ou sur plusieurs lignes.",
+        "phonetic": "Vous pouvez utiliser les crochets et les accents pour préciser la prononciation.",
+        "derivedWord": "Cochez si ce mot est construit à partir d’un autre mot ou d’un verbe (nom d’action, résultat, personne, etc.).",
+        "numberVariabilityShort": "Variable : Singulier/Pluriel différents (Mukento/Bankento). Invariable : mots qui ne changent pas (adverbes, conjonctions, etc.).",
+        "derivedFromVerb": "Recherchez le verbe de base dans le dictionnaire (infinitif en « ku… » ou traduction).",
+        "baseWordSearch": "Tapez quelques lettres du mot (lingala, français ou anglais) puis choisissez le bon résultat.",
+        "baseVerbSearch": "Tapez quelques lettres du verbe (lingala, français ou anglais) puis choisissez le bon résultat."
+      },
+      "numberVariability": {
+        "default": "— Laisser par défaut —"
+      },
+      "actions": {
+        "submit": "Proposer ce mot",
+        "saving": "Envoi de votre proposition…",
+        "reset": "Réinitialiser le formulaire",
+        "viewSubmission": "Voir votre soumission"
+      },
+      "errors": {
+        "requiredSingular": "Merci de remplir au moins le singulier du mot en lingala.",
+        "requiredClassId": "Merci d’indiquer la classe nominale (au minimum une estimation).",
+        "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
+        "generic": "Erreur lors de l’envoi de votre proposition de mot. Merci de réessayer plus tard."
+      },
+      "success": "Merci ! Votre mot a été soumis et sera vérifié par un administrateur avant publication éventuelle.",
+      "sections": {
+        "kikongo": "Forme en lingala",
+        "translations": "Traductions",
+        "derived": "Mot dérivé",
+        "derivedOptional": "optionnel"
+      },
+      "fields": {
+        "derivedWord": "Ce mot est dérivé d’un autre mot ou d’un verbe",
+        "derivedFromWord": "Mot de base dans le dictionnaire",
+        "derivedFromVerb": "Verbe de base (option avancée)"
+      },
+      "details": {
+        "word": {
+          "nominalClass": "Classe nominale",
+          "numberVariability": {
+            "label": "Variabilité du nombre",
+            "variable": "Variable (singulier/pluriel distincts)",
+            "singularOnly": "Singulier uniquement",
+            "pluralOnly": "Pluriel uniquement",
+            "invariable": "Invariable"
+          }
         },
-        "plural": {
-          "label": "Множественное число",
-          "hint": "Оставьте пустым, если у слова нет отдельной формы множественного числа."
+        "common": {
+          "phonetic": "Phonétique"
+        }
+      },
+      "baseWordNoResults": "Aucun mot ne correspond à cette recherche pour l’instant.",
+      "baseWordSelected": "Mot de base sélectionné : {word}",
+      "baseVerbNoResults": "Aucun verbe ne correspond à cette recherche pour l’instant.",
+      "baseVerbSelected": "Verbe de base sélectionné : {verb}"
+    },
+    "submissions": {
+      "eyebrow": "Espace contributeur · Soumissions",
+      "title": "Vos soumissions en lingala",
+      "subtitle": "Retrouvez ici l’historique de vos mots et verbes proposés.",
+      "meta": {
+        "label": "Historique des soumissions",
+        "title": "Contributeur · Soumissions – Lexilingala",
+        "description": "Consultez et filtrez vos soumissions de mots et verbes en lingala (en attente, approuvées, rejetées).",
+        "createdAt": "Soumis le ",
+        "decidedAt": "Décision le ",
+        "adminReason": "Commentaire de la modération :",
+        "reviewedBy": "modéré par {admin}"
+      },
+      "help": "Vous pouvez filtrer vos soumissions par type (mot / verbe) et par statut (en attente, approuvée, rejetée).",
+      "reviewNotice": "Une fois validées par l’équipe Lexilingala, vos contributions rejoignent le dictionnaire.",
+      "mustBeLoggedIn": "Vous devez être connecté pour voir vos soumissions.",
+      "loading": "Chargement de vos soumissions…",
+      "empty": "Vous n’avez encore aucune soumission de mot ou de verbe.",
+      "error": {
+        "generic": "Impossible de récupérer vos soumissions pour le moment."
+      },
+      "filters": {
+        "status": "Statut",
+        "type": "Type"
+      },
+      "status": {
+        "all": "Tous les statuts",
+        "pending": "En attente",
+        "approved": "Approuvée",
+        "rejected": "Rejetée"
+      },
+      "types": {
+        "all": "Mots & verbes",
+        "word": "Mots uniquement",
+        "verb": "Verbes uniquement"
+      },
+      "search": {
+        "label": "Rechercher dans vos soumissions",
+        "placeholder": "Recherchez par mot, verbe, traduction ou phonétique…"
+      },
+      "badges": {
+        "word": "Mot proposé",
+        "verb": "Verbe proposé"
+      },
+      "count": "{total} soumissions trouvées",
+      "actions": {
+        "edit": "Voir / modifier",
+        "delete": "Supprimer"
+      }
+    },
+    "editPendingWord": {
+      "eyebrow": "Espace contributeur · Édition",
+      "title": "Modifier un mot proposé",
+      "subtitle": "Corrigez ou complétez les informations de votre mot avant validation par l’équipe Lexilingala.",
+      "meta": {
+        "label": "Édition d’un mot en attente",
+        "title": "Modifier un mot proposé | Lexilingala",
+        "description": "Modifiez un mot en lingala que vous avez soumis sur Lexilingala (forme, classe nominale, phonétique, lien avec un verbe de base et traductions).",
+        "submittedAtLabel": "Soumis le"
+      },
+      "confirmTitle": "Supprimer cette soumission ?",
+      "help": "Vous pouvez ajuster la forme en lingala, la classe nominale, la phonétique, les liens de dérivation et les traductions.",
+      "reviewNotice": "Les modifications ne sont possibles que tant que la soumission est en attente. Une fois approuvée ou rejetée, elle rejoint l’historique de vos contributions.",
+      "cardTitleFallback": "Mot en lingala en attente",
+      "locked": "Cette soumission a déjà été traitée et n’est plus modifiable.",
+      "loading": "Chargement de votre soumission…",
+      "actions": {
+        "save": "Enregistrer les modifications",
+        "saving": "Enregistrement en cours…",
+        "reset": "Réinitialiser le formulaire",
+        "delete": "Supprimer cette soumission",
+        "backToSubmissions": "Retour à mes soumissions"
+      },
+      "success": "Les modifications de votre mot ont bien été enregistrées et seront revues par l’équipe Lexilingala.",
+      "deleted": "Votre soumission a bien été supprimée.",
+      "confirmDelete": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+      "error": {
+        "generic": "Impossible de charger cette soumission.",
+        "delete": "Impossible de supprimer cette soumission."
+      },
+      "errors": {
+        "generic": "Erreur lors de la mise à jour de votre mot.",
+        "mustBeLoggedIn": "Vous devez être connecté pour modifier ce mot.",
+        "requiredSingular": "Merci de renseigner au moins le singulier.",
+        "requiredClassId": "Merci d’indiquer la classe nominale.",
+        "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
+        "notEditable": "Cette soumission n’est plus modifiable (elle a déjà été approuvée ou rejetée)."
+      }
+    },
+    "editPendingVerb": {
+      "eyebrow": "Espace contributeur · Édition",
+      "title": "Modifier un verbe proposé",
+      "subtitle": "Corrigez ou complétez les informations de votre verbe avant validation par l’équipe Lexilingala.",
+      "meta": {
+        "label": "Édition d’un verbe en attente",
+        "title": "Modifier un verbe proposé | Lexilingala",
+        "description": "Modifiez un verbe en lingala que vous avez soumis sur Lexilingala (infinitif, radical verbal, phonétique, dérivation et traductions).",
+        "submittedAtLabel": "Soumis le"
+      },
+      "help": "Vous pouvez ajuster l’infinitif, le radical verbal, la phonétique, les liens de dérivation et les traductions.",
+      "reviewNotice": "Les modifications ne sont possibles que tant que la soumission est en attente. Une fois approuvée ou rejetée, elle rejoint l’historique de vos contributions.",
+      "cardTitleFallback": "Verbe en lingala en attente",
+      "locked": "Cette soumission a déjà été traitée et n’est plus modifiable.",
+      "loading": "Chargement de votre soumission…",
+      "actions": {
+        "save": "Enregistrer les modifications",
+        "saving": "Enregistrement en cours…",
+        "reset": "Réinitialiser",
+        "delete": "Supprimer cette soumission de verbe",
+        "confirmDelete": "Supprimer la soumission"
+      },
+      "errors": {
+        "generic": "Erreur lors de la mise à jour de votre verbe.",
+        "notEditable": "Cette soumission n’est plus modifiable (elle a déjà été approuvée ou rejetée).",
+        "missingName": "Merci d’indiquer l’infinitif du verbe (sans « ko »).",
+        "missingRoot": "Merci d’indiquer le radical verbal.",
+        "missingTranslations": "Merci de proposer au moins une traduction (FR ou EN).",
+        "delete": "Impossible de supprimer cette soumission."
+      },
+      "success": "Les modifications de votre verbe ont bien été enregistrées et seront revues par l’équipe Lexilingala.",
+      "confirmTitle": "Supprimer cette soumission ?",
+      "confirmDelete": "Voulez-vous vraiment supprimer cette soumission ? Cette action est définitive.",
+      "deleted": "Votre soumission de verbe a été supprimée."
+    }
+  },
+  "common": {
+    "actions": {
+      "delete": "Supprimer",
+      "cancel": "Annuler"
+    }
+  },
+  "pagination": {
+    "ariaLabel": "Pagination des résultats",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "gotoLabel": "Page",
+    "gotoAriaLabel": "Aller à la page (1 à {total})",
+    "summary": "{start}–{end} sur {total} résultat(s)",
+    "summaryNoPageSize": "{total} résultat(s)",
+    "empty": "Aucun résultat à afficher"
+  },
+  "layout": {
+    "skipToContent": "Aller au contenu principal",
+    "theme": {
+      "light": "Mode clair",
+      "dark": "Mode sombre"
+    }
+  },
+  "search": {
+    "word": {
+      "eyebrow": "Recherche · Mots",
+      "title": "Rechercher un mot en lingala",
+      "subtitle": "Cherchez un mot par forme, phonétique ou traduction française / anglaise.",
+      "metaKikongo": "Lingala · Français · Anglais · Phonétique",
+      "formTitle": "Filtrer les mots en base",
+      "formSubtitle": "Tapez au moins une partie du mot ou de sa traduction.",
+      "inputLabel": "Mot ou traduction à rechercher",
+      "inputPlaceholder": "Ex. nzo, maison, house…",
+      "hint": "La recherche s'applique sur le singulier, le pluriel et les traductions FR/EN.",
+      "loading": "Chargement des mots…",
+      "idle": "Saisissez un mot pour lancer la recherche.",
+      "emptyForQuery": "Aucun mot ne correspond à « {query} ».",
+      "resultsCount": "{count} résultat trouvé | {count} résultats trouvés",
+      "resultsCaption": "Résultats de la recherche de mots",
+      "paginationAria": "Pagination des résultats de recherche de mots",
+      "metaTitle": "Rechercher des mots en Lingala | Lexilingala",
+      "metaDescription": "Recherchez des mots en Lingala avec leurs traductions en français, en anglais et leur phonétique dans le dictionnaire Lexilingala."
+    },
+    "verb": {
+      "eyebrow": "Recherche · Verbes",
+      "title": "Rechercher un verbe en lingala",
+      "subtitle": "Cherchez un verbe par infinitif (ku + racine) ou par traduction française / anglaise.",
+      "metaKikongo": "Verbes en lingala · FR · EN · Phonétique",
+      "formTitle": "Filtrer les verbes en base",
+      "formSubtitle": "Tapez au moins une partie du verbe ou de sa traduction.",
+      "inputLabel": "Verbe ou traduction à rechercher",
+      "inputPlaceholder": "Ex. ko longa, enseigner, to teach…",
+      "hint": "La recherche s'applique sur l'infinitif et les traductions FR/EN.",
+      "loading": "Chargement des verbes…",
+      "idle": "Saisissez un verbe pour lancer la recherche.",
+      "emptyForQuery": "Aucun verbe ne correspond à « {query} ».",
+      "resultsCount": "{count} résultat trouvé | {count} résultats trouvés",
+      "resultsCaption": "Résultats de la recherche de verbes",
+      "paginationAria": "Pagination des résultats de recherche de verbes",
+      "metaTitle": "Rechercher des verbes en Lingala | Lexilingala",
+      "metaDescription": "Recherchez des verbes en Lingala (infinitif ku + racine) avec leurs traductions en français et en anglais dans le dictionnaire Lexilingala."
+    },
+    "form": {
+      "labelSearch": "Recherche",
+      "placeholder": "Rechercher en {language}",
+      "aria": {
+        "searchForm": "Formulaire de recherche",
+        "searchInput": "Champ de recherche",
+        "languageSelect": "Sélection de la langue de recherche",
+        "submit": "Lancer la recherche",
+        "clear": "Effacer la recherche"
+      },
+      "language": {
+        "kikongo": "Lingala",
+        "fr": "Français",
+        "en": "Anglais"
+      },
+      "button": {
+        "search": "Rechercher",
+        "clear": "Effacer"
+      }
+    }
+  },
+  "privacy": {
+    "page": {
+      "eyebrow": "Lexilingala · Données & vie privée",
+      "title": "Politique de confidentialité",
+      "subtitle": "Comment Lexilingala collecte, utilise et protège vos données personnelles.",
+      "metaHighlight": "Lexilingala est hébergé en Europe et respecte le RGPD.",
+      "primaryCta": "Rechercher dans le dictionnaire",
+      "secondaryCta": "Nous contacter"
+    },
+    "meta": {
+      "title": "Politique de confidentialité | Lexilingala",
+      "description": "Découvrez comment Lexilingala collecte, utilise et protège vos données personnelles lors de l’utilisation du dictionnaire Lingala – Français / Anglais & phonétique."
+    },
+    "sections": {
+      "intro": {
+        "title": "Protection de vos données sur Lexilingala",
+        "lead": "La présente politique de confidentialité explique de manière claire et transparente comment le site lexilingala.fr collecte, utilise et protège vos données personnelles, conformément au Règlement Général sur la Protection des Données (RGPD) et au droit français en vigueur."
+      },
+      "responsible": {
+        "title": "Responsable du traitement",
+        "body": "Le responsable du traitement des données collectées via le site lexilingala.fr est Artful Batina Creative Studios (représenté par Cédric Batina), établi à Gradignan (France). Lexilingala est une initiative éditoriale indépendante, dédiée à la préservation et à la valorisation de la langue Lingala.\n\nPour toute question relative à vos données personnelles ou à cette politique, vous pouvez écrire à : contact (at) lexilingala.fr."
+      },
+      "hosting": {
+        "title": "Hébergement du site",
+        "body": "L’hébergement du site et des bases de données Lexilingala est assuré par Infomaniak Network SA, prestataire basé en Suisse, dans des centres de données situés sur le territoire suisse. La Suisse bénéficie d’une décision d’adéquation de la Commission européenne, ce qui signifie qu’elle offre un niveau de protection des données personnelles considéré comme équivalent à celui de l’Union européenne.\n\nInfomaniak fournit l’infrastructure matérielle, les sauvegardes et une partie des journaux techniques nécessaires au bon fonctionnement et à la sécurité du service."
+      },
+      "legalBasis": {
+        "title": "Bases légales et finalités du traitement",
+        "body": "Lexilingala traite vos données personnelles pour plusieurs finalités :\n\n• Fournir le service de dictionnaire en ligne (consultation, recherche, affichage des mots, verbes et expressions).\n• Gérer la création, l’authentification et le suivi des comptes utilisateurs (connexion, sécurité, rôles, historique minimal).\n• Permettre la contribution au lexique (soumission, validation, modération et publication des contenus proposés par la communauté).\n• Assurer la sécurité du site, prévenir les usages frauduleux, lutter contre les abus et améliorer la stabilité technique.\n• Répondre à vos demandes envoyées via les formulaires de contact ou d’assistance.\n\nLes principales bases légales au sens du RGPD sont :\n• L’exécution du contrat (fourniture du service lorsque vous créez un compte et utilisez Lexilingala en tant qu’utilisateur inscrit).\n• L’intérêt légitime de Lexilingala (sécurisation de la plateforme, amélioration continue, lutte contre la fraude et les abus).\n• Le consentement, lorsque celui-ci est nécessaire pour certaines fonctionnalités optionnelles (par exemple, une éventuelle newsletter ou certains cookies non essentiels si nous en ajoutons à l’avenir)."
+      },
+      "data": {
+        "title": "Données personnelles collectées",
+        "items": {
+          "account": "Données de compte : pseudonyme / nom d’utilisateur, adresse e-mail, mot de passe chiffré, rôles (utilisateur, contributeur, admin), paramètres de langue, dates de création et de mise à jour du compte.",
+          "usage": "Données d’usage : pages consultées, recherches effectuées dans le dictionnaire, préférences d’affichage, ainsi que certaines informations techniques fournies par votre navigateur (type de navigateur, système d’exploitation, horodatages). Des journaux techniques (logs) peuvent contenir votre adresse IP tronquée ou pseudonymisée.",
+          "contributions": "Données de contribution : mots, verbes, expressions et autres contenus que vous proposez, ainsi que leurs métadonnées (date de soumission, statut de modération, historique des validations ou rejets).",
+          "technical": "Données techniques et cookies : jetons d’authentification (JWT) stockés dans des cookies sécurisés, identifiants de session, préférences (langue, vue, filtres), informations liées à la sécurité (tentatives de connexion, blocage d’adresses IP en cas d’abus)."
+        }
+      },
+      "retention": {
+        "title": "Durée de conservation des données",
+        "body": "Lexilingala applique des durées de conservation proportionnées aux finalités poursuivies :\n\n• Compte utilisateur : vos données de compte sont conservées tant que votre compte est actif. En cas d’inactivité prolongée ou de demande de suppression, certaines informations peuvent être archivées pendant une durée limitée (par exemple jusqu’à 3 ans) pour des raisons légales ou de preuve.\n• Contributions (mots, verbes, expressions) : les contenus publiés peuvent être conservés de manière durable afin de préserver la cohérence du dictionnaire. En cas de retrait, les données peuvent être pseudonymisées ou anonymisées lorsque cela est possible.\n• Journaux techniques et sécurité : les journaux de connexion et de sécurité sont conservés pendant une durée limitée (généralement quelques mois) afin de détecter les incidents, prévenir les abus et améliorer la stabilité du service.\n• Cookies et jetons : le jeton d’accès (JWT) a une durée de vie courte (environ 15 minutes), tandis que le jeton de rafraîchissement peut être valable jusqu’à 14 jours. Au-delà, une nouvelle authentification vous sera demandée."
+      },
+      "recipients": {
+        "title": "Destinataires et sous-traitants",
+        "body": "L’accès à vos données personnelles est limité aux seules personnes et organismes qui en ont besoin pour accomplir leurs missions :\n\n• L’éditeur et mainteneur de Lexilingala (Artful Batina Creative Studios / Cédric Batina), pour le développement, la maintenance, la sécurité et l’administration éditoriale de la plateforme.\n• L’hébergeur Infomaniak Network SA, pour la fourniture de l’infrastructure technique, des sauvegardes et des journaux d’accès.\n• Le cas échéant, certains prestataires spécialisés (par exemple, prestataire de paiement pour les contributions financières ou outils d’envoi d’e-mails), soumis à des obligations de confidentialité et de sécurité.\n\nLexilingala ne revend ni ne loue vos données personnelles. Les transmissions à des tiers se font uniquement dans le cadre des finalités décrites dans cette politique ou pour répondre à des obligations légales (requêtes d’une autorité compétente, décisions de justice, etc.)."
+      },
+      "transfers": {
+        "title": "Transferts de données hors Union européenne",
+        "body": "Les données liées à Lexilingala sont principalement hébergées en Suisse, auprès d’Infomaniak Network SA. La Suisse bénéficie d’une décision d’adéquation de la Commission européenne, ce qui signifie qu’elle offre un niveau de protection des données personnelles équivalent à celui de l’Union européenne.\n\nSi certains prestataires techniques (par exemple, services de paiement ou d’e-mailing) sont situés en dehors de l’Union européenne ou de pays reconnus comme adéquats, Lexilingala veille à ce que des garanties appropriées soient mises en place (clauses contractuelles types, encadrement contractuel renforcé, mesures techniques complémentaires) afin de protéger vos données."
+      },
+      "security": {
+        "title": "Mesures de sécurité",
+        "body": "Lexilingala met en œuvre des mesures techniques et organisationnelles raisonnables pour protéger vos données contre la perte, l’accès non autorisé, la divulgation ou la destruction :\n\n• Communication chiffrée entre votre navigateur et le site (HTTPS / TLS).\n• Stockage des mots de passe sous forme hachée et non en clair.\n• Gestion de rôles (utilisateur, contributeur, administrateur) pour limiter l’accès aux données sensibles.\n• Journalisation des événements techniques importants (erreurs, connexions, actions sensibles) pour détecter les anomalies.\n• Mises à jour régulières des composants techniques utilisés par la plateforme.\n\nAucune mesure n’offrant une sécurité absolue, nous vous recommandons également d’utiliser un mot de passe robuste et de ne pas le réutiliser sur d’autres sites."
+      },
+      "cookies": {
+        "title": "Cookies, JWT et autres traceurs",
+        "body": "Lexilingala utilise principalement des cookies et des jetons (JWT) strictement nécessaires au fonctionnement du site et à la sécurité des comptes :\n\n• Cookies d’authentification : lors de votre connexion, un jeton d’accès (JWT) est stocké dans un cookie HTTPOnly et sécurisé, valable environ 15 minutes, permettant de vérifier que vous êtes bien connecté.\n• Cookie de rafraîchissement : un jeton de rafraîchissement, également stocké dans un cookie sécurisé, peut prolonger votre session jusqu’à 14 jours pour éviter de ressaisir trop fréquemment vos identifiants.\n• Cookies de préférences : certains cookies peuvent mémoriser vos choix (langue d’interface, options d’affichage) afin d’améliorer votre confort d’utilisation.\n\nAucun cookie publicitaire n’est utilisé. Si des outils de mesure d’audience ou d’analyse sont ajoutés à l’avenir, cette section sera mise à jour pour détailler leur fonctionnement et vous permettrait, le cas échéant, de les accepter ou de les refuser."
+      },
+      "rights": {
+        "title": "Vos droits sur vos données (RGPD)",
+        "body": "Conformément au RGPD et à la loi Informatique et Libertés, vous disposez notamment des droits suivants :\n\n• Droit d’accès : obtenir la confirmation qu’un traitement de données vous concernant est effectué et en recevoir une copie.\n• Droit de rectification : demander la correction de données inexactes ou incomplètes (par exemple, votre pseudonyme ou votre adresse e-mail).\n• Droit à l’effacement : demander la suppression de certaines données vous concernant, dans les limites prévues par la loi (par exemple, suppression de votre compte).\n• Droit d’opposition : vous opposer, pour des motifs légitimes, à certains traitements fondés sur l’intérêt légitime.\n• Droit à la limitation du traitement : demander la suspension temporaire de certains traitements lorsque vous contestez l’exactitude des données ou la licéité du traitement.\n• Droit à la portabilité : recevoir, lorsque cela est applicable, les données que vous avez fournies dans un format structuré, couramment utilisé et lisible par machine.\n\nCertaines contributions publiques (mots, verbes, expressions) peuvent être conservées sous une forme pseudonymisée ou anonymisée afin de préserver la cohérence éditoriale du dictionnaire tout en respectant vos droits."
+      },
+      "contact": {
+        "title": "Exercer vos droits ou poser une question",
+        "body": "Pour toute question relative à vos données personnelles, ou pour exercer vos droits (accès, rectification, suppression, opposition, etc.), vous pouvez nous contacter à l’adresse suivante : contact (at) lexilingala.fr.\n\nAfin de faciliter le traitement de votre demande, nous vous invitons à préciser les éléments suivants :\n• L’adresse e-mail utilisée sur Lexilingala.\n• Le ou les droits que vous souhaitez exercer.\n\nNous pouvons être amenés à vous demander des informations complémentaires pour vérifier votre identité. Une réponse vous sera apportée dans un délai indicatif d’un mois. Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez déposer une réclamation auprès de l’autorité de contrôle compétente : la CNIL (cnil.fr) en France."
+      },
+      "law": {
+        "title": "Loi applicable et juridiction compétente",
+        "body": "La présente politique de confidentialité est soumise au droit français et au RGPD. En cas de difficulté persistante relative à la protection de vos données personnelles et après démarche auprès de Lexilingala et, le cas échéant, de la CNIL, les tribunaux français seront seuls compétents. À titre indicatif, le tribunal matériellement et territorialement compétent est celui de Bordeaux, compte tenu de l’établissement du responsable du traitement à Gradignan (France)."
+      },
+      "update": {
+        "title": "Mises à jour de cette politique",
+        "body": "La présente politique de confidentialité peut être amenée à évoluer pour refléter les développements du service Lexilingala, l’évolution de la réglementation ou la mise en place de nouvelles fonctionnalités (par exemple, de nouveaux modes de contribution ou de nouveaux partenariats).\n\nNous vous invitons à la consulter régulièrement. En cas de modification importante, une information pourra être affichée de manière visible sur le site. Date de dernière mise à jour : 8 décembre 2025."
+      }
+    }
+  },
+  "faq": {
+    "page": {
+      "eyebrow": "Aide · FAQ",
+      "title": "Questions fréquentes",
+      "subtitle": "Comprenez en un coup d’œil comment fonctionne Lexilingala : comptes, rôles, contributions, modération et confidentialité.",
+      "meta": "Lexilingala est un dictionnaire collaboratif dédié au Lingala : voici comment l’utiliser sereinement.",
+      "primaryCta": "Rechercher un mot ou un verbe",
+      "secondaryCta": "Découvrir l’espace contributeur"
+    },
+    "meta": {
+      "title": "FAQ Lexilingala – Questions fréquentes",
+      "description": "Tout savoir sur Lexilingala : comptes, rôles, contributions, validation des mots et verbes, confidentialité et prochaines évolutions."
+    },
+    "sections": {
+      "general": {
+        "title": "Général",
+        "description": "Les bases pour comprendre ce qu’est Lexilingala et à quoi sert la plateforme.",
+        "items": {
+          "whatIsLexikongo": {
+            "q": "Qu’est-ce que Lexilingala ?",
+            "a": "Lexilingala est un dictionnaire collaboratif dédié à la langue Lingala, avec des traductions en français et en anglais, et une phonétique simplifiée pour faciliter l’apprentissage."
+          },
+          "whichLanguages": {
+            "q": "Quelles langues sont prises en charge ?",
+            "a": "Aujourd’hui, Lexilingala se concentre sur le Lingala avec des traductions vers le français et l’anglais. D’autres langues pourront être ajoutées progressivement."
+          },
+          "whoIsItFor": {
+            "q": "À qui s’adresse Lexilingala ?",
+            "a": "Lexilingala s’adresse aux apprenants, aux locuteurs natifs, aux enseignants, aux chercheurs et à toute personne curieuse de découvrir la langue Lingala."
+          },
+          "isItFree": {
+            "q": "L’utilisation de Lexilingala est-elle gratuite ?",
+            "a": "La consultation du lexique et la création d’un compte utilisateur sont actuellement gratuites. Vous pouvez soutenir le projet via les contributions et dons si vous le souhaitez."
+          }
+        }
+      },
+      "accounts": {
+        "title": "Comptes & rôles",
+        "description": "Comprendre la différence entre utilisateur, contributeur et administrateur.",
+        "items": {
+          "roles": {
+            "q": "Quels sont les rôles disponibles sur Lexilingala ?",
+            "a": {
+              "user": "• Utilisateur : peut consulter les mots, verbes et fiches publiques.",
+              "contributor": "• Contributeur : peut proposer de nouveaux mots et verbes qui seront validés par un administrateur.",
+              "admin": "• Administrateur : gère les soumissions, valide ou rejette les contenus et supervise la plateforme."
+            }
+          },
+          "needAccount": {
+            "q": "Ai-je besoin d’un compte pour utiliser Lexilingala ?",
+            "a": "Vous pouvez consulter le dictionnaire sans compte. En revanche, un compte est nécessaire pour proposer de nouveaux mots, verbes ou suivre vos soumissions."
+          },
+          "becomeContributor": {
+            "q": "Comment devenir contributeur ou contributrice ?",
+            "a": "Créez un compte, puis signalez votre intérêt pour contribuer. Selon les besoins du projet, un administrateur pourra vous attribuer le rôle de contributeur."
+          },
+          "emailVerification": {
+            "q": "Pourquoi dois-je vérifier mon adresse e-mail ?",
+            "a": "La vérification d’e-mail permet de sécuriser votre compte et de limiter les abus. Elle est utilisée uniquement pour l’authentification et la sécurité."
+          }
+        }
+      },
+      "contributions": {
+        "title": "Contributions : mots & verbes",
+        "description": "Tout ce qu’il faut savoir pour proposer des mots et des verbes en Lingala.",
+        "items": {
+          "whatCanISubmit": {
+            "q": "Que puis-je proposer comme contribution ?",
+            "a": {
+              "words": "• Des mots (noms) : avec leur forme singulière, plurielle, classe nominale, phonétique et traductions.",
+              "verbs": "• Des verbes : avec l’infinitif, le radical verbal, le suffixe, la phonétique et les traductions."
+            }
+          },
+          "wordDetails": {
+            "q": "Quelles informations sont nécessaires pour un mot ?",
+            "a": "Idéalement : le singulier, le pluriel, la classe nominale, la phonétique et au moins une traduction en français ou en anglais."
+          },
+          "verbDetails": {
+            "q": "Quelles informations sont nécessaires pour un verbe ?",
+            "a": "L’infinitif, le radical verbal, le suffixe éventuel, la phonétique et au moins une traduction en français ou en anglais."
+          },
+          "differenceAdminContributor": {
+            "q": "Quelle est la différence entre un ajout admin et une contribution ?",
+            "a": "Les administrateurs peuvent ajouter des mots et verbes directement dans le dictionnaire. Les contributeurs, eux, envoient des soumissions qui passent par une étape de validation avant d’être publiées."
+          }
+        }
+      },
+      "moderation": {
+        "title": "Modération & validation",
+        "description": "Comment sont traitées les soumissions envoyées par les contributeurs.",
+        "items": {
+          "statuses": {
+            "q": "Que signifient les statuts « en attente », « approuvé », « rejeté » ?",
+            "a": {
+              "pending": "• En attente : la soumission a été reçue et doit encore être examinée par un administrateur.",
+              "approved": "• Approuvé : le mot ou le verbe a été validé et ajouté au dictionnaire public.",
+              "rejected": "• Rejeté : la soumission n’a pas été retenue (souvent avec une raison pour vous aider à l’améliorer)."
+            }
+          },
+          "howLong": {
+            "q": "Combien de temps prend la validation d’un mot ou d’un verbe ?",
+            "a": "Le délai dépend de l’activité des administrateurs et du volume de soumissions. L’objectif est de traiter les contributions dans des délais raisonnables, sans sacrifier la qualité linguistique."
+          },
+          "editSubmission": {
+            "q": "Puis-je modifier une soumission après l’avoir envoyée ?",
+            "a": "Tant qu’une soumission est en attente, il est possible de la corriger ou de la compléter via l’interface contributeur. Si elle est rejetée, vous pouvez généralement en proposer une nouvelle version améliorée."
+          },
+          "archiving": {
+            "q": "Que deviennent les soumissions après validation ou rejet ?",
+            "a": "Les soumissions approuvées ou rejetées sont archivées pendant une période limitée afin de garder un historique de modération, puis nettoyées pour alléger la base de données."
+          }
+        }
+      },
+      "privacy": {
+        "title": "Confidentialité & sécurité",
+        "description": "Vos données personnelles et la sécurité des comptes.",
+        "items": {
+          "whatData": {
+            "q": "Quelles données personnelles sont stockées ?",
+            "a": "Lexilingala stocke les informations nécessaires au fonctionnement du compte (nom d’utilisateur, e-mail, mot de passe chiffré, rôles et quelques métadonnées comme les dates de création et de connexion)."
+          },
+          "passwords": {
+            "q": "Comment mes mots de passe sont-ils protégés ?",
+            "a": "Les mots de passe sont chiffrés côté serveur à l’aide de bonnes pratiques de sécurité avant d’être enregistrés en base de données. Ils ne sont jamais stockés en clair."
+          },
+          "cookies": {
+            "q": "Comment fonctionne la connexion (cookies, jetons, etc.) ?",
+            "a": "La session utilise un jeton sécurisé (JWT) stocké dans un cookie HttpOnly afin de limiter les risques d’attaque côté navigateur."
+          },
+          "privacyPage": {
+            "q": "Où puis-je consulter la politique de confidentialité complète ?",
+            "a": "Vous pouvez consulter tous les détails sur la page dédiée : Politique de confidentialité / Confidentialité & données."
+          }
+        }
+      },
+      "future": {
+        "title": "Évolutions du projet",
+        "description": "Ce qui est prévu pour les prochaines versions de Lexilingala.",
+        "items": {
+          "newLanguages": {
+            "q": "De nouvelles langues seront-elles ajoutées ?",
+            "a": "Oui, la structure de Lexilingala permet d’ajouter d’autres langues de traduction à l’avenir afin de toucher un public encore plus large."
+          },
+          "notifications": {
+            "q": "Y aura-t-il des notifications pour les contributeurs ?",
+            "a": "Un système de notifications (par exemple pour signaler qu’une soumission est approuvée ou rejetée) fait partie des pistes d’amélioration prévues."
+          },
+          "statsAndTools": {
+            "q": "D’autres outils sont-ils prévus (statistiques, cours, etc.) ?",
+            "a": "Oui, l’objectif est d’enrichir Lexilingala avec des outils pédagogiques, des statistiques de contribution et, à terme, des fonctionnalités complémentaires pour l’apprentissage du Lingala."
+          }
+        }
+      }
+    },
+    "cta": {
+      "title": "Envie de participer à l’aventure Lexilingala ?",
+      "subtitle": "Créez un compte, devenez contributeur et aidez-nous à enrichir le dictionnaire Lingala pour les générations futures.",
+      "primary": "Créer un compte gratuit",
+      "secondary": "Découvrir l’espace contributeur"
+    }
+  },
+  "documentation": {
+    "page": {
+      "eyebrow": "Lexilingala · Guides",
+      "title": "Documentation de Lexilingala",
+      "subtitle": "Retrouvez tous les guides pour comprendre, utiliser et contribuer au dictionnaire Lingala.",
+      "metaHighlight": "Une documentation adaptée à chaque rôle : utilisateur, contributeur, administrateur, développeur.",
+      "primaryCta": "Rechercher un mot ou un verbe",
+      "secondaryCta": "Devenir contributeur"
+    },
+    "meta": {
+      "title": "Documentation Lexilingala",
+      "description": "Documentation complète de Lexilingala, organisée par profils : utilisateurs, contributeurs, administrateurs et développeurs."
+    },
+    "sections": {
+      "intro": {
+        "title": "Bienvenue dans la documentation de Lexilingala",
+        "lead": "Lexilingala est une plateforme collaborative pour la préservation et l’apprentissage du Lingala.",
+        "body": "Cette documentation présente le fonctionnement du dictionnaire, les rôles des différents profils et la manière de contribuer à l’enrichissement du lexique."
+      },
+      "guides": {
+        "title": "Choisissez votre guide",
+        "lead": "Chaque rôle dispose de son propre guide détaillé.",
+        "users": {
+          "title": "Guide des utilisateurs",
+          "body": "Apprenez à rechercher des mots, consulter les fiches détaillées et profiter au mieux du dictionnaire.",
+          "link": "Ouvrir le guide des utilisateurs"
         },
-        "phonetic": {
-          "label": "Фонетика",
-          "placeholder": "/…/",
-          "hint": "Вы можете указать приблизительное произношение (МФА или упрощённая запись)."
+        "contributors": {
+          "title": "Guide des contributeurs",
+          "body": "Découvrez comment proposer de nouveaux mots, verbes et traductions et suivre vos soumissions.",
+          "link": "Ouvrir le guide des contributeurs"
         },
-        "classId": {
-          "label": "Именной класс",
-          "placeholderSelect": "— Выберите класс —",
-          "placeholderInput": "ID именного класса",
-          "hint": "Выберите или укажите именной класс, связанный с этим словом."
+        "admins": {
+          "title": "Guide des administrateurs",
+          "body": "Comprenez les outils de modération, de validation des soumissions et de gestion de la base.",
+          "link": "Ouvrir le guide des administrateurs"
         },
-        "meaningFr": {
-          "label": "Французский"
+        "devs": {
+          "title": "Documentation développeurs",
+          "body": "Architecture technique, API, schéma de la base et bonnes pratiques pour contribuer au code.",
+          "link": "Ouvrir la doc développeur"
+        }
+      },
+      "help": {
+        "title": "Besoin d’aide supplémentaire ?",
+        "subtitle": "Si vous ne trouvez pas votre réponse dans la documentation, nous sommes là pour vous aider.",
+        "actions": {
+          "faq": "Consulter la FAQ",
+          "contact": "Nous contacter"
+        }
+      }
+    }
+  },
+  "docContrib": {
+    "page": {
+      "eyebrow": "Lexilingala · Contributeurs",
+      "title": "Guide des contributeurs",
+      "subtitle": "Comprenez comment rejoindre la communauté Lexilingala, soumettre des mots et verbes et suivre vos contributions.",
+      "metaHighlight": "Préserver, enrichir et moderniser la langue Lingala grâce à vos contributions.",
+      "primaryCta": "Créer un compte contributeur",
+      "secondaryCta": "Soutenir financièrement le projet"
+    },
+    "meta": {
+      "title": "Guide des contributeurs | Lexilingala",
+      "description": "Rejoignez la communauté des contributeurs Lexilingala pour enrichir le lexique Lingala et participer à un projet culturel et éducatif ambitieux."
+    },
+    "side": {
+      "title": "Espace contributeur",
+      "text": "Accédez rapidement aux outils de soumission, au suivi des statuts et à la documentation associée."
+    }
+  },
+  "docAdmins": {
+    "page": {
+      "eyebrow": "Lexilingala · Administrateurs",
+      "title": "Guide des administrateurs",
+      "subtitle": "Comprenez vos responsabilités de modération, les outils disponibles et les bonnes pratiques pour maintenir la qualité du lexique.",
+      "metaHighlight": "Modérer, valider et archiver les contributions pour garantir un dictionnaire fiable.",
+      "primaryCta": "Accéder au tableau de bord admin",
+      "secondaryCta": "Voir le guide des contributeurs"
+    },
+    "meta": {
+      "title": "Guide des administrateurs | Lexilingala",
+      "description": "Guide complet pour les administrateurs de Lexilingala : conditions d’accès, modération des contributions, archivage et outils d’administration."
+    },
+    "side": {
+      "title": "Espace administrateur",
+      "text": "Accédez rapidement au tableau de bord, à la liste des soumissions en attente et aux outils de gestion.",
+      "actions": {
+        "dashboard": "Tableau de bord admin",
+        "pendings": "Soumissions en attente"
+      }
+    }
+  },
+  "docUsers": {
+    "page": {
+      "eyebrow": "Lexilingala · Utilisateurs",
+      "title": "Guide des utilisateurs",
+      "subtitle": "Découvrez les fonctionnalités accessibles à tous, et ce que vous débloquez en créant un compte sur Lexilingala.",
+      "metaHighlight": "Consulter le lexique Lingala – Français – Anglais, avec ou sans compte.",
+      "primaryCta": "Explorer les expressions",
+      "secondaryCta": "Créer un compte"
+    },
+    "meta": {
+      "title": "Guide des utilisateurs | Lexilingala",
+      "description": "Guide pour les utilisateurs de Lexilingala : consultation du lexique, recherche d’expressions et avantages d’un compte utilisateur."
+    },
+    "side": {
+      "title": "Espace utilisateur",
+      "text": "Accédez rapidement à la recherche du lexique, créez un compte et préparez-vous à rejoindre la communauté.",
+      "actions": {
+        "explore": "Explorer les expressions",
+        "register": "Créer un compte"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Un lexique lingala–français–anglais collaboratif, vivant et accessible à tous.",
+    "sections": {
+      "discover": "Découvrir",
+      "community": "Communauté",
+      "legal": "Légal",
+      "social": "Réseaux sociaux"
+    },
+    "links": {
+      "home": "Accueil",
+      "searchWords": "Rechercher des mots",
+      "searchVerbs": "Rechercher des verbes",
+      "expressions": "Mots & verbes",
+      "contribute": "Contribuer sur Lexilingala",
+      "memberArea": "Espace membre",
+      "documentation": "Documentation",
+      "faq": "FAQ",
+      "privacy": "Mentions légales",
+      "terms": "Conditions d’utilisation",
+      "contact": "Contact",
+      "admin": "Espace admin"
+    },
+    "socialText": "Suivez Lexilingala sur les réseaux sociaux.",
+    "rights": "Tous droits réservés.",
+    "madeBy": "Site conçu et maintenu par"
+  },
+  "contact": {
+    "page": {
+      "eyebrow": "Support · Contact",
+      "title": "Contactez l’équipe Lexilingala",
+      "subtitle": "Une question, une suggestion ou une idée de partenariat ? Envoyez-nous un message, nous lisons chaque demande avec attention.",
+      "ctaFaq": "Consulter la FAQ",
+      "ctaDocs": "Voir la documentation",
+      "meta": "Contact · Support · Partenariats"
+    },
+    "form": {
+      "title": "Envoyez-nous un message",
+      "subtitle": "Remplissez ce formulaire, nous reviendrons vers vous par e-mail dès que possible.",
+      "fields": {
+        "name": {
+          "label": "Nom complet",
+          "placeholder": "Votre nom ou nom complet"
         },
-        "meaningEn": {
-          "label": "Английский"
+        "email": {
+          "label": "Adresse e-mail",
+          "placeholder": "Ex: kimbangu{'@'}gmail.com"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Expliquez-nous votre question, votre suggestion ou votre projet…"
         }
       },
       "actions": {
-        "submit": "Отправить предложение",
-        "submitting": "Отправка…",
-        "cancel": "Отменить и вернуться в раздел для участников"
+        "submit": "Envoyer le message",
+        "submitting": "Envoi en cours…"
       },
+      "success": "Merci, votre message a bien été envoyé. Nous vous répondrons par e-mail.",
       "errors": {
-        "singularRequired": "Поле «единственное число» обязательно для заполнения.",
-        "classIdRequired": "Именной класс обязателен.",
-        "classIdInvalid": "Именной класс должен быть корректным идентификатором.",
-        "translationsRequired": "Добавьте как минимум один перевод на французский или английский.",
-        "mustBeLoggedIn": "Чтобы предложить слово, необходимо войти в систему."
-      },
-      "messages": {
-        "success": "Ваше предложение сохранено. Спасибо за ваш вклад!",
-        "errorGeneric": "При отправке предложения произошла ошибка."
+        "required": "Merci de remplir tous les champs obligatoires.",
+        "generic": "Une erreur est survenue lors de l’envoi du message. Veuillez réessayer un peu plus tard."
       }
     },
-     "addVerb": {
-    "eyebrow": "Раздел для участников · Глагол",
-    "title": "Предложить новый глагол",
-    "subtitle": "Добавьте глагол на языке киконго с его основой, возможными производными формами и переводами на французский и/или английский.",
-    "helpRequired": "Поля, помеченные знаком *, обязательны для заполнения.",
-    "sections": {
-      "verb": "Глагол на киконго",
-      "translations": "Переводы",
-      "translationsHint": "Добавьте хотя бы один перевод на французский или английский язык."
-    },
-    "fields": {
-      "name": {
-        "label": "Глагол (основная форма)"
-      },
-      "root": {
-        "label": "Основа",
-        "hint": "Например, основа глагола без приставок и суффиксов."
-      },
-      "suffix": {
-        "label": "Суффикс",
-        "hint": "Оставьте пустым, если у глагола нет отдельного суффикса."
-      },
-      "phonetic": {
-        "label": "Фонетика",
-        "placeholder": "/…/",
-        "hint": "Вы можете указать приблизительное произношение (МФА или упрощённая запись)."
-      },
-      "flags": {
-        "label": "Тип глагола",
-        "active": "Базовый / активный глагол",
-        "derived": "Производный глагол",
-        "hint": "Отметьте «производный глагол», если этот глагол образован от другого."
-      },
-      "derivedFrom": {
-        "label": "Исходный глагол (если производный)",
-        "placeholder": "ID или ссылка на исходный глагол",
-        "hint": "Необязательно: укажите глагол, от которого образован данный (ID или внутренний код, если известно)."
-      },
-      "derivedVerbType": {
-        "label": "Тип деривации",
-        "placeholder": "ID или тип производного глагола",
-        "hint": "Необязательно: укажите тип деривации (каузатив, возвратный и т.п.), если знаете."
-      },
-      "meaningFr": {
-        "label": "Французский"
-      },
-      "meaningEn": {
-        "label": "Английский"
-      }
-    },
-    "actions": {
-      "submit": "Отправить предложение",
-      "submitting": "Отправка…",
-      "cancel": "Отменить и вернуться в раздел для участников"
-    },
-    "errors": {
-      "nameRequired": "Поле «глагол» обязательно для заполнения.",
-      "rootRequired": "Основа глагола обязательна.",
-      "translationsRequired": "Добавьте как минимум один перевод на французский или английский.",
-      "mustBeLoggedIn": "Чтобы предложить глагол, необходимо войти в систему."
-    },
-    "messages": {
-      "success": "Ваше предложение сохранено. Спасибо за ваш вклад!",
-      "errorGeneric": "При отправке глагола произошла ошибка."
+    "why": {
+      "title": "Pourquoi nous contacter ?",
+      "p1": "Lexilingala est une plateforme collaborative dédiée à la préservation et à la transmission de la langue Lingala. Vos retours, corrections et suggestions nous aident à améliorer le dictionnaire au quotidien.",
+      "p2": "Vous pouvez aussi nous écrire pour toute demande de partenariat, de projet pédagogique, d’intégration technique ou d’accompagnement autour de la langue Lingala.",
+      "caption": "Lexilingala – un pont vivant entre le Lingala, le français et l’anglais."
     }
   },
-  "submissions": {
-    "hero": {
-      "eyebrow": "Раздел для участников · Вклад",
-      "title": "Ваши материалы",
-      "subtitle": "Посмотрите все слова и глаголы, которые вы предложили для Lexikongo.",
-      "meta": "Заявки в статусе ожидания можно редактировать или удалять, пока они не будут проверены и утверждены.",
-      "ctaAddWord": "Предложить слово",
-      "ctaAddVerb": "Предложить глагол"
+  "contribute": {
+    "page": {
+      "eyebrow": "Soutenir Lexilingala",
+      "title": "Contribuer à Lexilingala",
+      "subtitle": "Vos contributions nous aident à maintenir, enrichir et faire rayonner le dictionnaire Lingala.",
+      "meta": "Choisissez le moyen de soutien qui vous convient : carte bancaire, PayPal, virement ou Mobile Money."
     },
-    "seo": {
-      "title": "Ваши материалы – Lexikongo",
-      "description": "Просматривайте и управляйте своими материалами (словами и глаголами) в словаре Lexikongo."
+    "meta": {
+      "title": "Soutenir Lexilingala | Contributions & dons",
+      "description": "Soutenez le dictionnaire Lexilingala (Lingala – Français/Anglais & phonétique) via carte bancaire, PayPal, virement bancaire ou Mobile Money."
+    },
+    "payments": {
+      "title": "Soutien en ligne",
+      "subtitle": "Un petit montant régulier ou ponctuel a un impact réel sur l’hébergement, la maintenance et les nouvelles fonctionnalités.",
+      "amountLabel": "Montant de votre soutien",
+      "amountPlaceholder": "Choisissez ou saisissez un montant…",
+      "amountHint": "Vous pouvez ajuster le montant à tout moment. À partir de 1 €.",
+      "methodLabel": "Moyen de paiement",
+      "methodHelp": "Sélectionnez la méthode qui vous convient le mieux.",
+      "notAvailable": "Ce moyen de paiement n’est pas disponible pour le moment.",
+      "emailLabel": "Adresse email (optionnelle)",
+      "emailHint": "Pour envoyer un reçu ou vous contacter si besoin.",
+      "anonymousLabel": "Afficher ce don comme anonyme",
+      "emailPlaceholder": "Ex: kimpa-vita{'@'}gmail.com",
+      "methods": {
+        "stripe": "Carte bancaire (Stripe)",
+        "paypal": "PayPal",
+        "bank": "Virement bancaire",
+        "mobile": "Mobile Money"
+      },
+      "stripe": {
+        "title": "Paiement par carte bancaire",
+        "text": "Réglez votre contribution par carte bancaire via notre partenaire Stripe.",
+        "processing": "Traitement du paiement…",
+        "cta": "Payer {amount} € avec Stripe",
+        "secure": "Paiement 100 % sécurisé via Stripe.",
+        "misconfigured": "Le paiement par carte bancaire n’est pas disponible pour le moment (configuration manquante).",
+        "initError": "Impossible d’initialiser le formulaire de carte bancaire. Veuillez réessayer plus tard.",
+        "missing": "Le formulaire de carte n’est pas correctement initialisé. Rafraîchissez la page et réessayez.",
+        "success": "Merci pour votre soutien ! Votre paiement par carte a été confirmé.",
+        "unknownStatus": "Le paiement a été créé mais son statut est inconnu. Merci de vérifier votre relevé bancaire.",
+        "serverError": "Une erreur est survenue lors de la création du paiement. Veuillez réessayer dans quelques instants.",
+        "invalidAmount": "Merci d’indiquer un montant valide (au moins 1 €)."
+      },
+      "paypal": {
+        "title": "Paiement avec PayPal",
+        "text": "Utilisez votre compte PayPal pour soutenir Lexilingala en quelques clics.",
+        "misconfigured": "PayPal n’est pas disponible pour le moment (configuration manquante).",
+        "loadError": "Impossible de charger les boutons PayPal. Veuillez réessayer plus tard.",
+        "success": "Merci pour votre soutien, {name} ! Votre paiement PayPal a été confirmé.",
+        "error": "Une erreur est survenue avec PayPal. Veuillez réessayer."
+      }
+    },
+    "bank": {
+      "title": "Virement bancaire",
+      "subtitle": "Vous pouvez effectuer un virement depuis votre banque vers notre compte dédié aux contributions.",
+      "beneficiaryLabel": " Bénéficiaire ",
+      "ibanLabel": "IBAN",
+      "bicLabel": "BIC",
+      "copyIban": "Copier l’IBAN",
+      "copyBic": "Copier le BIC",
+      "referenceLabel": "Référence du virement",
+      "referenceValue": "Votre email ou identifiant utilisateur Lexilingala",
+      "afterTransfer": "Une fois votre virement effectué, merci de nous envoyer un email avec les détails de votre paiement à",
+      "ibanCopied": "IBAN copié dans le presse-papiers.",
+      "bicCopied": "BIC copié dans le presse-papiers.",
+      "holderLabel": "Titulaire du compte",
+      "copyBeneficiary": "Copier le bénéficiaire",
+      "copyHolder": "Copier le titulaire",
+      "copySiret": "Copier le SIRET",
+      "beneficiaryCopied": "Bénéficiaire copié ✅",
+      "holderCopied": "Titulaire copié ✅",
+      "siretCopied": "SIRET copié ✅",
+      "copied": "Copié ✅"
+    },
+    "mobile": {
+      "title": "Paiement par Mobile Money",
+      "subtitle": "Pour les pays d’Afrique centrale (RDC, Congo, Angola, etc.), vous pouvez nous envoyer une demande de contribution via Mobile Money.",
+      "nameLabel": "Nom / Prénom",
+      "phoneLabel": "Numéro de téléphone Mobile Money",
+      "countryLabel": "Pays",
+      "operatorLabel": "Opérateur (Orange Money, Airtel Money, M-Pesa…)",
+      "amountLabel": "Montant (devise locale ou €)",
+      "noteLabel": "Message (facultatif)",
+      "text": "Pour les pays d’Afrique centrale (RDC, Congo, Angola, etc.), vous pouvez nous envoyer une demande de contribution via Mobile Money.",
+      "hint": "Nous vous répondrons par email ou message (WhatsApp / SMS) avec les instructions précises pour finaliser votre contribution.",
+      "cta": "Envoyer une demande Mobile Money",
+      "processing": "Envoi de votre demande…",
+      "missingFields": "Merci de renseigner au minimum votre nom et votre numéro de téléphone.",
+      "success": "Merci ! Votre demande Mobile Money a bien été transmise. Nous reviendrons vers vous pour finaliser le paiement.",
+      "error": "Une erreur est survenue lors de l’envoi de la demande Mobile Money. Veuillez réessayer plus tard."
+    },
+    "other": {
+      "title": "Autres façons de soutenir",
+      "subtitle": "Même sans contribution financière, vous pouvez beaucoup aider Lexilingala.",
+      "blocks": {
+        "contact": {
+          "title": "Nous contacter",
+          "text": "Vous représentez une institution, une association, une école ou un partenaire potentiel ? Parlons-en.",
+          "cta": "Écrire à l’équipe Lexilingala",
+          "aria": "Contacter l’équipe Lexilingala pour discuter d’un partenariat ou d’un soutien."
+        },
+        "share": {
+          "title": "Partager Lexilingala",
+          "text": "Parlez de Lexilingala autour de vous, sur les réseaux sociaux, dans vos groupes et communautés.",
+          "facebookAria": "Partager Lexilingala sur Facebook",
+          "twitterAria": "Partager Lexilingala sur X (Twitter)",
+          "linkedinAria": "Partager Lexilingala sur LinkedIn"
+        },
+        "contributors": {
+          "title": "Rejoindre les contributeurs",
+          "text": "Vous pouvez aussi contribuer en proposant de nouveaux mots, verbes ou exemples en Lingala.",
+          "cta": "Créer un compte contributeur",
+          "aria": "Créer un compte pour contribuer au dictionnaire Lexilingala."
+        }
+      }
+    }
+  },
+  "userEdit": {
+    "page": {
+      "eyebrow": "Administration · Utilisateur",
+      "subtitle": "Modifier les informations du compte utilisateur.",
+      "meta": "Veillez à ne modifier les informations que si cela est strictement nécessaire.",
+      "titleFallback": "Modifier un compte utilisateur"
+    },
+    "meta": {
+      "title": "Lexilingala · Modifier le compte {username}",
+      "description": "Éditez les informations et les rôles du compte {username}."
     },
     "sections": {
-      "words": {
-        "title": "Предложенные слова",
-        "intro": "Список слов, которые вы отправили в словарь.",
-        "loading": "Загрузка предложенных вами слов…",
-        "empty": "Вы ещё не предложили ни одного слова.",
-        "error": "Не удалось получить список предложенных слов.",
-        "caption": "Список слов, предложенных участником."
-      },
-      "verbs": {
-        "title": "Предложенные глаголы",
-        "intro": "Список глаголов, которые вы отправили в словарь.",
-        "loading": "Загрузка предложенных вами глаголов…",
-        "empty": "Вы ещё не предложили ни одного глагола.",
-        "error": "Не удалось получить список предложенных глаголов.",
-        "caption": "Список глаголов, предложенных участником."
-      }
-    },
-    "table": {
-      "headers": {
-        "word": "Слово",
-        "class": "Класс",
-        "translations": "Переводы",
-        "status": "Статус",
-        "createdAt": "Создано",
-        "updatedAt": "Изменено",
-        "actions": "Действия",
-        "verb": "Глагол",
-        "root": "Основа"
-      },
-      "labels": {
-        "fr": "FR",
-        "en": "EN"
-      },
-      "noTranslations": "Перевод не указан",
-      "wordPlural": "Мн. число: {plural}",
-      "verbSuffix": "Суффикс: {suffix}",
-      "actions": {
-        "edit": "Редактировать",
-        "delete": "Удалить"
-      }
-    },
-    "status": {
-      "pending": "Ожидает проверки"
-    },
-    "messages": {
-      "deleteConfirmWord": "Вы действительно хотите удалить слово «{word}»? Это действие необратимо.",
-      "deleteConfirmVerb": "Вы действительно хотите удалить глагол «{verb}»? Это действие необратимо.",
-      "deleteSuccessWord": "Запись (слово) была удалена.",
-      "deleteSuccessVerb": "Запись (глагол) была удалена.",
-      "deleteError": "При удалении записи произошла ошибка."
-    }
-  }
-  },
-  "admin": {
-  "word": {
-    "add": {
-      "meta": "Админ · Добавление слова",
-      "pageTitle": "Админ · Добавить слово",
-      "submit": "Создать это слово",
-      "saving": "Сохранение…",
-      "reset": "Сбросить",
-      "success": "Слово успешно создано.",
-      "errorRequiredSingular": "Форма в единственном числе обязательна.",
-      "errorSave": "Ошибка при создании слова.",
-      "seoTitle": "Админ · Добавить слово – Lexikongo",
-      "seoDescription": "Панель администратора · добавление слова на киконго (форма, номинальный класс, фонетика, переводы)."
+      "account": "Informations du compte"
     },
     "placeholders": {
-      "translationFr": "Значения на FR, разделённые запятыми",
-      "translationEn": "Значения на EN, разделённые запятыми"
+      "username": "Ex. : Tusikila Kinuani Kia Batina",
+      "email": "Ex: kimbangu{'@'}gmail.com"
+    },
+    "hints": {
+      "roles": "L’absence de rôle spécifique équivaut à un rôle « utilisateur » classique."
+    },
+    "actions": {
+      "save": "Enregistrer les modifications"
+    },
+    "errors": {
+      "usernameRequired": "Le nom d’utilisateur est obligatoire.",
+      "emailRequired": "L’adresse email est obligatoire.",
+      "emailInvalid": "L’adresse email n’est pas valide.",
+      "submit": "Impossible de sauvegarder les modifications pour le moment."
     }
   }
-}
-
-
-
-
-
-
-
-
-
-
 }

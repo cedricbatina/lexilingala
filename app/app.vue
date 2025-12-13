@@ -21,11 +21,11 @@ onMounted(() => {
 
 // Head global (ajuste si besoin)
 useHead({
-  titleTemplate: (t) => (t ? `${t} · Lexikongo` : "Lexikongo — Dictionnaire Kikongo"),
+  titleTemplate: (t) => (t ? `${t} · Lexilingala` : "Lexilingala — Dictionnaire Lingala"),
   htmlAttrs: { lang: "fr" },
   meta: [
     { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
-    { name: "description", content: "Lexikongo — Dictionnaire Kikongo · Français · Anglais · Phonétique." },
+    { name: "description", content: "Lexilingala — Dictionnaire Lingala · Français · Anglais · Phonétique." },
     // Respect des thèmes (clair/sombre)
     { name: "color-scheme", content: "light dark" },
     // Couleur de barre d'adresse mobile (optionnel, peut être surchargée par layout/page)

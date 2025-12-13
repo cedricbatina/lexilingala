@@ -130,7 +130,7 @@
         >
           <header class="verb-card__header">
             <h3 class="verb-card__title">
-              <span class="verb-card__ku">ku</span>
+              <span class="verb-card__ku">ko</span>
               <span class="verb-card__verb">
                 {{ item.singular || '—' }}
               </span>

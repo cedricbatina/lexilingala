@@ -1,0 +1,1404 @@
+
+Afficher la zone SQL
+La requête SQL a été exécutée avec succès.
+DESCRIBE nominal_classes
+[Éditer en ligne] [ Éditer ] [ Créer le code source PHP ]
++ Options
+Field
+Type
+Null
+Key
+Default
+Extra
+class_id
+int(11)
+NO
+PRI
+NULL
+auto_increment
+class_name
+varchar(50)
+NO
+NULL
+created_at
+timestamp
+YES
+current_timestamp()
+
+
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersCréer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+La requête SQL a été exécutée avec succès.
+DESCRIBE verb_meanings
+[Éditer en ligne] [ Éditer ] [ Créer le code source PHP ]
++ Options
+Field
+Type
+Null
+Key
+Default
+Extra
+meaning_id
+int(11)
+NO
+PRI
+NULL
+auto_increment
+verb_id
+int(11)
+NO
+MUL
+NULL
+language_code
+varchar(10)
+YES
+MUL
+NULL
+meaning
+varchar(255)
+YES
+NULL
+created_at
+timestamp
+YES
+current_timestamp()
+
+
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersCréer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+La requête SQL a été exécutée avec succès.
+DESCRIBE word_meanings
+[Éditer en ligne] [ Éditer ] [ Créer le code source PHP ]
++ Options
+Field
+Type
+Null
+Key
+Default
+Extra
+meaning_id
+int(11)
+NO
+PRI
+NULL
+auto_increment
+word_id
+int(11)
+NO
+MUL
+NULL
+language_code
+varchar(10)
+YES
+NULL
+meaning
+varchar(255)
+YES
+NULL
+created_at
+timestamp
+YES
+current_timestamp()
+
+
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersCréer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+La requête SQL a été exécutée avec succès.
+DESCRIBE words
+[Éditer en ligne] [ Éditer ] [ Créer le code source PHP ]
++ Options
+Field
+Type
+Null
+Key
+Default
+Extra
+word_id
+int(11)
+NO
+PRI
+NULL
+auto_increment
+singular
+varchar(255)
+YES
+NULL
+plural
+varchar(255)
+YES
+NULL
+root
+varchar(255)
+YES
+NULL
+class_id
+int(11)
+NO
+MUL
+NULL
+phonetic
+varchar(255)
+YES
+NULL
+derived_word
+tinyint(1)
+YES
+0
+derived_from_word
+int(11)
+YES
+MUL
+NULL
+derived_from_verb
+int(11)
+YES
+MUL
+NULL
+is_approved
+tinyint(1)
+YES
+0
+user_id
+int(11)
+YES
+MUL
+NULL
+number_variability
+enum('singular_only','plural_only','invariable','v...
+YES
+variable
+created_at
+timestamp
+YES
+current_timestamp()
+updated_at
+timestamp
+YES
+current_timestamp()
+on update current_timestamp()
+
+
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersCréer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+La requête SQL a été exécutée avec succès.
+DESCRIBE verbs
+[Éditer en ligne] [ Éditer ] [ Créer le code source PHP ]
++ Options
+Field
+Type
+Null
+Key
+Default
+Extra
+verb_id
+int(11)
+NO
+PRI
+NULL
+auto_increment
+name
+varchar(255)
+YES
+NULL
+root
+varchar(255)
+NO
+NULL
+suffix
+varchar(255)
+YES
+NULL
+phonetic
+varchar(255)
+YES
+NULL
+active_verb
+tinyint(1)
+YES
+1
+derived_verb
+tinyint(1)
+YES
+0
+derived_from
+int(11)
+YES
+NULL
+is_approved
+tinyint(1)
+YES
+0
+user_id
+int(11)
+YES
+MUL
+NULL
+created_at
+timestamp
+YES
+current_timestamp()
+derived_verb_type_id
+int(11)
+YES
+MUL
+NULL
+updated_at
+timestamp
+YES
+current_timestamp()
+on update current_timestamp()
+
+
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersCréer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+La requête SQL a été exécutée avec succès.
+DESCRIBE slugs
+[Éditer en ligne] [ Éditer ] [ Créer le code source PHP ]
++ Options
+Field
+Type
+Null
+Key
+Default
+Extra
+slug_id
+int(11)
+NO
+PRI
+NULL
+auto_increment
+slug
+varchar(255)
+NO
+UNI
+NULL
+word_id
+int(11)
+YES
+MUL
+NULL
+verb_id
+int(11)
+YES
+MUL
+NULL
+content_type
+enum('word','verb')
+NO
+NULL
+created_at
+timestamp
+YES
+current_timestamp()
+
+
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersCréer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+Ouvrir une nouvelle fenêtre phpMyAdmin   ////
+
+///
+
+Afficher la zone SQL
+ Affichage des lignes 0 - 9 (total de 10, traitement en 0.0022 seconde(s).)
+SELECT * FROM words
+Profilage [Éditer en ligne] [ Éditer ] [ Expliquer SQL ] [ Créer le code source PHP ] [ Actualiser]
+ Tout afficher	|			Nombre de lignes : 
+25
+Filtrer les lignes :
+Chercher dans cette table
+Trier sur l'index: 
+Aucun(e)
++ Options
+Textes complets	
+word_id
+singular
+plural
+root
+class_id
+phonetic
+derived_word
+derived_from_word
+derived_from_verb
+is_approved
+user_id
+number_variability
+created_at
+updated_at
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+456
+Mobali
+Mibali
+bal
+14
+[mòbálì]-[mìbálì]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-07 02:31:40
+2025-12-07 02:31:40
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+457
+Liboko
+Maboko
+ko
+15
+[lìbókò] - [màbókò]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-07 02:35:21
+2025-12-07 02:35:21
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+458
+Likofi
+Makofi
+kof
+15
+[lìkófì]-[màkófì]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 22:29:08
+2025-12-11 22:29:08
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+459
+Muana
+Baana
+NULL
+13
+[muánà]-[baánà]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 22:34:28
+2025-12-11 22:34:28
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+460
+Muasi
+Baasi
+NULL
+13
+[muásì] - [baásì]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 22:36:17
+2025-12-11 22:36:17
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+461
+Mutu
+Mitu
+NULL
+12
+[mùtù]-[mìtù]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 22:37:42
+2025-12-11 22:37:42
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+462
+Lino
+Maino
+NULL
+15
+[línò]-[mejnò]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 22:41:07
+2025-12-13 05:20:26
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+463
+Ebale
+Bibale
+NULL
+16
+[èbálè]-[bìbálè]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 22:42:50
+2025-12-11 22:42:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+464
+Lipa
+Mapa
+NULL
+15
+[lípà]-[mápà]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 23:13:56
+2025-12-11 23:13:56
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+465
+Eloko
+Biloko
+NULL
+16
+[èlókò]-[bìlókò]
+0
+NULL
+NULL
+1
+10
+variable
+2025-12-11 23:17:50
+2025-12-11 23:17:50
+Avec la sélection : Tout cocher Avec la sélection : Éditer Éditer Copier Copier Supprimer Supprimer Exporter Exporter
+
+ Tout afficher	|			Nombre de lignes : 
+25
+Filtrer les lignes :
+Chercher dans cette table
+Trier sur l'index: 
+Aucun(e)
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersExporter Exporter Afficher le graphique Afficher le graphique Créer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+ Affichage des lignes 0 - 6 (total de 7, traitement en 0.0016 seconde(s).)
+SELECT * FROM verbs
+Profilage [Éditer en ligne] [ Éditer ] [ Expliquer SQL ] [ Créer le code source PHP ] [ Actualiser]
+ Tout afficher	|			Nombre de lignes : 
+25
+Filtrer les lignes :
+Chercher dans cette table
+Trier sur l'index: 
+Aucun(e)
++ Options
+Textes complets	
+verb_id
+name
+root
+suffix
+phonetic
+active_verb
+derived_verb
+derived_from
+is_approved
+user_id
+created_at
+derived_verb_type_id
+updated_at
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+335
+Loba
+lob
+a
+[lóbà]
+1
+0
+NULL
+1
+10
+2025-12-13 04:42:23
+NULL
+2025-12-13 04:42:23
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+336
+Linga
+ling
+a
+[língà]
+1
+0
+NULL
+1
+10
+2025-12-13 04:44:03
+NULL
+2025-12-13 04:44:03
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+337
+Sala
+sal
+a
+[sálà]
+1
+0
+NULL
+1
+10
+2025-12-13 04:47:17
+NULL
+2025-12-13 04:47:17
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+338
+Lakisa
+lak
+isa
+[làkísà]
+1
+0
+NULL
+1
+10
+2025-12-13 04:48:27
+NULL
+2025-12-13 04:48:27
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+339
+Pona
+pon
+a
+[pónà]
+1
+0
+NULL
+1
+10
+2025-12-13 04:49:18
+NULL
+2025-12-13 04:49:18
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+340
+Yekola
+yek
+ola
+[yèkólà]
+1
+0
+NULL
+1
+10
+2025-12-13 04:53:19
+NULL
+2025-12-13 04:53:19
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+341
+Zua
+zu
+a
+[zuá]
+1
+0
+NULL
+1
+10
+2025-12-13 04:54:25
+NULL
+2025-12-13 04:54:25
+Avec la sélection : Tout cocher Avec la sélection : Éditer Éditer Copier Copier Supprimer Supprimer Exporter Exporter
+
+ Tout afficher	|			Nombre de lignes : 
+25
+Filtrer les lignes :
+Chercher dans cette table
+Trier sur l'index: 
+Aucun(e)
+Opérations sur les résultats de la requête
+Imprimer ImprimerCopier dans le presse-papiers Copier dans le presse-papiersExporter Exporter Afficher le graphique Afficher le graphique Créer une vue Créer une vue
+
+Conserver cette requête SQL dans les signets Conserver cette requête SQL dans les signets
+Intitulé : 
+
+ Affichage des lignes 0 - 23 (total de 24, traitement en 0.0018 seconde(s).)
+SELECT * FROM word_meanings
+Profilage [Éditer en ligne] [ Éditer ] [ Expliquer SQL ] [ Créer le code source PHP ] [ Actualiser]
+ Tout afficher	|			Nombre de lignes : 
+25
+Filtrer les lignes :
+Chercher dans cette table
+Trier sur l'index: 
+Aucun(e)
++ Options
+Textes complets	
+meaning_id
+word_id
+language_code
+meaning
+created_at
+Textes complets	
+meaning_id
+word_id
+language_code
+meaning
+created_at
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1845
+456
+fr
+Homme
+2025-12-07 02:31:40
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1846
+456
+en
+Man
+2025-12-07 02:31:40
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1847
+457
+fr
+Main 🖐
+2025-12-07 02:35:21
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1848
+457
+en
+Hand 🖐
+2025-12-07 02:35:21
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1849
+458
+fr
+Coup de poing 🤜
+2025-12-11 22:29:08
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1850
+458
+en
+Fist 🤜
+2025-12-11 22:29:08
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1851
+459
+fr
+Enfant
+2025-12-11 22:34:29
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1852
+459
+en
+Child
+2025-12-11 22:34:29
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1853
+459
+en
+Kid
+2025-12-11 22:34:29
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1854
+460
+fr
+Femme
+2025-12-11 22:36:17
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1855
+460
+en
+Lady
+2025-12-11 22:36:17
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1856
+460
+en
+Wife
+2025-12-11 22:36:17
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1857
+461
+fr
+Tête
+2025-12-11 22:37:42
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1858
+461
+en
+Head
+2025-12-11 22:37:42
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1861
+463
+fr
+Fleuve
+2025-12-11 22:42:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1862
+463
+en
+River
+2025-12-11 22:42:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1863
+464
+fr
+Pain
+2025-12-11 23:13:56
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1864
+464
+en
+Bread
+2025-12-11 23:13:56
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1865
+465
+fr
+Chose
+2025-12-11 23:17:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1866
+465
+fr
+Affaire
+2025-12-11 23:17:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1867
+465
+en
+Thing
+2025-12-11 23:17:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1868
+465
+en
+Staff
+2025-12-11 23:17:50
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1869
+462
+fr
+Dent
+2025-12-13 05:20:26
+
+Éditer Éditer
+Copier Copier
+Supprimer Supprimer
+1870
+462
+en
+Teeth
+2025-12-13 05:20:26
+////
+
+
+///
+Définition et liste des classes nominales
+Une classe de noms, également désignée par classe nominale, catégorie nominale ou catégorie de substantif, représente un concept linguistique qui vise à regrouper des termes partageant des traits similaires et remplissant une fonction grammaticale commune en tant que noms dans une langue donnée. Les noms englobent généralement des personnes, des lieux, des objets, des concepts, des idées, etc.
+
+En lingala, les classes nominales contiennent des noms, que nous appelons des substantifs, et revêtent une importance cruciale, car elles impactent la syntaxe et la grammaire. Comprendre ces classes nominales est essentiel pour maîtriser l'utilisation et l'accord de ses substantifs dans les phrases.
+
+Par ailleurs, l'absence d'articles pour déterminer le genre est une particularité notable, en lingala. Au lieu d'utiliser des articles, on emploie des préfixes nominaux. L'usage de ces préfixes nominaux varient selon les classes nominales.
+En effet, en lingala les classes nominales et les préfixes sont au cœur de la langue.
+
+Nous étudierons dans ce cours sur les classes nominales les plus courantes.
+
+Elles suivent le schéma: "singulier - pluriel". Les classes nominales étudiées dans ce cours sont les suivantes:
+
+MU - MI
+
+MU - BA
+
+MO - MI
+
+LI - MA
+
+E - BI
+
+KI - BA KI
+
+BO
+
+La classe générique BA
+
+Remarques:
+En lingala, l'identification de la classe nominale à laquelle appartient un nom ou un substantif repose sur son préfixe nominal singulier ou pluriel.
+
+C'est-à-dire, que pour reconnaitre la classe nominale d'un substantif, on observe ses préfixes singulier ou pluriel.
+Il n'est pa nécessaire au début de connaitre exactement le contenu des classes nominales à l'avance. Ce qu'il faut retenir ici, c'est que le préfixe nominal d'un substantif désigne déjà la classe à laquelle ce substantif appartient.
+
+La classe nominale mu - ba
+La classe nominale mo - ba contient exclusivement des substantifs qui représentent des personnes ou des groupes de personnes. C'est la classe des noms propres des personnes.
+
+Cette classe est plus facile à reconnaître que la classe n - n.
+
+muana - baana = enfant(s)
+
+Dans certaines régions, le pluriel de ce mot s'emploie différemment.
+
+muana - baala = enfant(s)
+
+muntu - bantu = être(s) humain(s)
+
+mukento - bakento = femme(s)
+
+Remarques
+Le substantif mukento peut s'élider et s'employer: n'kento
+
+Le substantif bakala = homme, est une exception. Bien qu'il représente une personne, il s'emploie au singulier comme un substantif de la classe di - ma. Au pluriel, on emploie babakala, comme un substantif de la classe mu - ba
+
+La classe nominale mo - mi
+Cette classe contient divers substantifs.
+
+Les nomina agentium ou noms d'agents
+En grammaire, un nomina agentis ou nom d'agent est aussi appelé nom déverbal. Il dénote l'entité animée réalisant intentionnellement l'action décrite par le verbe de base.
+Par exemple en français: chanteur, semeur, pêcheur, etc.
+
+Cette classe comprend donc des noms d'agents ou nomina agentium qui indiquent une fonction et sont dérivés des verbes.
+
+Considérons le substantif moyekoli qui veut dire étudiant, élève, etc.
+
+Ce substantif est dérivé du verbe : ko yekola = étudier, apprendre, etc.
+Au pluriel miyekoli.
+
+molakisi = milakisi = guide ou celui qui montre, par exemple une voie ou autre
+
+molambi = milambi = cuisiner, chimiste, etc.
+
+moyembi = miyembi = chanteur, etc.
+
+molambi = milambi = cuisiner, chimiste, etc.
+
+Pour obtenir ces substantifs de personnes indiquant la fonction, il suffit d'ajouter le préfixe mo, au singulier ou mi au pluriel, au radical du verbe. Ensuite, on change la terminaison a de l'infinitif en i.
+
+Les substantifs désignant des personnes et divers
+Considérons les substantifs suivants
+
+mobali - mibali = homme, etc.
+
+mozindo - mizindo = profondeur, etc.
+
+mosapi - misapi = doigt - s
+
+La classe nominale li - ma
+La classe nominale li - ma est très variée.
+Elle comporte les substantifs de certaines choses concrètes, les substantifss de certains fruits, des noms des choses abstraites, de certains noms d'animaux, etc.
+
+lipapa - mapapa = chaussures - s
+
+liboke - maboke = repas de poisson en papillote
+
+likemba - makemba = banane - s
+
+Cette classe nominale contient divers substantifs difficilement classable par catégorie.
+
+La classe nominale e - bi
+La classe e - bi est une classe qui comporte plusieurs substantifs variés.
+
+Considérons les substantifs suivants au singulier et au pluriel.
+
+ebembe - bibembe = corps, sans vie
+
+ebale - bibale = fleuve - s
+
+ebunduka - bibunduka = locomotive - s
+
+eyano - biyano = principe - s
+
+La classe nominale ki - ba ki
+La classe nominale ki - ba ki est une classe bien fournie. Elle comporte des substantifs divers et d'une manère générale des noms abstraits sans pluriel qui désignent une qualité ou un défaut.
+
+Exemples:
+kilawu - ba kilawu = fou - s
+
+kizengi - ba kizengi = beau(x)-parent(s), niais, fou - s etc.
+
+bumolo = paresse
+
+bumpofo = cécité
+
+bukoka = paralysie, handicap
+
+bungimba - mangimba = musique(s), mélodie(s)
+
+bumpala = jalousie
+
+buntunta = brutalité.
+
+Dans certaines régions du Kongo, les mots de cette classe prennent le préfixe de la classe ki - bi ou celui de la classe lu - tu.
+
+Ainsi donc on peut retrouver kimpala ou encore luzitu.
+
+La classe nominale Bo
+La classe nominale bo est une classe bien fournie. Elle comporte des substantifs divers et d'une manère générale les noms abstraits sans pluriel qui désignent une qualité ou un défaut.
+
+Exemples
+bomengo = le bonheur
+
+bolingo = l'amour
+
+bozoba = l'ignorance, l'idiotie, etc.
+
+La classe nominale générique Ba
+La classe nominale générique Ba englobe tous les substantifs qui n'appartiennent pas aux autres classes nominales ci-dessus:
+
+Considérons les substantifs suivants de la classe nominale générique BA
+
+NDEmbo - BAndembo = ballon - s
+
+MEsa BAmesa = table - s
+
+Mbula BAmbula = année - s, age - s, saison - s, pluie - s
+
+SOso BAsoso = poule - s
+
+Cette classe est relativement facile à reconnaître.  
+//// 
+//// 
+Les diacritiques et l'intonation dans la langue kikongo
+Un diacritique est un symbole qu’on ajoute à une lettre pour préciser sa valeur phonétique ou sa tonalité. L’alphabet international africain utilise des diacritiques pour spécifier un accent ou un ton.
+
+D'après le dictionnaire de kikongo - français de K.A Laman, on peut dire que :
+
+muningu - miningu = son - s, ton - s, vibration - s etc.
+
+L’avantage du kikongo est qu’il n’est pas nécessaire dans un premier temps de maîtriser toutes les subtilités des tons pour comprendre et se faire comprendre. Toutefois il est important de les connaître. Dans ce cours, nous emploierons cinq principaux tons.
+
+Considérons par exemple la syllabe mba. Pour faire simple, nous pouvons faire des analogies avec les nuances tonales ou les modulations harmoniques suivantes :
+
+[mbà]. La syllabe se prononce sur un ton plus grave ou mineur. En musique, un accord mineur a une qualité plus sombre ou plus douce. Nous l'emploierons dans les conjugaisons de certains temps du passé du kikongo.
+
+C'est le ton employé dans la phrase : il va à la plage
+
+[mbä]. La syllabe se prononce sur un ton neutre ou central, semblable à une note sans modulation spécifique, ni majeure ni mineure. C'est une qualité plus ouverte et équilibrée, comparable à un son centralisé entre différentes tonalités. Nous le rencontrerons lors des conjugaisons au subjonctif en kikongo.
+
+C'est le ton employé dans la phrase : elle aime faire de la pâte à pain
+
+[mbá]. La syllabe se prononce sur un ton ascendant ou plus aigu. En musique, cela pourrait se comparer à une note avec une légère montée en hauteur, ou une accentuation ascendante, apportant une qualité brillante ou accentuée.
+
+Comme dans certaines langues comme l'espagnol et le portugais, il représente une voyelle légèrement plus fermée ou une variation de hauteur. Il est très utilisé en kikongo et détermine le sens d'un mot.
+
+C'est le ton employé dans la phrase : elle a chanté une mélodie douce
+
+[mbâ]. La syllabe se prononce sur un ton modulé ou allongé. Il peut être comparé à une modulation harmonique ou à une longueur prolongée dans la musique. L'accent circonflexe peut donner une profondeur supplémentaire au son. Il est très employé en kikongo.
+
+Ce ton peut aussi s'écrire mbaa. C'est le ton employé dans la phrase : il a une âme profonde
+
+[mba]. La syllabe se prononce sur un ton majeur, simple et ouvert, sans altération. Il est clair et pur, sans accentuation particulière, similaire à une note jouée sans modulation. Ce ton majeur est souvent perçu comme stable et sans tension. Il s'emploie dans les temps du futur en kikongo.
+
+C'est le ton employé dans la phrase : le papa de Babela
+
+Ces diacritiques modifient soit la prononciation du son de base, soit son intonation, soit sa longueur, et parfois ils indiquent une différence de sens ou d'accentuation en kikongo.
+
+Le ton modulé ou ton allongé du kikongo
+Le ton allongé se nomme n'ningu wua lambuka.
+
+Ce ton est très utilisé en kikongo. Comme son nom l'indique, il emploie des syllabes prolongées qui changent le sens des mots. Ainsi donc, par exemple :
+
+kôka = descendre est différent de koka = tracter, traîner quelque chose à terre, etc.
+
+En phonétique comme en kikongo, kôka se prononce [kooka].
+
+Afin d'éviter au maximum l'emploi des diacritiques, nous adoptons dans ce cours, l'écriture telle qu'elle se prononce phonétiquement, toutes les fois que cela semblera nécessaire.
+
+C'est-à-dire que nous préférerons employer :
+
+mbaa au lieu de mbâ.
+
+D'ailleurs, pour information, normalement on écrit kikôngo et on prononce [kikoongo].
+
+Le ton ascendant ou aigu du kikongo
+Dans tous les mots en kikongo, on emploie un ton ascendant ou aigu. C'est le ton principal du kikongo qui détermine le sens du mot. Il existe quelques règles générales qu’il est impératif d’intégrer, afin de repérer le ton ascendant.
+
+Le kikongo est une langue syllabique. Selon le lexique du Mandombé du Centre pour l'Écriture Négro-Africaine :
+
+zita - mazita = syllabe - s
+
+En kikongo, le plus important à repérer dans un mot est le ton aigu ou ascendant, c'est-à-dire le ton principal. Ce ton haut joue un rôle de pivot : c’est lui qui distingue le mot de ses variantes tonales. Par analogie, en musique traditionnelle kongo, comme avec un cor d'ivoire la note pivot qui donne le sens est appelée : nkanda.
+
+Les expressions d'une syllabe
+Les expressions d'une syllabe se prononcent sur un ton aigu ou ton ascendant
+nzá = univers, cosmos
+nzó = maison, demeure
+Les expressions de deux syllabes
+Les expressions de deux syllabes se prononcent avec un ton aigu sur la première syllabe et un ton mineur ou ton grave sur la deuxième syllabe
+múntù = être humain, personne
+bántú = les hommes
+mbílà = appel
+tíyà = le feu
+Les expressions de trois syllabes
+Les expressions de trois syllabes commencent par un ton mineur, suivi par un ton aigu et se terminent par un ton mineur
+lùvílà = clan
+màbúkà = des équipes
+dìnkóndì = une banane
+Les expressions de quatre syllabes
+Les expressions de quatre syllabes se prononcent avec un ton aigu sur les trois premières syllabes et un ton mineur sur la dernière syllabe.
+
+kíbákálà = la masculinité, la bravoure, etc.
+zímbuététè = des étoiles
+nkáníkúnù = un commandement
+bámbúkénò = souvenez-vous, rappelez-vous
+Les expressions de cinq syllabes et plus
+Les mots et expressions de cinq syllabes et plus se prononcent avec un ton mineur pour les premières et dernières syllabes, les syllabes du milieu se prononcent sur un ton aigu.
+kìmvuénténgélè = état de défaut de taille, personne ou un être de petite taille
+zìnkáníkúnù = des commandements
+kìntókólóntò = minuscule rivière, cours d'eau insignifiant
+Retenons que les expressions de plus de trois syllabes se prononcent avec un ton mineur ou grave sur la dernière syllabe.
+
+En réalité, l’étude des différents tons qu'emploie le kikongo nécessiterait un cours entier.
+
+Le plus important, c’est l’emplacement du ton principal ou l’accent tonique.
+
+Pour faciliter l'apprentissage du kikongo, dans ce cours, concentrons-nous sur l’accent tonique.
+
+Retenons que celui-ci se place sur la première syllabe du radical nominal, en général.
+
+🚨 Nota bene
+En kikongo, comme dans plusieurs langues, un mot peut avoir plusieurs significations, selon la position du ton aigu. Les règles énoncées ci-dessus sont générales. On les emploie dans la majorité des expressions courantes du kikongo.
+
+Toutefois dans le kikongo soutenu ou kikongo dia mpimpita, c'est-à-dire le kikongo complexe, ces règles peuvent changer et donner un autre sens aux mots employés, selon la maîtrise du kikongo, la compréhension et le niveau du vocabulaire du locuteur.
+
+🌱 Exemples
+ndûmba ou nduumba = jeune fille, demoiselle, vierge
+ndùmba = selles de bébé
+ndúmba = mélange incongru, combinaison fallacieuse (dans un récit par exemple) 
+
+Accent & tons (repères)
+Le ton aigu/haut est le pivot du sens.
+Schémas usuels :
+1 syll. : haut → nzá, nzó
+2 syll. : haut-grave → múntù, bántú
+3 syll. : grave-haut-grave
+≥ 4 syll. : milieux hauts, dernière grave
+Accent tonique : en général sur la 1re syllabe du radical nominal. /////
+
+
+INSTRUCTIONS : 
+on doit attribuer les entrées aux users avec user_id : 1 , 2  et 10  ( trois différents users ) 
+VOICI ce que j'attends  comme entrée en phonétique suivant les différents tons qu'on a vu ci-dessus : par exemple :
+[lípà]-[mápà] = pain - pains en phonétique en suivant cette règle  : 'Accent & tons (repères)
+Le ton aigu/haut est le pivot du sens.
+Schémas usuels :
+1 syll. : haut → nzá, nzó
+2 syll. : haut-grave → múntù, bántú
+3 syll. : grave-haut-grave
+≥ 4 syll. : milieux hauts, dernière grave
+Accent tonique : en général sur la 1re syllabe du radical nominal." , résumée ici. 
+
+VOICI LA FICHE COMPLETE telle qu'elle apparait dans l'appli : 
+Ebale · Bibale
+[[èbálè]-[bìbálè]]
+
+Français
+Fleuve
+Anglais
+River
+Voir la fiche
+
+Eloko · Biloko
+[[èlókò]-[bìlókò]]
+
+Français
+Affaire, Chose
+Anglais
+Staff, Thing
+Voir la fiche
+
+Liboko · Maboko
+[[lìbókò] - [màbókò]]
+
+Français
+Main 🖐
+Anglais
+Hand 🖐
+Voir la fiche
+
+Likofi · Makofi
+[[lìkófì]-[màkófì]]
+
+Français
+Coup de poing 🤜
+Anglais
+Fist 🤜
+Voir la fiche
+
+Lino · Maino
+[[línò]-[mejnò]]
+
+Français
+Dent
+Anglais
+Teeth
+Voir la fiche
+
+Lipa · Mapa
+[[lípà]-[mápà]]
+
+Français
+Pain
+Anglais
+Bread
+Voir la fiche
+
+Mobali · Mibali
+[[mòbálì]-[mìbálì]]
+
+Français
+Homme
+Anglais
+Man
+Voir la fiche
+
+Muana · Baana
+[[muánà]-[baánà]]
+
+Français
+Enfant
+Anglais
+Child, Kid
+Voir la fiche
+
+Muasi · Baasi
+[[muásì] - [baásì]]
+
+Français
+Femme
+Anglais
+Lady, Wife
+Voir la fiche
+
+Mutu · Mitu
+[[mùtù]-[mìtù]]
+
+Français
+Tête
+Anglais
+Head
+Voir la fiche
+Lexikongo — Dictionnaire Kikongo
+logo du site
+Un lexique lingala–français–anglais collaboratif, vivant et accessible à tous.     et 
+ko
+Lakisa
+[[làkísà]]
+
+Français
+Montrer
+Anglais
+to Show
+Voir le verbe
+
+ko
+Linga
+[[língà]]
+
+Français
+Aimer, Apprécier, Vouloir
+Anglais
+to Appreciate, to Like, to Love, to Want
+Voir le verbe
+
+ko
+Loba
+[[lóbà]]
+
+Français
+Parler
+Anglais
+to Speak
+Voir le verbe
+
+ko
+Pona
+[[pónà]]
+
+Français
+Choisir
+Anglais
+to Choose
+Voir le verbe
+
+ko
+Sala
+[[sálà]]
+
+Français
+Travailler
+Anglais
+to Work
+Voir le verbe
+
+ko
+Yekola
+[[yèkólà]]
+
+Français
+Acquérir une compétence, Apprendre
+Anglais
+Acquire a skill, to Learn
+Voir le verbe
+
+ko
+Zua
+[[zuá]]
+
+Français
+Prendre
+Anglais
+to Take
+Voir le verbe
+Lexikongo — Dictionnaire Kikongo
+
+
+
+
+
+

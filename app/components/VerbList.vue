@@ -129,9 +129,9 @@
             role="button"
             :aria-label="t('verbs.list.rowAria', { verb: verb.singular || '' })"
           >
-            <!-- Verbe (ku + infinitif) -->
+            <!-- Verbe (ko + infinitif) -->
             <td class="verb-list__cell verb-list__cell--verb">
-              <span class="verb-list__ku">ku</span>
+              <span class="verb-list__ku">ko</span>
               <span class="verb-list__infinitive">
                 {{ verb.singular || '—' }}
               </span>

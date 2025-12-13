@@ -92,7 +92,12 @@
       "contribute": {
         "title": "Contribuer au lexique",
         "body": "Ajoutez de nouveaux mots, verbes ou expressions et aidez la communauté à enrichir la base.",
-        "link": "Accéder à l’espace contributeur"
+        
+         "link": "Accéder à l’espace contributeur",
+          "lexiconCta": "Accéder à l’espace contributeur",
+      "lexiconAria": "Accéder à la documentation et à l’espace contributeur Lexikongo",
+      "supportCta": "Faire un don / soutenir Lexilingala",
+      "supportAria": "Accéder à la page de contributions et de dons pour Lexilingala"
       },
       "login": {
         "title": "Se connecter",
@@ -256,7 +261,7 @@
       "author": "Auteur",
       "unknown": "Inconnu",
       "createdAt": "Date de création",
-      "lingalaData": "Données en lingala",
+      "KikongoData": "Données en lingala",
       "phonetic": "Phonétique",
       "translations": "Traductions",
       "fr": "Français",
