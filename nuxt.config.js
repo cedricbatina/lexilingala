@@ -69,20 +69,29 @@ export default defineNuxtConfig({
     // privées (serveur uniquement)
     stripeSecretKey: process.env.STRIPE_SECRET_KEY,
     paypalClientSecret: process.env.PAYPAL_CLIENT_SECRET,
+    paypalSecret: process.env.PAYPAL_SECRET,
+    paypalEnv: process.env.PAYPAL_ENV || "sandbox", // 'sandbox' ou 'live'
     smtpPassword: process.env.SMTP_PASS,
 
     // publiques (exposées au client)
     public: {
       siteUrl: SITE_URL,
-      siteName: process.env.NUXT_PUBLIC_SITE_NAME || "Lexilingala",
+      siteName: process.env.NUXT_PUBLIC_SITE_NAME || "Lexikongo",
       siteDescription:
         process.env.NUXT_PUBLIC_SITE_DESC ||
-        "Dictionnaire Lingala · FR/EN & phonétique",
+        "Dictionnaire Kikongo · FR/EN & phonétique",
       defaultLocale: process.env.NUXT_PUBLIC_DEFAULT_LOCALE || "fr",
 
       // Paiements
+      companyName: process.env.NUXT_PUBLIC_COMPANY_NAME || "",
+      companySiret: process.env.NUXT_PUBLIC_SIRET || "",
+      bankHolder: process.env.NUXT_PUBLIC_BANK_HOLDER || "CÉDRIC BATINA",
+      bankIban: process.env.NUXT_PUBLIC_BANK_IBAN || "",
+      bankBic: process.env.NUXT_PUBLIC_BANK_BIC || "",
       stripePublishableKey:
-        process.env.NUXT_PUBLIC_STRIPE_PUBLISHABLE_KEY || "",
+        process.env.NUXT_PUBLIC_STRIPE_PUBLISHABLE_KEY ||
+        process.env.NUXT_PUBLIC_STRIPE_PUBLISHABLE_KEY ||
+        "",
       paypalClientId: process.env.NUXT_PUBLIC_PAYPAL_CLIENT_ID || "",
       paypalWebhookId: process.env.PAYPAL_WEBHOOK_ID || "",
 
