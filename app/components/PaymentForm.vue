@@ -1,0 +1,1022 @@
+<template>
+  <section class="payment">
+    <!-- HEADER : montant + presets -->
+    <header class="payment__header">
+      <div class="payment__amount-group">
+        <label class="payment__amount-label" for="contribute-amount">
+          {{ t('contribute.payments.amountLabel') }}
+        </label>
+        <div class="payment__amount-row">
+          <input
+            id="contribute-amount"
+            v-model.number="amount"
+            type="number"
+            min="1"
+            step="1"
+            class="payment__amount-input"
+            :placeholder="t('contribute.payments.amountPlaceholder')"
+          />
+          <span class="payment__currency">€</span>
+        </div>
+        <p class="payment__amount-hint">{{ t('contribute.payments.amountHint') }}</p>
+      </div>
+
+      <div class="payment__presets" aria-label="Montants rapides">
+        <button
+          v-for="preset in [5, 10, 20]"
+          :key="preset"
+          type="button"
+          class="payment__preset-btn"
+          @click="amount = preset"
+        >
+          {{ preset }} €
+        </button>
+      </div>
+    </header>
+
+    <!-- Email + anonymat -->
+    <section class="payment__extra">
+      <div class="payment__field payment__field--inline">
+        <label for="donor-email">{{ t('contribute.payments.emailLabel') }}</label>
+        <input
+          id="donor-email"
+          v-model="donorEmail"
+          type="email"
+          :placeholder="t('contribute.payments.emailPlaceholder')"
+          autocomplete="email"
+        />
+      </div>
+
+      <label class="payment__checkbox">
+        <input v-model="anonymous" type="checkbox" />
+        <span>{{ t('contribute.payments.anonymousLabel') }}</span>
+      </label>
+    </section>
+
+    <!-- ONGLET MÉTHODES -->
+    <nav class="payment__tabs" aria-label="Méthodes de contribution">
+      <button
+        v-for="method in methods"
+        :key="method.id"
+        type="button"
+        class="payment__tab"
+        :class="{ 'payment__tab--active': selectedMethod === method.id }"
+        @click="onSelectMethod(method.id)"
+      >
+        <i :class="method.icon" aria-hidden="true"></i>
+        <span>{{ t(method.labelKey) }}</span>
+      </button>
+    </nav>
+
+    <!-- Messages globaux -->
+    <p v-if="successMessage" class="payment__message payment__message--success" role="status">
+      {{ successMessage }}
+    </p>
+    <p v-if="globalError" class="payment__message payment__message--error" role="alert">
+      {{ globalError }}
+    </p>
+
+    <!-- PANELS (v-show au lieu de v-if => évite les bugs de remount Stripe/PayPal) -->
+    <div class="payment__body">
+      <!-- STRIPE -->
+      <section
+        class="payment__panel"
+        aria-label="Paiement par carte bancaire via Stripe"
+        v-show="selectedMethod === 'stripe'"
+      >
+        <h3 class="payment__panel-title">{{ t('contribute.payments.stripe.title') }}</h3>
+        <p class="payment__panel-text">{{ t('contribute.payments.stripe.text') }}</p>
+
+        <form class="payment__form" @submit.prevent="onStripeSubmit">
+          <div ref="stripeCardContainer" class="payment__stripe-card" id="stripe-card-element"></div>
+
+          <p v-if="stripeError" class="payment__field-error" role="alert">
+            {{ stripeError }}
+          </p>
+
+          <button
+            type="submit"
+            class="payment__primary-btn"
+            :disabled="stripeLoading || !stripeReady || !amountValid"
+          >
+            <span v-if="stripeLoading">{{ t('contribute.payments.stripe.processing') }}</span>
+            <span v-else>{{ t('contribute.payments.stripe.cta', { amount: displayAmount }) }}</span>
+          </button>
+
+          <p class="payment__secure">
+            <i class="fas fa-lock" aria-hidden="true"></i>
+            <span>{{ t('contribute.payments.stripe.secure') }}</span>
+          </p>
+        </form>
+      </section>
+
+      <!-- PAYPAL -->
+      <section
+        class="payment__panel"
+        aria-label="Paiement via PayPal"
+        v-show="selectedMethod === 'paypal'"
+      >
+        <h3 class="payment__panel-title">{{ t('contribute.payments.paypal.title') }}</h3>
+        <p class="payment__panel-text">{{ t('contribute.payments.paypal.text') }}</p>
+
+        <div id="paypal-button-container" class="payment__paypal-buttons"></div>
+
+        <p v-if="paypalError" class="payment__field-error" role="alert">
+          {{ paypalError }}
+        </p>
+      </section>
+
+      <!-- BANK -->
+      <section
+        class="payment__panel"
+        aria-label="Virement bancaire"
+        v-show="selectedMethod === 'bank'"
+      >
+        <h3 class="payment__panel-title">{{ t('contribute.bank.title') }}</h3>
+        <p class="payment__panel-text">{{ t('contribute.bank.subtitle') }}</p>
+
+        <dl class="bank__details">
+          <div class="bank__row">
+            <dt>{{ t('contribute.bank.beneficiaryLabel') }}</dt>
+            <dd class="bank__value">
+              <span class="bank__text">{{ companyName }}</span>
+              <button
+                type="button"
+                class="bank__icon-btn"
+                :aria-label="t('contribute.bank.copyBeneficiary')"
+                @click="copyToClipboard(companyName, 'BENEFICIARY')"
+                title="Copier"
+              >
+                <i class="far fa-copy" aria-hidden="true"></i>
+              </button>
+            </dd>
+          </div>
+  <div class="bank__row">
+            <dt>SIRET</dt>
+            <dd class="bank__value">
+              <span class="bank__text">{{ companySiret }}</span>
+              <button
+                type="button"
+                class="bank__icon-btn"
+                :aria-label="t('contribute.bank.copySiret')"
+                @click="copyToClipboard(companySiret, 'SIRET')"
+                title="Copier"
+              >
+                <i class="far fa-copy" aria-hidden="true"></i>
+              </button>
+            </dd>
+          </div>
+          <div class="bank__row">
+            <dt>{{ t('contribute.bank.holderLabel') }}</dt>
+            <dd class="bank__value">
+              <span class="bank__text">{{ bankHolder }}</span>
+              <button
+                type="button"
+                class="bank__icon-btn"
+                :aria-label="t('contribute.bank.copyHolder')"
+                @click="copyToClipboard(bankHolder, 'HOLDER')"
+                title="Copier"
+              >
+                <i class="far fa-copy" aria-hidden="true"></i>
+              </button>
+            </dd>
+          </div>
+
+        
+
+          <div class="bank__row">
+            <dt>IBAN</dt>
+            <dd class="bank__value">
+              <span class="bank__code">{{ bankIban }}</span>
+              <button
+                type="button"
+                class="bank__icon-btn"
+                :aria-label="t('contribute.bank.copyIban')"
+                @click="copyToClipboard(bankIban, 'IBAN')"
+                title="Copier"
+              >
+                <i class="far fa-copy" aria-hidden="true"></i>
+              </button>
+            </dd>
+          </div>
+
+          <div class="bank__row">
+            <dt>BIC</dt>
+            <dd class="bank__value">
+              <span class="bank__code">{{ bankBic }}</span>
+              <button
+                type="button"
+                class="bank__icon-btn"
+                :aria-label="t('contribute.bank.copyBic')"
+                @click="copyToClipboard(bankBic, 'BIC')"
+                title="Copier"
+              >
+                <i class="far fa-copy" aria-hidden="true"></i>
+              </button>
+            </dd>
+          </div>
+
+          <div class="bank__row">
+            <dt>{{ t('contribute.bank.referenceLabel') }}</dt>
+            <dd>{{ t('contribute.bank.referenceValue') }}</dd>
+          </div>
+        </dl>
+
+        <p v-if="copiedText" class="bank__copy-feedback">{{ copiedText }}</p>
+
+        <p class="bank__hint">
+          {{ t('contribute.bank.afterTransfer') }}
+          <a href="mailto:info@lexikongo.fr">info@lexikongo.fr</a>
+        </p>
+      </section>
+
+      <!-- MOBILE -->
+      <section
+        class="payment__panel"
+        aria-label="Paiement par Mobile Money"
+        v-show="selectedMethod === 'mobile'"
+      >
+        <h3 class="payment__panel-title">{{ t('contribute.mobile.title') }}</h3>
+        <p class="payment__panel-text">{{ t('contribute.mobile.text') }}</p>
+
+        <form class="payment__form" @submit.prevent="onMobileMoneySubmit">
+          <div class="payment__field">
+            <label for="mobile-name">{{ t('contribute.mobile.nameLabel') }}</label>
+            <input id="mobile-name" v-model="mobileForm.name" type="text" autocomplete="name" />
+          </div>
+
+          <div class="payment__field">
+            <label for="mobile-phone">{{ t('contribute.mobile.phoneLabel') }}</label>
+            <input
+              id="mobile-phone"
+              v-model="mobileForm.phone"
+              type="tel"
+              autocomplete="tel"
+              placeholder="+242 06 66 57 3XX"
+            />
+            <small class="payment__helper">MTN Congo (format recommandé : +242 …)</small>
+          </div>
+
+          <div class="payment__field">
+            <label for="mobile-operator">{{ t('contribute.mobile.operatorLabel') }}</label>
+            <input id="mobile-operator" v-model="mobileForm.operator" type="text" placeholder="MTN" />
+          </div>
+
+          <p v-if="mobileError" class="payment__field-error" role="alert">{{ mobileError }}</p>
+
+          <button type="submit" class="payment__primary-btn" :disabled="mobileLoading">
+            <span v-if="mobileLoading">{{ t('contribute.mobile.processing') }}</span>
+            <span v-else>{{ t('contribute.mobile.cta') }}</span>
+          </button>
+
+          <p class="payment__mobile-hint">{{ t('contribute.mobile.hint') }}</p>
+        </form>
+      </section>
+    </div>
+  </section>
+</template>
+
+<script setup>
+import { ref, computed, onMounted, watch, onBeforeUnmount, nextTick } from 'vue'
+import { useRuntimeConfig } from '#imports'
+import { useI18n } from 'vue-i18n'
+import { loadStripe } from '@stripe/stripe-js'
+
+const { t } = useI18n()
+const config = useRuntimeConfig()
+
+const stripePublicKey =
+  config.public.stripePublishableKey ||
+  config.public.stripeKey ||
+  config.public.stripePublicKey ||
+  ''
+
+const paypalClientId = config.public.paypalClientId || ''
+
+// EI / bank details
+const companyName = computed(() => config.public.companyName || '—')
+const companySiret = computed(() => config.public.companySiret || '—')
+const bankHolder = computed(() => config.public.bankHolder || '—')
+const bankIban = computed(() => config.public.bankIban || '—')
+const bankBic = computed(() => config.public.bankBic || '—')
+
+const amount = ref(10)
+const donorEmail = ref('')
+const anonymous = ref(false)
+
+const methods = [
+  { id: 'stripe', labelKey: 'contribute.payments.methods.stripe', icon: 'fas fa-credit-card' },
+  { id: 'paypal', labelKey: 'contribute.payments.methods.paypal', icon: 'fab fa-paypal' },
+  { id: 'bank', labelKey: 'contribute.payments.methods.bank', icon: 'fas fa-university' },
+  { id: 'mobile', labelKey: 'contribute.payments.methods.mobile', icon: 'fas fa-mobile-alt' },
+]
+
+const selectedMethod = ref('stripe')
+const successMessage = ref('')
+const globalError = ref('')
+
+const amountValid = computed(() => typeof amount.value === 'number' && amount.value >= 1)
+const displayAmount = computed(() => (amountValid.value ? amount.value.toFixed(0) : '…'))
+
+// Stripe
+const stripe = ref(null)
+const stripeElements = ref(null)
+const stripeCardElement = ref(null)
+const stripeCardContainer = ref(null)
+const stripeReady = ref(false)
+const stripeLoading = ref(false)
+const stripeError = ref('')
+let stripeInitOnce = false
+
+const initStripe = async () => {
+  stripeError.value = ''
+  stripeReady.value = false
+
+  if (!stripePublicKey) {
+    stripeError.value = t('contribute.payments.stripe.misconfigured')
+    return
+  }
+
+  try {
+    if (!stripeInitOnce) {
+      stripe.value = await loadStripe(stripePublicKey)
+      stripeInitOnce = true
+    }
+    if (!stripe.value) throw new Error('Stripe init failed')
+    if (!stripeElements.value) stripeElements.value = stripe.value.elements()
+
+    if (!stripeCardElement.value) {
+      stripeCardElement.value = stripeElements.value.create('card')
+      await nextTick()
+      stripeCardElement.value.mount(stripeCardContainer.value)
+    }
+
+    stripeReady.value = true
+  } catch (err) {
+    stripeError.value = err?.message || t('contribute.payments.stripe.initError')
+    stripeReady.value = false
+  }
+}
+
+const onStripeSubmit = async () => {
+  if (!stripe.value || !stripeCardElement.value || !amountValid.value) {
+    stripeError.value = t('contribute.payments.stripe.missing')
+    return
+  }
+
+  stripeLoading.value = true
+  stripeError.value = ''
+  successMessage.value = ''
+  globalError.value = ''
+
+  try {
+    const { clientSecret } = await $fetch('/api/payments/stripe-intent', {
+      method: 'POST',
+      body: {
+        amount: amount.value,
+        anonymous: anonymous.value,
+        donorEmail: donorEmail.value || null,
+      },
+    })
+
+    const { error, paymentIntent } = await stripe.value.confirmCardPayment(clientSecret, {
+      payment_method: { card: stripeCardElement.value },
+    })
+
+    if (error) {
+      stripeError.value = error.message || 'Stripe error'
+      return
+    }
+
+    if (paymentIntent?.status === 'succeeded') {
+      successMessage.value = t('contribute.payments.stripe.success')
+    } else {
+      globalError.value = t('contribute.payments.stripe.unknownStatus')
+    }
+  } catch (err) {
+    globalError.value = t('contribute.payments.stripe.serverError')
+  } finally {
+    stripeLoading.value = false
+  }
+}
+
+// PayPal
+const paypalReady = ref(false)
+const paypalError = ref('')
+let paypalScriptPromise = null
+let paypalRendered = false
+
+const loadPaypalScript = () => {
+  if (paypalScriptPromise) return paypalScriptPromise
+
+  paypalScriptPromise = new Promise((resolve, reject) => {
+    if (typeof window === 'undefined') return resolve(false)
+    if (window.paypal) return resolve(true)
+
+    const script = document.createElement('script')
+    script.src = `https://www.paypal.com/sdk/js?client-id=${paypalClientId}&currency=EUR`
+    script.async = true
+    script.onload = () => resolve(true)
+    script.onerror = () => reject(new Error('paypal sdk load failed'))
+    document.head.appendChild(script)
+  })
+
+  return paypalScriptPromise
+}
+
+const renderPaypalButtons = () => {
+  if (!window.paypal) return
+  const container = document.getElementById('paypal-button-container')
+  if (!container) return
+
+  container.innerHTML = ''
+
+  window.paypal.Buttons({
+    createOrder: (data, actions) => {
+      const value = amountValid.value ? amount.value.toFixed(2) : '10.00'
+      return actions.order.create({
+        purchase_units: [{ amount: { value, currency_code: 'EUR' } }],
+      })
+    },
+    onApprove: async (data, actions) => {
+      try {
+        const details = await actions.order.capture()
+        successMessage.value = t('contribute.payments.paypal.success', {
+          name: details?.payer?.name?.given_name || '',
+        })
+        paypalError.value = ''
+
+        await $fetch('/api/payments/paypal-capture', {
+          method: 'POST',
+          body: {
+            orderId: data.orderID,
+            raw: details,
+            amount: amountValid.value ? amount.value : null,
+            currency: 'EUR',
+            anonymous: anonymous.value,
+            donorEmail: donorEmail.value || details?.payer?.email_address || null,
+          },
+        })
+      } catch (e) {
+        paypalError.value = t('contribute.payments.paypal.error')
+      }
+    },
+    onError: (err) => {
+      paypalError.value =
+        t('contribute.payments.paypal.error') + (err?.message ? ` (${err.message})` : '')
+    },
+  }).render('#paypal-button-container')
+
+  paypalReady.value = true
+  paypalRendered = true
+}
+
+const initPaypal = async () => {
+  paypalError.value = ''
+  paypalReady.value = false
+
+  if (!paypalClientId) {
+    paypalError.value = t('contribute.payments.paypal.misconfigured')
+    return
+  }
+
+  try {
+    await loadPaypalScript()
+    if (!paypalRendered) renderPaypalButtons()
+  } catch (err) {
+    paypalError.value = t('contribute.payments.paypal.loadError')
+    paypalReady.value = false
+  }
+}
+
+// Clipboard
+const copiedText = ref('')
+const copyToClipboard = (text, field) => {
+  if (!text) return
+  if (typeof navigator === 'undefined' || !navigator.clipboard) return
+
+  navigator.clipboard.writeText(String(text)).then(() => {
+    const map = {
+      IBAN: t('contribute.bank.ibanCopied'),
+      BIC: t('contribute.bank.bicCopied'),
+      SIRET: t('contribute.bank.siretCopied'),
+      HOLDER: t('contribute.bank.holderCopied'),
+      BENEFICIARY: t('contribute.bank.beneficiaryCopied'),
+    }
+    copiedText.value = map[field] || t('contribute.bank.copied')
+    setTimeout(() => (copiedText.value = ''), 2000)
+  })
+}
+
+// Mobile money
+const mobileForm = ref({ name: '', phone: '', operator: 'MTN' })
+const mobileLoading = ref(false)
+const mobileError = ref('')
+
+const onMobileMoneySubmit = async () => {
+  mobileError.value = ''
+  successMessage.value = ''
+  globalError.value = ''
+
+  if (!mobileForm.value.name || !mobileForm.value.phone) {
+    mobileError.value = t('contribute.mobile.missingFields')
+    return
+  }
+
+  try {
+    mobileLoading.value = true
+
+    await $fetch('/api/contribute/mobile-money-request', {
+      method: 'POST',
+      body: {
+        ...mobileForm.value,
+        country: 'Congo',
+        suggestedAmount: amountValid.value ? amount.value : null,
+        anonymous: anonymous.value,
+        donorEmail: donorEmail.value || null,
+      },
+    })
+
+    successMessage.value = t('contribute.mobile.success')
+    mobileForm.value = { name: '', phone: '', operator: 'MTN' }
+  } catch (err) {
+    mobileError.value = t('contribute.mobile.error')
+  } finally {
+    mobileLoading.value = false
+  }
+}
+
+const onSelectMethod = (methodId) => {
+  selectedMethod.value = methodId
+  successMessage.value = ''
+  globalError.value = ''
+  stripeError.value = ''
+  paypalError.value = ''
+}
+
+watch(
+  () => selectedMethod.value,
+  async (method) => {
+    if (method === 'stripe') await initStripe()
+    if (method === 'paypal') await initPaypal()
+  }
+)
+
+onMounted(async () => {
+  // Preload Stripe so it never breaks on tab switching.
+  await initStripe()
+})
+
+onBeforeUnmount(() => {
+  const c = typeof document !== 'undefined' ? document.getElementById('paypal-button-container') : null
+  if (c) c.innerHTML = ''
+})
+</script>
+
+<style scoped>
+.payment {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* HEADER montant */
+.payment__header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+}
+
+.payment__amount-group {
+  flex: 1 1 180px;
+  min-width: 180px;
+}
+
+.payment__amount-label {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted, #6b7280);
+  margin-bottom: 0.25rem;
+}
+
+.payment__amount-row {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.payment__amount-input {
+  flex: 1 1 auto;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.6));
+  padding: 0.4rem 0.9rem;
+  font-size: 0.95rem;
+  background: var(--surface-default, #f9fafb);
+  color: var(--text-default, #111827);
+  outline: none;
+}
+
+.payment__amount-input:focus-visible {
+  border-color: var(--primary, #2563eb);
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.4);
+}
+
+.payment__currency {
+  font-size: 0.9rem;
+  color: var(--text-muted, #6b7280);
+}
+
+.payment__amount-hint {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted, #6b7280);
+}
+
+/* presets */
+.payment__presets {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.payment__preset-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.8);
+  padding: 0.25rem 0.65rem;
+  font-size: 0.85rem;
+  background: var(--surface-default, #f3f4f6);
+  color: var(--text-default, #111827);
+  cursor: pointer;
+}
+
+.payment__preset-btn:hover,
+.payment__preset-btn:focus-visible {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: var(--primary, #2563eb);
+}
+
+/* EXTRA (email + anonymat) */
+.payment__extra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.payment__field--inline {
+  flex: 1 1 220px;
+}
+
+.payment__checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--text-muted, #6b7280);
+}
+
+.payment__checkbox input {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* champs génériques pour l’extra */
+.payment__field input {
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.8));
+  padding: 0.35rem 0.7rem;
+  font-size: 0.9rem;
+  background: var(--surface-elevated, #ffffff);
+  color: var(--text-default, #111827);
+}
+
+/* TABS */
+.payment__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  background: var(--surface-default, rgba(15, 23, 42, 0.04));
+  padding: 0.35rem;
+  border-radius: 999px;
+}
+
+.payment__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+  background: transparent;
+  color: var(--text-muted, #6b7280);
+  cursor: pointer;
+}
+
+.payment__tab i {
+  font-size: 0.9rem;
+}
+
+.payment__tab--active {
+  background: var(--surface-elevated, #ffffff);
+  border-color: var(--border-subtle, rgba(148, 163, 184, 0.9));
+  color: var(--primary, #2563eb);
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.12);
+}
+
+/* messages globaux */
+.payment__message {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.payment__message--success {
+  color: #15803d;
+}
+
+.payment__message--error {
+  color: #b91c1c;
+}
+
+/* Panel */
+.payment__body {
+  border-radius: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: var(--surface-default, #f9fafb);
+  padding: 0.9rem 0.95rem;
+}
+
+.payment__panel-title {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-default, #111827);
+}
+
+.payment__panel-text {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  color: var(--text-muted, #4b5563);
+}
+
+/* Form générique */
+.payment__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.payment__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.payment__field label {
+  font-size: 0.84rem;
+  color: var(--text-muted, #6b7280);
+}
+
+.payment__field input,
+.payment__field textarea {
+  border-radius: 0.6rem;
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.8));
+  padding: 0.4rem 0.6rem;
+  font-size: 0.9rem;
+  background: var(--surface-elevated, #ffffff);
+  color: var(--text-default, #111827);
+  outline: none;
+}
+
+.payment__field input:focus-visible,
+.payment__field textarea:focus-visible {
+  border-color: var(--primary, #2563eb);
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.4);
+}
+
+.payment__field-error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #b91c1c;
+}
+
+/* Stripe card container */
+.payment__stripe-card {
+  border-radius: 0.6rem;
+  border: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.9));
+  padding: 0.55rem 0.7rem;
+  background: var(--surface-elevated, #ffffff);
+}
+
+/* Bouton principal */
+.payment__primary-btn {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 0.4rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: var(--primary, #2563eb);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.payment__primary-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+/* Secure text */
+.payment__secure {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted, #6b7280);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* PayPal container */
+.payment__paypal-buttons {
+  margin-top: 0.5rem;
+}
+
+/* Bank */
+.bank__details {
+  margin: 0.2rem 0 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.bank__row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.bank__row dt {
+  font-size: 0.82rem;
+  color: var(--text-muted, #6b7280);
+}
+
+.bank__row dd {
+  margin: 0;
+}
+
+.bank__value {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.bank__code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.bank__copy-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.9);
+  padding: 0.18rem 0.65rem;
+  font-size: 0.8rem;
+  background: var(--surface-default, #f3f4f6);
+  color: var(--text-default, #111827);
+  cursor: pointer;
+}
+
+.bank__copy-feedback {
+  margin: 0.25rem 0 0;
+  font-size: 0.82rem;
+  color: #15803d;
+}
+
+.bank__hint {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted, #4b5563);
+}
+
+.bank__hint a {
+  color: var(--primary, #2563eb);
+}
+
+/* Mobile money hint */
+.payment__mobile-hint {
+  margin: 0.3rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted, #6b7280);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .payment__tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .payment__extra {
+    align-items: flex-start;
+  }
+}
+.bank__icon-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.9);
+  padding: 0.18rem 0.55rem;
+  font-size: 0.85rem;
+  background: var(--surface-default, #f3f4f6);
+  color: var(--text-default, #111827);
+  cursor: pointer;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bank__icon-btn:hover,
+.bank__icon-btn:focus-visible {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: var(--primary, #2563eb);
+}
+
+.bank__text {
+  overflow-wrap: anywhere;
+}
+.bank__details {
+  margin-top: 0.6rem;
+  background: var(--surface-elevated, #ffffff);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 1rem;
+  padding: 0.85rem 0.9rem;
+  box-shadow: 0 18px 30px rgba(15, 23, 42, 0.06);
+}
+
+.bank__row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.55rem 0;
+}
+
+.bank__row + .bank__row {
+  border-top: 1px dashed rgba(148, 163, 184, 0.35);
+}
+
+.bank__row dt {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted, #6b7280);
+}
+
+.bank__row dd {
+  margin: 0;
+}
+
+.bank__value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.bank__code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.92rem;
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.7rem;
+  background: rgba(15, 23, 42, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bank__icon-btn {
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: rgba(15, 23, 42, 0.02);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.bank__icon-btn:hover,
+.bank__icon-btn:focus-visible {
+  border-color: var(--primary, #2563eb);
+  background: rgba(37, 99, 235, 0.08);
+}
+
+</style>
+

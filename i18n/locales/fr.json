@@ -1,10 +1,10 @@
 {
-  "app.name": "Lexikongo — Dictionnaire Kikongo",
-  "app.tagline": "Kikongo · Français · Anglais · Phonétique",
+  "app.name": "Lexikongo — Dictionnaire Lingala",
+  "app.tagline": "Lingala · Français · Anglais · Phonétique",
 
-  "home.title": "Lexikongo — Dictionnaire Kikongo",
-  "home.description": "Dictionnaire Kikongo en ligne : mots, verbes, expressions, traductions en français et en anglais, avec prononciation et phonétique.",
-  "home.keywords": "lexikongo, dictionnaire kikongo, kikongo français, kikongo anglais, lexique kikongo, phonétique kikongo",
+  "home.title": "Lexikongo — Dictionnaire Lingala",
+  "home.description": "Dictionnaire Lingala en ligne : mots, verbes, expressions, traductions en français et en anglais, avec prononciation et phonétique.",
+  "home.keywords": "lexikongo, dictionnaire lingala, lingala français, lingala anglais, lexique lingala, phonétique lingala",
 
   "layout.contact.phone": "Téléphone",
   "layout.contact.email": "E-mail",
@@ -25,21 +25,21 @@
   "nav.closeMenu": "Fermer le menu",
   "nav.contribute": "Contribuer",
 
-  "verbs.index.title": "Verbes en kikongo",
-  "verbs.index.description": "Liste des verbes kikongo avec leur traduction en français, en anglais et la phonétique.",
-  "verbs.index.keywords": "verbes kikongo, conjugaison kikongo, dictionnaire de verbes",
+  "verbs.index.title": "Verbes en lingala",
+  "verbs.index.description": "Liste des verbes lingala avec leur traduction en français, en anglais et la phonétique.",
+  "verbs.index.keywords": "verbes lingala, conjugaison lingala, dictionnaire de verbes",
 
-  "verbs.detail.title": "Verbe kikongo : {verb}",
-  "verbs.detail.description": "Définition, exemples et traductions du verbe kikongo « {verb} » en français et en anglais.",
-  "verbs.detail.keywords": "verbe kikongo {verb}, dictionnaire kikongo, conjugaison kikongo",
+  "verbs.detail.title": "Verbe lingala : {verb}",
+  "verbs.detail.description": "Définition, exemples et traductions du verbe lingala « {verb} » en français et en anglais.",
+  "verbs.detail.keywords": "verbe lingala {verb}, dictionnaire lingala, conjugaison lingala",
 
-  "words.index.title": "Mots en kikongo",
-  "words.index.description": "Lexique kikongo : mots, sens, traductions en français et en anglais, et phonétique.",
-  "words.index.keywords": "mots kikongo, vocabulaire kikongo, lexique kikongo",
+  "words.index.title": "Mots en lingala",
+  "words.index.description": "Lexique lingala : mots, sens, traductions en français et en anglais, et phonétique.",
+  "words.index.keywords": "mots lingala, vocabulaire lingala, lexique lingala",
 
-  "words.detail.title": "Mot kikongo : {word}",
-  "words.detail.description": "Définition et traductions du mot kikongo « {word} » en français et en anglais.",
-  "words.detail.keywords": "mot kikongo {word}, dictionnaire kikongo, vocabulaire kikongo",
+  "words.detail.title": "Mot lingala : {word}",
+  "words.detail.description": "Définition et traductions du mot lingala « {word} » en français et en anglais.",
+  "words.detail.keywords": "mot lingala {word}, dictionnaire lingala, vocabulaire lingala",
   "words": {
   "cards": {
     "titleSuffix": "– vue cartes",
@@ -48,26 +48,26 @@
     "viewDetails": "Voir la fiche",
     "viewCards": "Vue cartes",
      "bottomCtaTitle": "Vous ne trouvez pas un mot dans le lexique ?",
-    "bottomCtaText": "Lexikongo est un dictionnaire vivant. Proposez de nouveaux mots, expressions ou verbes pour enrichir la langue Kikongo en ligne."
+    "bottomCtaText": "Lexikongo est un dictionnaire vivant. Proposez de nouveaux mots, expressions ou verbes pour enrichir la langue Lingala en ligne."
   },
    "page": {
-      "eyebrow": "Lexikongo · Liste des mots en kikongo",
-      "title": "Découvrir les mots en Kikongo",
-      "subtitle": "Parcourez le lexique des mots en Kikongo avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais. Construit et enrichi par la communauté.",
+      "eyebrow": "Lexikongo · Liste des mots en lingala",
+      "title": "Découvrir les mots en Lingala",
+      "subtitle": "Parcourez le lexique des mots en Lingala avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais. Construit et enrichi par la communauté.",
       "primaryCta": "Commencer une recherche",
       "secondaryCta": "Contribuer au dictionnaire",
-      "metaLanguages": "Kikongo · Français · Anglais · Phonétique"
+      "metaLanguages": "Lingala · Français · Anglais · Phonétique"
     },
      "meta": {
-    "title": "Liste des mots en Kikongo – Lexikongo",
-    "description": "Découvrez la liste des mots en Kikongo avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais."
+    "title": "Liste des mots en Lingala – Lexikongo",
+    "description": "Découvrez la liste des mots en Lingala avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais."
   }
 }
 
 ,
-  "expressions.index.title": "Expressions en kikongo",
-  "expressions.index.description": "Expressions idiomatiques et phrases utiles en kikongo avec traduction en français et en anglais.",
-  "expressions.index.keywords": "expressions kikongo, phrases kikongo, conversation kikongo",
+  "expressions.index.title": "Expressions en lingala",
+  "expressions.index.description": "Expressions idiomatiques et phrases utiles en lingala avec traduction en français et en anglais.",
+  "expressions.index.keywords": "expressions lingala, phrases lingala, conversation lingala",
 
   "login.title": "Connexion",
   "login.description": "Connectez-vous pour gérer votre profil et contribuer au dictionnaire.",
@@ -78,8 +78,8 @@
 
   "home": {
     "hero": {
-      "badge": "Dictionnaire Kikongo · FR · EN",
-      "subtitle": "Dictionnaire Kikongo · Français · Anglais avec phonétique. Une base vivante pour apprendre, explorer et contribuer au patrimoine linguistique kikongo.",
+      "badge": "Dictionnaire Lingala · FR · EN",
+      "subtitle": "Dictionnaire Lingala · Français · Anglais avec phonétique. Une base vivante pour apprendre, explorer et contribuer au patrimoine linguistique lingala.",
       "ctaWords": "Explorer les mots",
       "ctaVerbs": "Découvrir les verbes",
       "hintPrefix": "Vous pouvez aussi parcourir",
@@ -106,10 +106,10 @@
       }
     },
     "seo": {
-      "title": "Lexikongo — Dictionnaire Kikongo · Français · Anglais",
-      "description": "Lexikongo est un dictionnaire en ligne Kikongo · Français · Anglais avec phonétique. Explorez les mots, verbes et expressions du Kikongo et contribuez à la préservation de la langue.",
-      "ogTitle": "Lexikongo — Dictionnaire Kikongo en ligne",
-      "ogDescription": "Une ressource moderne pour découvrir, pratiquer et transmettre la langue kikongo : mots, verbes, expressions et phonétique."
+      "title": "Lexikongo — Dictionnaire Lingala · Français · Anglais",
+      "description": "Lexikongo est un dictionnaire en ligne Lingala · Français · Anglais avec phonétique. Explorez les mots, verbes et expressions du Lingala et contribuez à la préservation de la langue.",
+      "ogTitle": "Lexikongo — Dictionnaire Lingala en ligne",
+      "ogDescription": "Une ressource moderne pour découvrir, pratiquer et transmettre la langue lingala : mots, verbes, expressions et phonétique."
     },
       "lastExpressions": {
     "loading": "Chargement des dernières contributions…",
@@ -120,12 +120,12 @@
     
   }
   ,
-  "common.langLine": "Kikongo · Français · Anglais · Phonétique"
+  "common.langLine": "Lingala · Français · Anglais · Phonétique"
 ,
 "layout.header.logoAlt": "Site logo"
 ,
   "words.list.title": "Liste des mots",
-  "words.list.subtitle": "Explorez les mots en kikongo, avec leur pluriel, leur phonétique et leurs traductions en français et en anglais.",
+  "words.list.subtitle": "Explorez les mots en lingala, avec leur pluriel, leur phonétique et leurs traductions en français et en anglais.",
   "words.list.count": "{n} mot en base | {n} mots en base",
   "words.list.searchLabel": "Rechercher un mot",
   "words.list.searchPlaceholder": "Mot, pluriel, traduction FR ou EN…",
@@ -133,7 +133,7 @@
   "words.list.viewCardsAria": "Afficher les mots sous forme de cartes",
   "words.list.loading": "Chargement des mots…",
   "words.list.empty": "Aucun mot trouvé pour le moment.",
-  "words.list.caption": "Chaque ligne présente un mot en kikongo au singulier, au pluriel, sa transcription phonétique, ainsi que ses traductions en français et en anglais.",
+  "words.list.caption": "Chaque ligne présente un mot en lingala au singulier, au pluriel, sa transcription phonétique, ainsi que ses traductions en français et en anglais.",
   "words.list.column.singular": "Mot",
   "words.list.column.plural": "Pluriel",
   "words.list.column.phonetic": "Phonétique",
@@ -146,7 +146,7 @@
 
 "words.cards.viewTableAria": "Afficher les mots sous forme de tableau",
  "verbs.list.title": "Liste des verbes",
-  "verbs.list.subtitle.prefix": "Explorez les verbes en kikongo, avec la particule",
+  "verbs.list.subtitle.prefix": "Explorez les verbes en lingala, avec la particule",
   "verbs.list.subtitle.suffix": "de l’infinitif, leur phonétique et leurs traductions en français et en anglais.",
   "verbs.list.count": "{n} verbe en base | {n} verbes en base",
   "verbs.list.searchLabel": "Rechercher un verbe",
@@ -155,7 +155,7 @@
   "verbs.list.viewCardsAria": "Afficher les verbes sous forme de cartes",
   "verbs.list.loading": "Chargement des verbes…",
   "verbs.list.empty": "Aucun verbe trouvé pour le moment.",
-  "verbs.list.caption": "Chaque ligne présente un verbe en kikongo à l’infinitif, sa transcription phonétique ainsi que ses traductions en français et en anglais.",
+  "verbs.list.caption": "Chaque ligne présente un verbe en lingala à l’infinitif, sa transcription phonétique ainsi que ses traductions en français et en anglais.",
   "verbs.list.column.verb": "Verbe",
   "verbs.list.column.phonetic": "Phonétique",
   "verbs.list.column.fr": "Français",
@@ -167,7 +167,7 @@
 "verbs.list.viewOneVerb": "Voir le verbe",
 
 "expressions.list.title": "Toutes les expressions",
-"expressions.list.subtitle": "Explorez d’un coup d’œil les mots et les verbes en kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+"expressions.list.subtitle": "Explorez d’un coup d’œil les mots et les verbes en lingala, avec leur phonétique et leurs traductions en français et en anglais.",
 "expressions.list.count": "{n} expression affichée | {n} expressions affichées",
 
 "expressions.list.filterAll": "Tous",
@@ -182,7 +182,7 @@
 
 "expressions.list.loading": "Chargement des expressions…",
 "expressions.list.empty": "Aucune expression trouvée pour ces critères.",
-"expressions.list.caption": "Chaque ligne représente soit un mot, soit un verbe en kikongo, avec sa transcription phonétique et ses traductions en français et en anglais.",
+"expressions.list.caption": "Chaque ligne représente soit un mot, soit un verbe en lingala, avec sa transcription phonétique et ses traductions en français et en anglais.",
 
 "expressions.list.column.type": "Type",
 "expressions.list.column.expression": "Expression",
@@ -197,23 +197,23 @@
 "expressions.list.rowAriaVerb": "Voir la fiche du verbe ku {verb}",
 "expressions.cards.viewDetails": "Voir la fiche",
 "expressions.cards.titleSuffix": "– vue cartes",
-"expressions.cards.subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+"expressions.cards.subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Lingala, avec leur phonétique et leurs traductions en français et en anglais.",
 "expressions.cards.count": "{n} expression trouvée | {n} expressions trouvées",
 "expressions.cards.viewTable": "Vue tableau",
 "expressions.cards.viewTableAria": "Afficher les expressions sous forme de tableau",
 "expressions.cards.cta": "Voir la fiche",
  "verbs": {
     "page": {
-      "eyebrow": "Lexikongo . Liste des verbes en Kikongo",
+      "eyebrow": "Lexikongo . Liste des verbes en Lingala",
       "title": "Liste des verbes",
-      "subtitle": "Explorez les verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais. Idéal pour l’apprentissage, la révision et la préparation de supports pédagogiques.",
+      "subtitle": "Explorez les verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais. Idéal pour l’apprentissage, la révision et la préparation de supports pédagogiques.",
       "ctaTitle": "Vous ne trouvez pas le verbe que vous cherchez ?",
-      "ctaText": "Contribuez à enrichir le lexique en proposant de nouveaux verbes en Kikongo, avec leurs traductions et exemples d’usage. Chaque contribution aide la communauté à mieux apprendre et transmettre la langue.",
+      "ctaText": "Contribuez à enrichir le lexique en proposant de nouveaux verbes en Lingala, avec leurs traductions et exemples d’usage. Chaque contribution aide la communauté à mieux apprendre et transmettre la langue.",
       "ctaButton": "Devenir contributeur"
     },
     "meta": {
-      "title": "Liste des verbes en Kikongo – Lexikongo",
-      "description": "Découvrez la liste des verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais. Outil idéal pour apprendre et enseigner la langue."
+      "title": "Liste des verbes en Lingala – Lexikongo",
+      "description": "Découvrez la liste des verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais. Outil idéal pour apprendre et enseigner la langue."
     },  "cards": {
     "titleSuffix": "– vue cartes",
     "viewTable": "Vue tableau",
@@ -226,23 +226,23 @@
   "expressions": {
     "page": {
       "eyebrow": "Lexikongo · Liste des mots & verbes",
-      "title": "Liste des mots et verbes en Kikongo",
-      "subtitle": "Découvrez la liste des mots et des verbes en Kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+      "title": "Liste des mots et verbes en Lingala",
+      "subtitle": "Découvrez la liste des mots et des verbes en Lingala, avec leur phonétique et leurs traductions en français et en anglais.",
       "ctaSearch": "Commencer une recherche",
       "ctaContribute": "Contribuer au dictionnaire",
-      "metaLanguages": "Kikongo · Français · Anglais · Phonétique",
+      "metaLanguages": "Lingala · Français · Anglais · Phonétique",
       "listTitle": "Toutes les expressions",
-      "listSubtitle": "Vue d’ensemble des mots et des verbes en Kikongo actuellement présents dans le dictionnaire Lexikongo.",
+      "listSubtitle": "Vue d’ensemble des mots et des verbes en Lingala actuellement présents dans le dictionnaire Lexikongo.",
       "bottomCtaTitle": "Vous ne trouvez pas l’expression que vous cherchez ?",
-      "bottomCtaText": "Contribuez à enrichir le lexique en ajoutant de nouveaux mots ou verbes en Kikongo, avec leurs traductions et exemples d’usage."
+      "bottomCtaText": "Contribuez à enrichir le lexique en ajoutant de nouveaux mots ou verbes en Lingala, avec leurs traductions et exemples d’usage."
     },
     "meta": {
-      "title": "Liste des mots et verbes en Kikongo – Lexikongo",
-      "description": "Découvrez la liste complète des mots et verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais."
+      "title": "Liste des mots et verbes en Lingala – Lexikongo",
+      "description": "Découvrez la liste complète des mots et verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais."
     },
      "cards": {
       "titleSuffix": "– vue cartes",
-      "subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Kikongo, avec leur phonétique et leurs traductions en français et en anglais.",
+      "subtitle": "Parcourez d’un coup d’œil les mots et les verbes en Lingala, avec leur phonétique et leurs traductions en français et en anglais.",
       "count": "{count} expression affichée | {count} expressions affichées",
       "viewTable": "Vue tableau",
       "viewTableAria": "Afficher les expressions sous forme de tableau",
@@ -256,7 +256,7 @@
       "author": "Auteur",
       "unknown": "Inconnu",
       "createdAt": "Date de création",
-      "kikongoData": "Données en kikongo",
+      "lingalaData": "Données en lingala",
       "phonetic": "Phonétique",
       "translations": "Traductions",
       "fr": "Français",
@@ -268,7 +268,7 @@
     },
     "word": {
       "label": "Mot",
-      "subtitle": "Fiche détaillée d’un mot en kikongo avec sa phonétique, sa classe nominale et ses traductions.",
+      "subtitle": "Fiche détaillée d’un mot en lingala avec sa phonétique, sa classe nominale et ses traductions.",
       "singular": "Singulier",
       "plural": "Pluriel",
       "nominalClass": "Classe nominale",
@@ -288,7 +288,7 @@
     
     "verb": {
       "label": "Verbe",
-      "subtitle": "Fiche détaillée d’un verbe en kikongo avec sa phonétique, son radical verbal et ses traductions.",
+      "subtitle": "Fiche détaillée d’un verbe en lingala avec sa phonétique, son radical verbal et ses traductions.",
       "infinitive": "Infinitif",
       "root": "Radical verbal",
       "suffix": "Suffixe",
@@ -339,7 +339,7 @@
     "title": "Connexion",
      "meta": {
         "title": "Connexion · Lexikongo",
-        "description": "Connectez-vous à votre compte Lexikongo pour contribuer au dictionnaire kikongo, gérer vos ajouts et retrouver vos favoris."
+        "description": "Connectez-vous à votre compte Lexikongo pour contribuer au dictionnaire lingala, gérer vos ajouts et retrouver vos favoris."
       },
     "subtitle": "Connectez-vous pour accéder à votre espace Lexikongo.",
     "identifierLabel": "Email ou nom d'utilisateur",
@@ -360,11 +360,11 @@
     },
      "kicker": "Lexikongo · Espace membre",
       "pageTitle": "Connexion à votre compte Lexikongo",
-      "heroDescription": "Connectez-vous pour proposer des mots, verbes et expressions en kikongo, suivre vos contributions et retrouver vos favoris.",
+      "heroDescription": "Connectez-vous pour proposer des mots, verbes et expressions en lingala, suivre vos contributions et retrouver vos favoris.",
       "sideAria": "Formulaire de connexion et accès à votre espace Lexikongo",
       "metaSecurity": "Votre adresse e-mail sert uniquement à la gestion de votre compte et à l’activation de votre profil Lexikongo.",
       "sideTitle": "Retrouvez votre espace Lexikongo",
-      "sideBenefit1": "Poursuivez vos contributions au dictionnaire kikongo.",
+      "sideBenefit1": "Poursuivez vos contributions au dictionnaire lingala.",
       "sideBenefit2": "Consultez l’historique de vos ajouts et modifications.",
       "sideBenefit3": "Retrouvez plus rapidement vos entrées favorites."
 
@@ -373,7 +373,7 @@
    "register": {
       "meta": {
         "title": "Inscription · Lexikongo",
-        "description": "Créez un compte Lexikongo pour proposer des mots, verbes et expressions en Kikongo et suivre vos contributions."
+        "description": "Créez un compte Lexikongo pour proposer des mots, verbes et expressions en Lingala et suivre vos contributions."
       },
       "pageTitle": "Créer un compte",
       "intro": "Rejoignez la communauté Lexikongo pour contribuer au dictionnaire et retrouver vos favoris.",
@@ -456,7 +456,7 @@
         "desc": "Peut consulter le dictionnaire et utiliser les outils de recherche."
       },
       "contributor": {
-        "desc": "Peut proposer de nouveaux mots, verbes et expressions en Kikongo."
+        "desc": "Peut proposer de nouveaux mots, verbes et expressions en Lingala."
       },
       "admin": {
         "desc": "Peut gérer les utilisateurs, les contenus et la configuration du dictionnaire."
@@ -477,7 +477,7 @@
       "hero": {
         "eyebrow": "Espace membre · Contributeur",
         "titleWithName": "Espace contributeur · {name}",
-        "description": "Proposez de nouveaux mots, verbes et expressions en kikongo et suivez vos contributions.",
+        "description": "Proposez de nouveaux mots, verbes et expressions en lingala et suivez vos contributions.",
         "sideAria": "Raccourcis contributeur et actions rapides",
         "meta": "Chaque contribution est relue avant publication afin de préserver la qualité du dictionnaire.",
         "actionsAria": "Actions rapides Lexikongo (mode contributeur)",
@@ -489,7 +489,7 @@
         "intro": "Choisissez ce que vous souhaitez proposer ou améliorer sur Lexikongo.",
         "words": {
           "title": "Proposer un mot",
-          "text": "Ajoutez un nouveau mot en kikongo avec sa traduction et sa phonétique.",
+          "text": "Ajoutez un nouveau mot en lingala avec sa traduction et sa phonétique.",
           "link": "Accéder aux mots"
         },
          "submissions": {
@@ -525,7 +525,7 @@
       },
       "seo": {
         "title": "Espace contributeur – Lexikongo",
-        "description": "Proposez et suivez vos contributions dans le dictionnaire kikongo Lexikongo."
+        "description": "Proposez et suivez vos contributions dans le dictionnaire lingala Lexikongo."
       }
     }
  
@@ -537,10 +537,10 @@
   "admin": {
     "verb": {
       "add": {
-        "title": "Ajouter un verbe en kikongo",
-        "subtitle": "Ajoutez un nouveau verbe en kikongo avec sa phonétique et ses traductions en français et en anglais.",
+        "title": "Ajouter un verbe en lingala",
+        "subtitle": "Ajoutez un nouveau verbe en lingala avec sa phonétique et ses traductions en français et en anglais.",
         "meta": "Admin · Ajout de verbe",
-        "legendKikongo": "Données en kikongo",
+        "legendKikongo": "Données en lingala",
         "legendTranslations": "Traductions",
         "fields": {
           "infinitive": "Infinitif",
@@ -568,8 +568,8 @@
           "errorRequiredInfinitive": "L’infinitif du verbe est obligatoire.",
           "errorGeneric": "Une erreur est survenue lors de l’ajout du verbe."
         },
-        "seoTitle": "Admin · Ajouter un verbe en kikongo – Lexikongo",
-        "seoDescription": "Tableau de bord admin · ajout d’un verbe en kikongo (infinitif, phonétique, traductions)."
+        "seoTitle": "Admin · Ajouter un verbe en lingala – Lexikongo",
+        "seoDescription": "Tableau de bord admin · ajout d’un verbe en lingala (infinitif, phonétique, traductions)."
       }
     },
       "common": {
@@ -582,12 +582,12 @@
       "meta": {
         "label": "Administration · Édition de mot en attente",
         "title": "Admin · Éditer un mot proposé – Lexikongo",
-        "description": "Page d’administration pour éditer un mot en kikongo soumis par un contributeur (forme, classe nominale, phonétique, dérivations et traductions).",
+        "description": "Page d’administration pour éditer un mot en lingala soumis par un contributeur (forme, classe nominale, phonétique, dérivations et traductions).",
         "submittedAtLabel": "Soumis le"
       },
-      "help": "Vous pouvez ajuster la forme en kikongo, la classe nominale, les liens de dérivation et les traductions avant validation ou rejet.",
+      "help": "Vous pouvez ajuster la forme en lingala, la classe nominale, les liens de dérivation et les traductions avant validation ou rejet.",
       "reviewNotice": "Les décisions d’approbation ou de rejet se feront depuis la page de gestion des soumissions en attente.",
-      "cardTitleFallback": "Mot en kikongo proposé",
+      "cardTitleFallback": "Mot en lingala proposé",
       "actions": {
         "save": "Enregistrer les modifications",
         "saving": "Enregistrement en cours…",
@@ -615,7 +615,7 @@
       "meta": {
         "label": "Administration · Soumissions en attente",
         "title": "Admin · Soumissions en attente – Lexikongo",
-        "description": "Liste des soumissions de mots et verbes en kikongo en attente de modération (filtres, recherche, pagination).",
+        "description": "Liste des soumissions de mots et verbes en lingala en attente de modération (filtres, recherche, pagination).",
         "submittedAtLabel": "Soumis le"
       },
       "help": "Filtrez par type (mot / verbe), statut et recherche, puis ouvrez la fiche d’édition admin pour décider du sort de chaque soumission.",
@@ -684,12 +684,12 @@
         "intro": "Choisissez une section pour gérer les contenus et les comptes.",
         "words": {
           "title": "Mots du dictionnaire",
-          "text": "Consulter, rechercher et modifier les entrées de mots en kikongo.",
+          "text": "Consulter, rechercher et modifier les entrées de mots en lingala.",
           "link": "Ouvrir la gestion des mots"
         },
         "verbs": {
           "title": "Verbes du dictionnaire",
-          "text": "Consulter, rechercher et modifier les verbes en kikongo.",
+          "text": "Consulter, rechercher et modifier les verbes en lingala.",
           "link": "Ouvrir la gestion des verbes"
         },
         "users": {
@@ -731,20 +731,20 @@
 "contributor": {
   "addVerb": {
     "eyebrow": "Espace contributeur · Verbes",
-    "title": "Proposer un verbe en kikongo",
-    "cardTitleFallback": "Proposition de verbe en kikongo",
-    "subtitle": "Proposez un verbe en kikongo avec son radical verbal, sa phonétique et ses traductions.",
+    "title": "Proposer un verbe en lingala",
+    "cardTitleFallback": "Proposition de verbe en lingala",
+    "subtitle": "Proposez un verbe en lingala avec son radical verbal, sa phonétique et ses traductions.",
     
     "meta": {
       "label": "Contributeur · Ajout de verbe",
-      "title": "Contributeur · Proposer un verbe en kikongo – Lexikongo",
-      "description": "Soumettez un nouveau verbe en kikongo pour revue par l’équipe Lexikongo."
+      "title": "Contributeur · Proposer un verbe en lingala – Lexikongo",
+      "description": "Soumettez un nouveau verbe en lingala pour revue par l’équipe Lexikongo."
     },
    "helpRequired": "Les champs marqués d’une astérisque (*) sont obligatoires. Merci de donner au moins une traduction.",
   "reviewNotice": "Votre proposition sera examinée par l’équipe Lexikongo avant une éventuelle publication dans le dictionnaire.",
 
     "sections": {
-      "kikongo": "Forme en kikongo",
+      "lingala": "Forme en lingala",
       "translations": "Traductions",
       "derived": "Verbe dérivé",
       "derivedOptional": "optionnel"
@@ -789,13 +789,13 @@
     },
     "addWord": {
       "eyebrow": "Espace contributeur · Mots",
-      "title": "Proposer un mot en kikongo",
-      "cardTitleFallback": "Proposition de mot en kikongo",
-      "subtitle": "Proposez un mot en kikongo avec sa classe nominale, sa phonétique et ses traductions.",
+      "title": "Proposer un mot en lingala",
+      "cardTitleFallback": "Proposition de mot en lingala",
+      "subtitle": "Proposez un mot en lingala avec sa classe nominale, sa phonétique et ses traductions.",
       "meta": {
         "label": "Contributeur · Ajout de mot",
-        "title": "Contributeur · Proposer un mot en kikongo – Lexikongo",
-        "description": "Formulaire contributeur pour proposer un nouveau mot en kikongo avec classe nominale, phonétique et traductions françaises et anglaises."
+        "title": "Contributeur · Proposer un mot en lingala – Lexikongo",
+        "description": "Formulaire contributeur pour proposer un nouveau mot en lingala avec classe nominale, phonétique et traductions françaises et anglaises."
       },
       "helpRequired": "Les champs marqués d’une astérisque (*) sont obligatoires. Merci de donner au moins une traduction.",
       "reviewNotice": "Votre proposition sera examinée par l’équipe Lexikongo avant une éventuelle publication dans le dictionnaire.",
@@ -811,7 +811,7 @@
   "baseVerbSearch": "Rechercher un verbe de base…"
       },
       "hints": {
-        "singular": "Le mot au singulier, tel qu’il est utilisé en kikongo (forme de base).",
+        "singular": "Le mot au singulier, tel qu’il est utilisé en lingala (forme de base).",
         "plural": "Indiquez le pluriel si vous le connaissez. Sinon, vous pouvez laisser ce champ vide.",
         "classId": "Sélectionnez une classe nominale.",
         "numberVariability": "Optionnel : précisez si le mot ne s’emploie qu’au singulier, au pluriel, ou s’il est invariable.",
@@ -825,8 +825,8 @@
          
 
   "derivedFromVerb": "Recherchez le verbe de base dans le dictionnaire (infinitif en « ku… » ou traduction).",
-    "baseWordSearch": "Tapez quelques lettres du mot (kikongo, français ou anglais) puis choisissez le bon résultat.",
-  "baseVerbSearch": "Tapez quelques lettres du verbe (kikongo, français ou anglais) puis choisissez le bon résultat."
+    "baseWordSearch": "Tapez quelques lettres du mot (lingala, français ou anglais) puis choisissez le bon résultat.",
+  "baseVerbSearch": "Tapez quelques lettres du verbe (lingala, français ou anglais) puis choisissez le bon résultat."
 
 
   
@@ -841,14 +841,14 @@
         "viewSubmission": "Voir votre soumission"
       },
       "errors": {
-        "requiredSingular": "Merci de remplir au moins le singulier du mot en kikongo.",
+        "requiredSingular": "Merci de remplir au moins le singulier du mot en lingala.",
         "requiredClassId": "Merci d’indiquer la classe nominale (au minimum une estimation).",
         "translationRequired": "Merci de proposer au moins une traduction (FR ou EN).",
         "generic": "Erreur lors de l’envoi de votre proposition de mot. Merci de réessayer plus tard."
       },
       "success": "Merci ! Votre mot a été soumis et sera vérifié par un administrateur avant publication éventuelle.",
       "sections": {
-        "kikongo": "Forme en kikongo",
+        "lingala": "Forme en lingala",
         "translations": "Traductions",
         "derived": "Mot dérivé",
         "derivedOptional": "optionnel"
@@ -884,12 +884,12 @@
     },
     "submissions": {
     "eyebrow": "Espace contributeur · Soumissions",
-    "title": "Vos soumissions en kikongo",
+    "title": "Vos soumissions en lingala",
     "subtitle": "Retrouvez ici l’historique de vos mots et verbes proposés.",
     "meta": {
       "label": "Historique des soumissions",
       "title": "Contributeur · Soumissions – Lexikongo",
-      "description": "Consultez et filtrez vos soumissions de mots et verbes en kikongo (en attente, approuvées, rejetées).",
+      "description": "Consultez et filtrez vos soumissions de mots et verbes en lingala (en attente, approuvées, rejetées).",
       "createdAt": "Soumis le ",
       "decidedAt": "Décision le ",
       "adminReason": "Commentaire de la modération :",
@@ -943,15 +943,15 @@
   "meta": {
     "label": "Édition d’un mot en attente",
     "title": "Modifier un mot proposé | Lexikongo",
-    "description": "Modifiez un mot en kikongo que vous avez soumis sur Lexikongo (forme, classe nominale, phonétique, lien avec un verbe de base et traductions).",
+    "description": "Modifiez un mot en lingala que vous avez soumis sur Lexikongo (forme, classe nominale, phonétique, lien avec un verbe de base et traductions).",
     "submittedAtLabel": "Soumis le"
   },
    "confirmTitle": "Supprimer cette soumission ?",
   
 
-  "help": "Vous pouvez ajuster la forme en kikongo, la classe nominale, la phonétique, les liens de dérivation et les traductions.",
+  "help": "Vous pouvez ajuster la forme en lingala, la classe nominale, la phonétique, les liens de dérivation et les traductions.",
   "reviewNotice": "Les modifications ne sont possibles que tant que la soumission est en attente. Une fois approuvée ou rejetée, elle rejoint l’historique de vos contributions.",
-  "cardTitleFallback": "Mot en kikongo en attente",
+  "cardTitleFallback": "Mot en lingala en attente",
 
   "locked": "Cette soumission a déjà été traitée et n’est plus modifiable.",
   "loading": "Chargement de votre soumission…",
@@ -992,12 +992,12 @@
   "meta": {
     "label": "Édition d’un verbe en attente",
     "title": "Modifier un verbe proposé | Lexikongo",
-    "description": "Modifiez un verbe en kikongo que vous avez soumis sur Lexikongo (infinitif, radical verbal, phonétique, dérivation et traductions).",
+    "description": "Modifiez un verbe en lingala que vous avez soumis sur Lexikongo (infinitif, radical verbal, phonétique, dérivation et traductions).",
     "submittedAtLabel": "Soumis le"
   },
   "help": "Vous pouvez ajuster l’infinitif, le radical verbal, la phonétique, les liens de dérivation et les traductions.",
   "reviewNotice": "Les modifications ne sont possibles que tant que la soumission est en attente. Une fois approuvée ou rejetée, elle rejoint l’historique de vos contributions.",
-  "cardTitleFallback": "Verbe en kikongo en attente",
+  "cardTitleFallback": "Verbe en lingala en attente",
   "locked": "Cette soumission a déjà été traitée et n’est plus modifiable.",
   "loading": "Chargement de votre soumission…",
   "actions": {
@@ -1048,9 +1048,9 @@
 "search": {
   "word": {
     "eyebrow": "Recherche · Mots",
-    "title": "Rechercher un mot en kikongo",
+    "title": "Rechercher un mot en lingala",
     "subtitle": "Cherchez un mot par forme, phonétique ou traduction française / anglaise.",
-    "metaKikongo": "Kikongo · Français · Anglais · Phonétique",
+    "metaLingala": "Lingala · Français · Anglais · Phonétique",
     "formTitle": "Filtrer les mots en base",
     "formSubtitle": "Tapez au moins une partie du mot ou de sa traduction.",
     "inputLabel": "Mot ou traduction à rechercher",
@@ -1062,14 +1062,14 @@
     "resultsCount": "{count} résultat trouvé | {count} résultats trouvés",
     "resultsCaption": "Résultats de la recherche de mots",
     "paginationAria": "Pagination des résultats de recherche de mots",
-    "metaTitle": "Rechercher des mots en Kikongo | Lexikongo",
-    "metaDescription": "Recherchez des mots en Kikongo avec leurs traductions en français, en anglais et leur phonétique dans le dictionnaire Lexikongo."
+    "metaTitle": "Rechercher des mots en Lingala | Lexikongo",
+    "metaDescription": "Recherchez des mots en Lingala avec leurs traductions en français, en anglais et leur phonétique dans le dictionnaire Lexikongo."
   },
   "verb": {
     "eyebrow": "Recherche · Verbes",
-    "title": "Rechercher un verbe en kikongo",
+    "title": "Rechercher un verbe en lingala",
     "subtitle": "Cherchez un verbe par infinitif (ku + racine) ou par traduction française / anglaise.",
-    "metaKikongo": "Verbes en kikongo · FR · EN · Phonétique",
+    "metaLingala": "Verbes en lingala · FR · EN · Phonétique",
     "formTitle": "Filtrer les verbes en base",
     "formSubtitle": "Tapez au moins une partie du verbe ou de sa traduction.",
     "inputLabel": "Verbe ou traduction à rechercher",
@@ -1081,8 +1081,8 @@
     "resultsCount": "{count} résultat trouvé | {count} résultats trouvés",
     "resultsCaption": "Résultats de la recherche de verbes",
     "paginationAria": "Pagination des résultats de recherche de verbes",
-    "metaTitle": "Rechercher des verbes en Kikongo | Lexikongo",
-    "metaDescription": "Recherchez des verbes en Kikongo (infinitif ku + racine) avec leurs traductions en français et en anglais dans le dictionnaire Lexikongo."
+    "metaTitle": "Rechercher des verbes en Lingala | Lexikongo",
+    "metaDescription": "Recherchez des verbes en Lingala (infinitif ku + racine) avec leurs traductions en français et en anglais dans le dictionnaire Lexikongo."
   }
 },
 "privacy": {
@@ -1096,7 +1096,7 @@
   },
   "meta": {
     "title": "Politique de confidentialité | Lexikongo",
-    "description": "Politique de confidentialité de Lexikongo – dictionnaire Kikongo en ligne."
+    "description": "Politique de confidentialité de Lexikongo – dictionnaire Lingala en ligne."
   },
   "sections": {
     "intro": {
@@ -1143,7 +1143,7 @@
     "eyebrow": "Aide · FAQ",
     "title": "Questions fréquentes",
     "subtitle": "Comprenez en un coup d’œil comment fonctionne Lexikongo : comptes, rôles, contributions, modération et confidentialité.",
-    "meta": "Lexikongo est un dictionnaire collaboratif dédié au Kikongo : voici comment l’utiliser sereinement.",
+    "meta": "Lexikongo est un dictionnaire collaboratif dédié au Lingala : voici comment l’utiliser sereinement.",
     "primaryCta": "Rechercher un mot ou un verbe",
     "secondaryCta": "Découvrir l’espace contributeur"
   },
@@ -1158,15 +1158,15 @@
       "items": {
         "whatIsLexikongo": {
           "q": "Qu’est-ce que Lexikongo ?",
-          "a": "Lexikongo est un dictionnaire collaboratif dédié à la langue Kikongo, avec des traductions en français et en anglais, et une phonétique simplifiée pour faciliter l’apprentissage."
+          "a": "Lexikongo est un dictionnaire collaboratif dédié à la langue Lingala, avec des traductions en français et en anglais, et une phonétique simplifiée pour faciliter l’apprentissage."
         },
         "whichLanguages": {
           "q": "Quelles langues sont prises en charge ?",
-          "a": "Aujourd’hui, Lexikongo se concentre sur le Kikongo avec des traductions vers le français et l’anglais. D’autres langues pourront être ajoutées progressivement."
+          "a": "Aujourd’hui, Lexikongo se concentre sur le Lingala avec des traductions vers le français et l’anglais. D’autres langues pourront être ajoutées progressivement."
         },
         "whoIsItFor": {
           "q": "À qui s’adresse Lexikongo ?",
-          "a": "Lexikongo s’adresse aux apprenants, aux locuteurs natifs, aux enseignants, aux chercheurs et à toute personne curieuse de découvrir la langue Kikongo."
+          "a": "Lexikongo s’adresse aux apprenants, aux locuteurs natifs, aux enseignants, aux chercheurs et à toute personne curieuse de découvrir la langue Lingala."
         },
         "isItFree": {
           "q": "L’utilisation de Lexikongo est-elle gratuite ?",
@@ -1202,7 +1202,7 @@
     },
     "contributions": {
       "title": "Contributions : mots & verbes",
-      "description": "Tout ce qu’il faut savoir pour proposer des mots et des verbes en Kikongo.",
+      "description": "Tout ce qu’il faut savoir pour proposer des mots et des verbes en Lingala.",
       "items": {
         "whatCanISubmit": {
           "q": "Que puis-je proposer comme contribution ?",
@@ -1287,14 +1287,14 @@
         },
         "statsAndTools": {
           "q": "D’autres outils sont-ils prévus (statistiques, cours, etc.) ?",
-          "a": "Oui, l’objectif est d’enrichir Lexikongo avec des outils pédagogiques, des statistiques de contribution et, à terme, des fonctionnalités complémentaires pour l’apprentissage du Kikongo."
+          "a": "Oui, l’objectif est d’enrichir Lexikongo avec des outils pédagogiques, des statistiques de contribution et, à terme, des fonctionnalités complémentaires pour l’apprentissage du Lingala."
         }
       }
     }
   },
   "cta": {
     "title": "Envie de participer à l’aventure Lexikongo ?",
-    "subtitle": "Créez un compte, devenez contributeur et aidez-nous à enrichir le dictionnaire Kikongo pour les générations futures.",
+    "subtitle": "Créez un compte, devenez contributeur et aidez-nous à enrichir le dictionnaire Lingala pour les générations futures.",
     "primary": "Créer un compte gratuit",
     "secondary": "Découvrir l’espace contributeur"
   }
@@ -1304,7 +1304,7 @@
   "page": {
     "eyebrow": "Lexikongo · Guides",
     "title": "Documentation de Lexikongo",
-    "subtitle": "Retrouvez tous les guides pour comprendre, utiliser et contribuer au dictionnaire Kikongo.",
+    "subtitle": "Retrouvez tous les guides pour comprendre, utiliser et contribuer au dictionnaire Lingala.",
     "metaHighlight": "Une documentation adaptée à chaque rôle : utilisateur, contributeur, administrateur, développeur.",
     "primaryCta": "Rechercher un mot ou un verbe",
     "secondaryCta": "Devenir contributeur"
@@ -1316,7 +1316,7 @@
   "sections": {
     "intro": {
       "title": "Bienvenue dans la documentation de Lexikongo",
-      "lead": "Lexikongo est une plateforme collaborative pour la préservation et l’apprentissage du Kikongo.",
+      "lead": "Lexikongo est une plateforme collaborative pour la préservation et l’apprentissage du Lingala.",
       "body": "Cette documentation présente le fonctionnement du dictionnaire, les rôles des différents profils et la manière de contribuer à l’enrichissement du lexique."
     },
     "guides": {
@@ -1359,13 +1359,13 @@
     "eyebrow": "Lexikongo · Contributeurs",
     "title": "Guide des contributeurs",
     "subtitle": "Comprenez comment rejoindre la communauté Lexikongo, soumettre des mots et verbes et suivre vos contributions.",
-    "metaHighlight": "Préserver, enrichir et moderniser la langue Kikongo grâce à vos contributions.",
+    "metaHighlight": "Préserver, enrichir et moderniser la langue Lingala grâce à vos contributions.",
     "primaryCta": "Créer un compte contributeur",
     "secondaryCta": "Soutenir financièrement le projet"
   },
   "meta": {
     "title": "Guide des contributeurs | Lexikongo",
-    "description": "Rejoignez la communauté des contributeurs Lexikongo pour enrichir le lexique Kikongo et participer à un projet culturel et éducatif ambitieux."
+    "description": "Rejoignez la communauté des contributeurs Lexikongo pour enrichir le lexique Lingala et participer à un projet culturel et éducatif ambitieux."
   },
   "side": {
     "title": "Espace contributeur",
@@ -1399,7 +1399,7 @@
     "eyebrow": "Lexikongo · Utilisateurs",
     "title": "Guide des utilisateurs",
     "subtitle": "Découvrez les fonctionnalités accessibles à tous, et ce que vous débloquez en créant un compte sur Lexikongo.",
-    "metaHighlight": "Consulter le lexique Kikongo – Français – Anglais, avec ou sans compte.",
+    "metaHighlight": "Consulter le lexique Lingala – Français – Anglais, avec ou sans compte.",
     "primaryCta": "Explorer les expressions",
     "secondaryCta": "Créer un compte"
   },
@@ -1417,7 +1417,7 @@
   }
 },
 "footer": {
-  "tagline": "Un lexique kikongo–français–anglais collaboratif, vivant et accessible à tous.",
+  "tagline": "Un lexique lingala–français–anglais collaboratif, vivant et accessible à tous.",
   "sections": {
     "discover": "Découvrir",
     "community": "Communauté",

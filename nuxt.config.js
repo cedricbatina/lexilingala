@@ -14,6 +14,12 @@ export default defineNuxtConfig({
   typescript: {
     typeCheck: false,
   },
+  devtools: { enabled: true },
+
+  devServer: {
+    port: 3005,
+    host: "0.0.0.0",
+  },
 
   modules: [
     "@pinia/nuxt",
