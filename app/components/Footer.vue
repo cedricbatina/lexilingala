@@ -153,40 +153,45 @@
           <p class="lk-footer__text">
             {{ t('footer.socialText') }}
           </p>
-          <div class="lk-footer__social">
+          <!-- Réseaux Longoka Academy (SSOT brand-ssot.json → socialAccounts.longoka) — pas de comptes Lexilingala dédiés -->
+          <div class="lk-footer__social" role="list" aria-label="Réseaux Longoka Academy">
             <a
-              href="https://www.facebook.com/100063622961242/"
+              href="https://www.facebook.com/artfulbatinacreativestudios"
               target="_blank"
               rel="noopener noreferrer"
               class="lk-footer__social-btn"
-              aria-label="Facebook"
+              role="listitem"
+              aria-label="Facebook — Longoka Academy"
             >
               <i class="fab fa-facebook-f" aria-hidden="true" />
             </a>
             <a
-              href="#"
+              href="https://x.com/artfulbatina"
               target="_blank"
               rel="noopener noreferrer"
               class="lk-footer__social-btn"
-              aria-label="Twitter / X"
+              role="listitem"
+              aria-label="X — Longoka Academy"
             >
               <i class="fab fa-twitter" aria-hidden="true" />
             </a>
             <a
-              href="#"
+              href="https://www.youtube.com/@LongokaAcademy"
               target="_blank"
               rel="noopener noreferrer"
               class="lk-footer__social-btn"
-              aria-label="YouTube"
+              role="listitem"
+              aria-label="YouTube — Longoka Academy"
             >
               <i class="fab fa-youtube" aria-hidden="true" />
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/c%C3%A9dric-batina-6b17b31a7/"
               target="_blank"
               rel="noopener noreferrer"
               class="lk-footer__social-btn"
-              aria-label="LinkedIn"
+              role="listitem"
+              aria-label="LinkedIn — Longoka Academy"
             >
               <i class="fab fa-linkedin-in" aria-hidden="true" />
             </a>

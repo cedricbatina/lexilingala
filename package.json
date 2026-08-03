@@ -6,7 +6,8 @@
     "node": ">=18.20.0 <23"
   },
 "scripts": {
-  "dev": "nuxt dev",
+  "dev": "nuxt dev --port 3005 --host 0.0.0.0",
+  "dev:3005": "nuxt dev --port 3005 --host 0.0.0.0",
   "start": "nuxt start",
   "preview": "nuxt preview",
   "postinstall": "nuxt prepare",
