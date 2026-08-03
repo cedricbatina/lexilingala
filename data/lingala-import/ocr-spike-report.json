@@ -1,0 +1,24 @@
+{
+  "product": "lexilingala",
+  "pdf": "D:\\works\\lectures\\lexilingala-app\\grammaire-vocabulaire-lingala-francais.pdf",
+  "vocab_start_page": 63,
+  "range": {
+    "from": 63,
+    "to": 70
+  },
+  "extractable_text_pages_63_plus": 0,
+  "ocr_required": true,
+  "translations": {
+    "fr": "source livre (glose)",
+    "en": "proposition machine + validation admin",
+    "pt": "optionnel même flux"
+  },
+  "next": [
+    "GO Phase C : choisir moteur OCR (tesseract local vs cloud) + licence Google Books",
+    "Échantillon p.63–70 → JSON candidats LN+FR",
+    "EN (+PT) en proposition · jamais publish auto",
+    "Portage pendingLexiconSubmission depuis Lexikongo (Phase F)"
+  ],
+  "hold": "Pas d’APPLY Infomaniak / Vercel DB cette nuit",
+  "generated_at": "2026-08-03T02:17:49.862Z"
+}

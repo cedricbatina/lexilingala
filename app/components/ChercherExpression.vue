@@ -25,7 +25,7 @@
         class="form-select"
         aria-label="Sélection de la langue"
       >
-        <option value="kikongo">Kikongo</option>
+        <option value="kikongo">Lingala</option>
         <option value="fr">Français</option>
         <option value="en">Anglais</option>
       </select>
@@ -89,7 +89,7 @@ const clearForm = () => {
 const languageLabel = computed(() => {
   switch (selectedLanguage.value) {
     case "kikongo":
-      return "Kikongo";
+      return "Lingala";
     case "fr":
       return "Français";
     case "en":

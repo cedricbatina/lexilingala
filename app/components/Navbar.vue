@@ -5,16 +5,14 @@
     aria-label="Barre de navigation principale"
   >
     <div class="lk-nav__inner">
-      <!-- Logo / Home -->
-    <!-- Brand / Home (version texte légère) -->
-<NuxtLink
-  to="/"
-  class="lk-nav__brand"
-  aria-label="Lexikongo — Accueil"
->
-  <!--<span class="lk-nav__brand-mark">LK</span>-->
-  <span class="lk-nav__brand-text">Lexikongo</span>
-</NuxtLink>
+      <!-- Wordmark / Accueil -->
+      <NuxtLink
+        to="/"
+        class="lk-nav__brand"
+        aria-label="Lexilingala — Accueil"
+      >
+        <LogoNavbar class="lk-nav__wordmark" />
+      </NuxtLink>
 
 
       <!-- Section droite (desktop) -->
@@ -323,6 +321,11 @@ const handleLogoutFromPanel = async () => {
   display: inline-flex;
   align-items: center;
   text-decoration: none;
+}
+
+.lk-nav__wordmark {
+  width: 172px;
+  max-width: 46vw;
 }
 
 /* Desktop right section */

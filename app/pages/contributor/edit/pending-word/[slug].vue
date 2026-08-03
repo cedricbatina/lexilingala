@@ -154,11 +154,11 @@
         class="lk-contrib-form"
         @submit.prevent="onSubmit"
       >
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="lk-contrib-fieldset">
           <legend class="lk-contrib-legend">
             {{
-              t('contributor.addWord.sections.kikongo')
+              t('contributor.addWord.sections.Lingala')
               || t('details.common.kikongoData')
             }}
           </legend>
@@ -186,7 +186,7 @@
             <p class="lk-contrib-hint">
               {{
                 t('contributor.addWord.hints.singular')
-                || 'Le mot au singulier, tel qu’il est utilisé en kikongo.'
+                || 'Le mot au singulier, tel qu’il est utilisé en Lingala.'
               }}
             </p>
           </div>
@@ -751,10 +751,10 @@ const baseVerbSearch = ref('');
 useSeoMeta({
   title: () =>
     t('contributor.editPendingWord.meta.title')
-    || 'Contributeur · Modifier un mot en attente – Lexikongo',
+    || 'Contributeur · Modifier un mot en attente – Lexilingala',
   description: () =>
     t('contributor.editPendingWord.meta.description')
-    || 'Modifiez une soumission de mot en kikongo tant qu’elle est encore en attente de validation.',
+    || 'Modifiez une soumission de mot en Lingala tant qu’elle est encore en attente de validation.',
 });
 
 // Classes nominales

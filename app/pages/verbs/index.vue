@@ -14,7 +14,7 @@
       <template #meta>
         <p class="lk-hero-meta">
           <i class="fas fa-language" aria-hidden="true"></i>
-          <span>Kikongo · Français · Anglais · Phonétique</span>
+          <span>Lingala · Français · Anglais · Phonétique</span>
         </p>
       </template>
 
@@ -61,10 +61,10 @@ const { t } = useI18n();
 
 // SEO basés sur i18n avec fallback FR si la clé manque
 const seoTitle =
-  t('verbs.meta.title') || 'Liste des verbes en Kikongo – Lexikongo';
+  t('verbs.meta.title') || 'Liste des verbes en Lingala – Lexilingala';
 const seoDescription =
   t('verbs.meta.description') ||
-  'Découvrez la liste des verbes en Kikongo avec leur phonétique et leurs traductions en français et en anglais. Outil idéal pour apprendre et enseigner la langue.';
+  'Découvrez la liste des verbes en Lingala avec leur phonétique et leurs traductions en français et en anglais. Outil idéal pour apprendre et enseigner la langue.';
 
 useSeoMeta({
   title: seoTitle,
@@ -72,42 +72,42 @@ useSeoMeta({
   ogTitle: seoTitle,
   ogDescription: seoDescription,
   ogType: 'website',
-  ogUrl: 'https://www.lexikongo.fr/verbs',
-  ogSiteName: 'Lexikongo',
+  ogUrl: 'https://lexilingala.vercel.app/verbs',
+  ogSiteName: 'Lexilingala',
 });
 
 // JSON-LD + canonical
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Liste des verbes en Kikongo | Lexikongo',
+  name: 'Liste des verbes en Lingala | Lexilingala',
   description:
-    'Explorez la liste des verbes en Kikongo avec leurs traductions en français et en anglais, ainsi que leur phonétique.',
-  url: 'https://www.lexikongo.fr/verbs',
+    'Explorez la liste des verbes en Lingala avec leurs traductions en français et en anglais, ainsi que leur phonétique.',
+  url: 'https://lexilingala.vercel.app/verbs',
   inLanguage: 'fr',
-  image: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+  image: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
     logo: {
       '@type': 'ImageObject',
-      url: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      url: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
       width: 200,
       height: 200,
     },
   },
   about: {
     '@type': 'Thing',
-    name: 'Kikongo Language',
+    name: 'Lingala Language',
     sameAs: [
-      'https://en.wikipedia.org/wiki/Kikongo',
-      'https://fr.wikipedia.org/wiki/Kikongo',
+      'https://en.wikipedia.org/wiki/Lingala',
+      'https://fr.wikipedia.org/wiki/Lingala',
     ],
   },
   potentialAction: {
     '@type': 'SearchAction',
-    target: 'https://www.lexikongo.fr/search?q={search_term_string}',
+    target: 'https://lexilingala.vercel.app/search?q={search_term_string}',
     'query-input': 'required name=search_term_string',
   },
 };
@@ -116,7 +116,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/verbs',
+      href: 'https://lexilingala.vercel.app/verbs',
     },
   ],
   script: [

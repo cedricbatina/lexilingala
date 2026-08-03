@@ -10,7 +10,7 @@
       :title="heroTitle"
       :description="tt(
         'admin.dashboard.hero.description',
-        'Accédez aux outils d’administration de Lexikongo : mots, verbes, utilisateurs et soumissions.'
+        'Accédez aux outils d’administration de Lexilingala : mots, verbes, utilisateurs et soumissions.'
       )"
       :side-aria-label="tt(
         'admin.dashboard.hero.sideAria',
@@ -62,7 +62,7 @@
             class="admin-hero-card admin-hero-card--muted"
             :aria-label="tt(
               'admin.dashboard.hero.actionsAria',
-              'Actions rapides Lexikongo'
+              'Actions rapides Lexilingala'
             )"
           >
             <LkActionsBar />
@@ -243,7 +243,7 @@
             {{
               tt(
                 'admin.dashboard.stats.intro',
-                'Un aperçu global de l’activité sur Lexikongo.'
+                'Un aperçu global de l’activité sur Lexilingala.'
               )
             }}
           </p>
@@ -365,7 +365,7 @@ const totalVerbsDisplay = computed(() => stats.verbs ?? 0);
 
 // titre hero
 const heroTitle = computed(() => {
-  const name = authStore.user?.username || tt('admin.dashboard.hero.fallbackName', 'Administrateur Lexikongo');
+  const name = authStore.user?.username || tt('admin.dashboard.hero.fallbackName', 'Administrateur Lexilingala');
   const key = 'admin.dashboard.hero.title';
   const res = t(key, { name });
   if (res && res !== key) return res;
@@ -402,21 +402,21 @@ const handleLogout = async () => {
 // SEO (page privée → noindex)
 useSeoMeta({
   title: () =>
-    tt('admin.dashboard.seo.title', 'Administration · Lexikongo'),
+    tt('admin.dashboard.seo.title', 'Administration · Lexilingala'),
   description: () =>
     tt(
       'admin.dashboard.seo.description',
-      "Tableau de bord administrateur Lexikongo : gestion des mots, verbes et utilisateurs."
+      "Tableau de bord administrateur Lexilingala : gestion des mots, verbes et utilisateurs."
     ),
   ogTitle: () =>
-    tt('admin.dashboard.seo.title', 'Administration · Lexikongo'),
+    tt('admin.dashboard.seo.title', 'Administration · Lexilingala'),
   ogDescription: () =>
     tt(
       'admin.dashboard.seo.description',
-      "Tableau de bord administrateur Lexikongo : gestion des mots, verbes et utilisateurs."
+      "Tableau de bord administrateur Lexilingala : gestion des mots, verbes et utilisateurs."
     ),
   ogType: 'website',
-  ogSiteName: 'Lexikongo',
+  ogSiteName: 'Lexilingala',
   robots: 'noindex, nofollow, noimageindex',
 });
 </script>

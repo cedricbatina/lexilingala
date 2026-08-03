@@ -177,9 +177,9 @@ const faqSections = computed(() => [
     description: t('faq.sections.general.description'),
     items: [
       {
-        id: 'what-is-lexikongo',
-        question: t('faq.sections.general.items.whatIsLexikongo.q'),
-        answer: t('faq.sections.general.items.whatIsLexikongo.a'),
+        id: 'what-is-Lexilingala',
+        question: t('faq.sections.general.items.whatIsLexilingala.q'),
+        answer: t('faq.sections.general.items.whatIsLexilingala.a'),
         defaultOpen: true,
       },
       {
@@ -354,13 +354,13 @@ const faqSections = computed(() => [
 const seoTitle = computed(
   () =>
     t('faq.meta.title') ||
-    'FAQ Lexikongo – Questions fréquentes sur le dictionnaire Kikongo'
+    'FAQ Lexilingala – Questions fréquentes sur le dictionnaire Lingala'
 );
 
 const seoDescription = computed(
   () =>
     t('faq.meta.description') ||
-    "Questions fréquentes sur Lexikongo : comptes, rôles, soumissions de mots et de verbes, modération et confidentialité."
+    "Questions fréquentes sur Lexilingala : comptes, rôles, soumissions de mots et de verbes, modération et confidentialité."
 );
 
 useHead({
@@ -370,22 +370,22 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, FAQ, aide, Kikongo, dictionnaire, contributeur, admin, soumissions, mots, verbes, langue africaine',
+        'Lexilingala, FAQ, aide, Lingala, dictionnaire, contributeur, admin, soumissions, mots, verbes, langue africaine',
     },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle.value },
     { property: 'og:description', content: seoDescription.value },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://www.lexikongo.fr/faqs' },
+    { property: 'og:url', content: 'https://lexilingala.vercel.app/faqs' },
     {
       property: 'og:image',
-      content: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      content: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/faqs',
+      href: 'https://lexilingala.vercel.app/faqs',
     },
   ],
 });

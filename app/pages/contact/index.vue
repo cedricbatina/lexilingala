@@ -55,7 +55,7 @@
         <!-- Formulaire -->
         <section
           class="lk-contact-card"
-          aria-label="Formulaire de contact Lexikongo"
+          aria-label="Formulaire de contact Lexilingala"
         >
           <header class="lk-contact-card__header">
             <h2
@@ -216,9 +216,9 @@ const submitting = ref(false);
 const errorMessage = ref('');
 
 // --- SEO ultra complet ---
-const seoTitle = 'Contactez-nous – Lexikongo | Dictionnaire Kikongo · Français · Anglais';
+const seoTitle = 'Contactez-nous – Lexilingala | Dictionnaire Lingala · Français · Anglais';
 const seoDescription =
-  "Contactez l’équipe Lexikongo pour toute question, suggestion, partenariat ou demande d’assistance. Contribuez à la préservation et à la valorisation de la langue Kikongo.";
+  "Contactez l’équipe Lexilingala pour toute question, suggestion, partenariat ou demande d’assistance. Contribuez à la préservation et à la valorisation de la langue Lingala.";
 
 // Métas classiques / OpenGraph / Twitter
 useSeoMeta({
@@ -227,34 +227,34 @@ useSeoMeta({
   ogTitle: seoTitle,
   ogDescription: seoDescription,
   ogType: 'website',
-  ogUrl: 'https://www.lexikongo.fr/contact',
-  ogSiteName: 'Lexikongo',
-  ogImage: 'https://www.lexikongo.fr/images/lexikongo_logo@2x.png',
+  ogUrl: 'https://lexilingala.vercel.app/contact',
+  ogSiteName: 'Lexilingala',
+  ogImage: 'https://lexilingala.vercel.app/images/Lexilingala_logo@2x.png',
   twitterCard: 'summary_large_image',
   twitterTitle: seoTitle,
   twitterDescription: seoDescription,
-  twitterImage: 'https://www.lexikongo.fr/images/lexikongo_logo@2x.png',
+  twitterImage: 'https://lexilingala.vercel.app/images/Lexilingala_logo@2x.png',
 });
 
 // JSON-LD + canonical
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
-  name: 'Contact – Lexikongo',
+  name: 'Contact – Lexilingala',
   description:
-    "Page de contact pour poser des questions, envoyer des suggestions ou établir des partenariats avec l’équipe Lexikongo, dictionnaire trilingue Kikongo – Français – Anglais.",
-  url: 'https://www.lexikongo.fr/contact',
+    "Page de contact pour poser des questions, envoyer des suggestions ou établir des partenariats avec l’équipe Lexilingala, dictionnaire trilingue Lingala – Français – Anglais.",
+  url: 'https://lexilingala.vercel.app/contact',
   mainEntity: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
     sameAs: [
-      'https://www.facebook.com/lexikongo',
-      'https://www.instagram.com/lexikongo',
+      'https://www.facebook.com/Lexilingala',
+      'https://www.instagram.com/Lexilingala',
     ],
     logo: {
       '@type': 'ImageObject',
-      url: 'https://www.lexikongo.fr/images/lexikongo_logo@2x.png',
+      url: 'https://lexilingala.vercel.app/images/Lexilingala_logo@2x.png',
       width: 200,
       height: 200,
     },
@@ -263,7 +263,7 @@ const jsonLd = {
     '@type': 'CommunicateAction',
     target: {
       '@type': 'EntryPoint',
-      urlTemplate: 'https://www.lexikongo.fr/contact',
+      urlTemplate: 'https://lexilingala.vercel.app/contact',
       actionPlatform: [
         'http://schema.org/DesktopWebPlatform',
         'http://schema.org/MobileWebPlatform',
@@ -276,7 +276,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/contact',
+      href: 'https://lexilingala.vercel.app/contact',
     },
   ],
   script: [

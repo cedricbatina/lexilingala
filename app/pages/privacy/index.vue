@@ -262,23 +262,23 @@ const secondaryCta = computed(() => ({
 // SEO de base
 const seoTitle =
   t('privacy.meta.title') ||
-  'Lexikongo – Politique de confidentialité';
+  'Lexilingala – Politique de confidentialité';
 const seoDescription =
   t('privacy.meta.description') ||
-  "Découvrez comment Lexikongo collecte, utilise et protège vos données lors de l'utilisation du dictionnaire Kikongo.";
+  "Découvrez comment Lexilingala collecte, utilise et protège vos données lors de l'utilisation du dictionnaire Lingala.";
 
 // JSON-LD enrichi (PrivacyPolicy)
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'PrivacyPolicy',
-  name: 'Politique de confidentialité | Lexikongo',
+  name: 'Politique de confidentialité | Lexilingala',
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/privacy',
+  url: 'https://lexilingala.vercel.app/privacy',
   inLanguage: 'fr',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
   },
   provider: {
     '@type': 'Organization',
@@ -308,15 +308,15 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, confidentialité, données personnelles, RGPD, cookies, dictionnaire Kikongo, politique de confidentialité',
+        'Lexilingala, confidentialité, données personnelles, RGPD, cookies, dictionnaire Lingala, politique de confidentialité',
     },
-    { name: 'author', content: 'Lexikongo' },
+    { name: 'author', content: 'Lexilingala' },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
     { property: 'og:description', content: seoDescription },
     {
       property: 'og:url',
-      content: 'https://www.lexikongo.fr/privacy',
+      content: 'https://lexilingala.vercel.app/privacy',
     },
     { property: 'og:type', content: 'website' },
     { name: 'twitter:card', content: 'summary' },
@@ -326,7 +326,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/privacy',
+      href: 'https://lexilingala.vercel.app/privacy',
     },
   ],
   script: [

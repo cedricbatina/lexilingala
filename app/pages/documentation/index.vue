@@ -211,23 +211,23 @@ const secondaryCta = computed(() => ({
 // SEO
 const seoTitle =
   t('documentation.meta.title') ||
-  'Documentation Lexikongo – Guides utilisateurs, contributeurs, admins et développeurs';
+  'Documentation Lexilingala – Guides utilisateurs, contributeurs, admins et développeurs';
 const seoDescription =
   t('documentation.meta.description') ||
-  "Explorez la documentation de Lexikongo : guides pour les utilisateurs, contributeurs, administrateurs et développeurs du dictionnaire Kikongo.";
+  "Explorez la documentation de Lexilingala : guides pour les utilisateurs, contributeurs, administrateurs et développeurs du dictionnaire Lingala.";
 
 // JSON-LD simple pour la page de doc
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Documentation Lexikongo',
+  name: 'Documentation Lexilingala',
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/documentation',
+  url: 'https://lexilingala.vercel.app/documentation',
   inLanguage: 'fr',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
   },
 };
 
@@ -238,7 +238,7 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, documentation, guide utilisateur, contributeur, administrateur, développeur, dictionnaire Kikongo',
+        'Lexilingala, documentation, guide utilisateur, contributeur, administrateur, développeur, dictionnaire Lingala',
     },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
@@ -246,13 +246,13 @@ useHead({
     { property: 'og:type', content: 'website' },
     {
       property: 'og:url',
-      content: 'https://www.lexikongo.fr/documentation',
+      content: 'https://lexilingala.vercel.app/documentation',
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/documentation',
+      href: 'https://lexilingala.vercel.app/documentation',
     },
   ],
   script: [

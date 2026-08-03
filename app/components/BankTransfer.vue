@@ -69,7 +69,7 @@ const copiedKey = ref('');
 const copiedMessage = ref('');
 
 const afterTransferHtml = computed(() => {
-  const email = 'info@lexikongo.fr';
+  const email = 'info@lexilingala.fr';
   // on remplace {email} dans la string par le lien mailto
   const template = t('contribute.bank.afterTransfer').replace(
     '{email}',

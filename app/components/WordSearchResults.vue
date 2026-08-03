@@ -5,7 +5,7 @@
       <table
         class="table table-hover"
         role="table"
-        aria-label="Résultats de recherche pour les mots en Kikongo"
+        aria-label="Résultats de recherche pour les mots en lingala"
       >
         <thead>
           <tr>

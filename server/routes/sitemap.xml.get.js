@@ -17,7 +17,7 @@ function escapeXml(value) {
 export default defineEventHandler((event) => {
   const config = useRuntimeConfig();
   const baseUrl =
-    (config.public && config.public.siteUrl) || "https://lexikongo.fr";
+    (config.public && config.public.siteUrl) || "https://lexilingala.vercel.app";
 
   const routes = Array.isArray(sitemapEntries) ? sitemapEntries : [];
 

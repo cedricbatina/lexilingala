@@ -48,7 +48,7 @@
       class="lk-search-actions__btn lk-search-actions__btn--success-outline"
     >
       <i class="fas fa-hands-helping" aria-hidden="true"></i>
-      <span>Contribuer sur Lexikongo</span>
+      <span>Contribuer sur Lexilingala</span>
     </NuxtLink>
 
     <NuxtLink

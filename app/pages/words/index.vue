@@ -19,7 +19,7 @@
       <template #meta>
         <p class="lk-hero-meta">
           <i class="fas fa-language" aria-hidden="true"></i>
-          <span>Kikongo · Français · Anglais · Phonétique</span>
+          <span>Lingala · Français · Anglais · Phonétique</span>
         </p>
       </template>
 
@@ -99,42 +99,42 @@ const secondaryCta = computed(() => ({
 // SEO
 const seoTitle =
   t('words.meta.title') ||
-  'Lexikongo - Découvrez et explorez les mots en Kikongo';
+  'Lexilingala - Découvrez et explorez les mots en Lingala';
 const seoDescription =
   t('words.meta.description') ||
-  "Explorez le lexique des mots en Kikongo avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais.";
+  "Explorez le lexique des mots en Lingala avec leurs pluriels, transcriptions phonétiques et traductions en français et en anglais.";
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Liste des mots en Kikongo | Lexikongo',
+  name: 'Liste des mots en Lingala | Lexilingala',
   description:
-    'Explorez la liste des mots en Kikongo avec leurs traductions en français et en anglais, ainsi que leur phonétique.',
-  url: 'https://www.lexikongo.fr/words',
+    'Explorez la liste des mots en Lingala avec leurs traductions en français et en anglais, ainsi que leur phonétique.',
+  url: 'https://lexilingala.vercel.app/words',
   inLanguage: 'fr',
-  image: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+  image: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
     logo: {
       '@type': 'ImageObject',
-      url: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      url: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
       width: 200,
       height: 200,
     },
   },
   about: {
     '@type': 'Thing',
-    name: 'Kikongo Language',
+    name: 'Lingala Language',
     sameAs: [
-      'https://en.wikipedia.org/wiki/Kikongo',
-      'https://fr.wikipedia.org/wiki/Kikongo',
+      'https://en.wikipedia.org/wiki/Lingala',
+      'https://fr.wikipedia.org/wiki/Lingala',
     ],
   },
   potentialAction: {
     '@type': 'SearchAction',
-    target: 'https://www.lexikongo.fr/search?q={search_term_string}',
+    target: 'https://lexilingala.vercel.app/search?q={search_term_string}',
     'query-input': 'required name=search_term_string',
   },
 };
@@ -146,30 +146,30 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Kikongo, dictionnaire Kikongo, mots en Kikongo, traduction Kikongo, langue africaine, lexique, Congo, culture africaine, étymologie Kikongo, mots, verbes, linguistique, traduction, français, anglais, patrimoine linguistique',
+        'Lingala, dictionnaire Lingala, mots en Lingala, traduction Lingala, langue africaine, lexique, Congo, culture africaine, étymologie Lingala, mots, verbes, linguistique, traduction, français, anglais, patrimoine linguistique',
     },
-    { name: 'author', content: 'Lexikongo' },
+    { name: 'author', content: 'Lexilingala' },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
     { property: 'og:description', content: seoDescription },
     {
       property: 'og:image',
-      content: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      content: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
     },
-    { property: 'og:url', content: 'https://www.lexikongo.fr/words' },
+    { property: 'og:url', content: 'https://lexilingala.vercel.app/words' },
     { property: 'og:type', content: 'website' },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: seoTitle },
     { name: 'twitter:description', content: seoDescription },
     {
       name: 'twitter:image',
-      content: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      content: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/words',
+      href: 'https://lexilingala.vercel.app/words',
     },
   ],
   script: [

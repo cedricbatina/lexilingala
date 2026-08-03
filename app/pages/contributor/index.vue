@@ -9,7 +9,7 @@
       :title="heroTitle"
       :description="tt(
         'contrib.dashboard.hero.description',
-        'Proposez de nouveaux mots, verbes et expressions en kikongo et suivez vos contributions.'
+        'Proposez de nouveaux mots, verbes et expressions en Lingala et suivez vos contributions.'
       )"
       :side-aria-label="tt(
         'contrib.dashboard.hero.sideAria',
@@ -69,7 +69,7 @@
             class="contrib-hero-card contrib-hero-card--muted"
             :aria-label="tt(
               'contrib.dashboard.hero.actionsAria',
-              'Actions rapides Lexikongo'
+              'Actions rapides Lexilingala'
             )"
           >
             <LkActionsBar />
@@ -104,7 +104,7 @@
             {{
               tt(
                 'contrib.dashboard.actions.intro',
-                'Choisissez ce que vous souhaitez proposer ou améliorer sur Lexikongo.'
+                'Choisissez ce que vous souhaitez proposer ou améliorer sur Lexilingala.'
               )
             }}
           </p>
@@ -123,7 +123,7 @@
               {{
                 tt(
                   'contrib.dashboard.actions.words.text',
-                  'Ajoutez un nouveau mot en kikongo avec sa traduction et sa phonétique.'
+                  'Ajoutez un nouveau mot en Lingala avec sa traduction et sa phonétique.'
                 )
               }}
             </p>
@@ -371,7 +371,7 @@ const user = computed(() => authStore.user || {});
 const displayName = computed(
   () =>
     user.value.username ||
-    tt('contrib.dashboard.summary.fallbackName', 'Contributeur Lexikongo')
+    tt('contrib.dashboard.summary.fallbackName', 'Contributeur Lexilingala')
 );
 
 const createdAtDisplay = computed(() => {
@@ -409,25 +409,25 @@ useSeoMeta({
   title: () =>
     tt(
       'contrib.dashboard.seo.title',
-      'Espace contributeur – Lexikongo'
+      'Espace contributeur – Lexilingala'
     ),
   description: () =>
     tt(
       'contrib.dashboard.seo.description',
-      'Proposez et suivez vos contributions dans le dictionnaire kikongo Lexikongo.'
+      'Proposez et suivez vos contributions dans le dictionnaire Lingala Lexilingala.'
     ),
   ogTitle: () =>
     tt(
       'contrib.dashboard.seo.title',
-      'Espace contributeur – Lexikongo'
+      'Espace contributeur – Lexilingala'
     ),
   ogDescription: () =>
     tt(
       'contrib.dashboard.seo.description',
-      'Proposez et suivez vos contributions dans le dictionnaire kikongo Lexikongo.'
+      'Proposez et suivez vos contributions dans le dictionnaire Lingala Lexilingala.'
     ),
   ogType: 'website',
-  ogSiteName: 'Lexikongo',
+  ogSiteName: 'Lexilingala',
   robots: 'noindex, nofollow, noimageindex',
 });
 </script>

@@ -59,18 +59,18 @@
           id="doc-contrib-intro-title"
           class="lk-doc-section__title"
         >
-          Rejoignez la communauté Lexikongo
+          Rejoignez la communauté Lexilingala
         </h2>
       </header>
 
       <p class="lk-doc-paragraph">
         Devenez un acteur clé dans la préservation et la promotion de la langue
-        Kikongo. Enrichissez notre lexique, partagez vos connaissances et
+        Lingala. Enrichissez notre lexique, partagez vos connaissances et
         participez à ce projet unique pour préserver un patrimoine culturel
         inestimable.
       </p>
       <p class="lk-doc-paragraph">
-        Le Kikongo, une langue bantu parlée par des millions de personnes, est
+        Le Lingala, une langue bantu parlée par des millions de personnes, est
         riche de plus de <strong>350&nbsp;000 mots et verbes</strong>. Ce
         lexique a un immense potentiel pour enrichir l’éducation, les sciences
         et les arts. Ensemble, transformons cette vision en réalité.
@@ -92,7 +92,7 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        En rejoignant Lexikongo, vous devenez une pièce essentielle dans la
+        En rejoignant Lexilingala, vous devenez une pièce essentielle dans la
         sauvegarde d’une langue qui incarne l’histoire, la culture et
         l’identité d’un peuple. Contribuer, c’est&nbsp;:
       </p>
@@ -100,13 +100,13 @@
       <ul class="lk-doc-list">
         <li>
           <strong>Préserver un trésor linguistique :</strong>
-          la langue Kikongo est bien plus qu’un moyen de communication. Elle
+          la langue Lingala est bien plus qu’un moyen de communication. Elle
           porte en elle des valeurs, des philosophies et des expressions
           uniques.
         </li>
         <li>
           <strong>Créer des mots modernes :</strong>
-          grâce à la logique et à la structure du Kikongo, nous pouvons créer
+          grâce à la logique et à la structure du Lingala, nous pouvons créer
           des mots pour des concepts modernes en science, technologie et
           éducation.
         </li>
@@ -118,7 +118,7 @@
       </ul>
 
       <p class="lk-doc-paragraph">
-        Imaginez un monde où le Kikongo est enseigné dans les écoles, utilisé
+        Imaginez un monde où le Lingala est enseigné dans les écoles, utilisé
         dans les innovations technologiques et reconnu internationalement. Ce
         rêve commence avec vos contributions.
       </p>
@@ -139,16 +139,16 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Lexikongo n’est pas une simple plateforme numérique, mais une mission
+        Lexilingala n’est pas une simple plateforme numérique, mais une mission
         qui vise à préserver et à moderniser l’une des langues les plus riches
-        et anciennes d’Afrique&nbsp;: le Kikongo. En soutenant ce projet, vous
+        et anciennes d’Afrique&nbsp;: le Lingala. En soutenant ce projet, vous
         jouez un rôle actif dans&nbsp;:
       </p>
 
       <ul class="lk-doc-list">
         <li>
           <strong>Préserver le patrimoine linguistique :</strong>
-          le Kikongo, avec ses plus de <strong>350&nbsp;000 mots et verbes</strong>,
+          le Lingala, avec ses plus de <strong>350&nbsp;000 mots et verbes</strong>,
           est une langue en danger face à l’érosion culturelle. Chaque
           contribution aide à documenter et préserver ce trésor inestimable.
         </li>
@@ -156,13 +156,13 @@
           <strong>Favoriser l’éducation et la recherche :</strong>
           votre soutien permet de créer des outils modernes pour l’enseignement,
           comme des cours interactifs, des guides d’apprentissage et des
-          lexiques numériques multilingues (Kikongo–Français–Anglais).
+          lexiques numériques multilingues (Lingala–Français–Anglais).
         </li>
         <li>
           <strong>Créer une langue vivante et moderne :</strong>
           aidez-nous à introduire de nouveaux mots pour parler des sciences, de
           la technologie et des concepts modernes, tout en respectant la
-          structure du Kikongo classique.
+          structure du Lingala classique.
         </li>
         <li>
           <strong>Inspirer les générations futures :</strong>
@@ -189,19 +189,19 @@
 
       <p class="lk-doc-paragraph">
         Pour garantir la qualité de notre base de données, voici les prérequis
-        pour rejoindre Lexikongo&nbsp;:
+        pour rejoindre Lexilingala&nbsp;:
       </p>
 
       <ul class="lk-doc-list">
         <li>
           <strong>Connaissances linguistiques :</strong>
-          avoir une maîtrise de base du Kikongo ou suivre le cours&nbsp;:
+          avoir une maîtrise de base du Lingala ou suivre le cours&nbsp;:
           <a
-            href="https://longoka.fr/course/apprenez-les-bases-du-kikongo-classique/"
+            href="https://longoka.fr/course/apprenez-les-bases-du-Lingala-classique/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Apprenez les bases du Kikongo classique
+            Apprenez les bases du Lingala classique
           </a>.
         </li>
         <li>
@@ -219,8 +219,8 @@
           <br />
           <span class="lk-doc-paragraph">
             Vous pouvez également envoyer un email à&nbsp;:
-            <a href="mailto:contact@lexikongo.fr" class="email-link">
-              contact@lexikongo.fr
+            <a href="mailto:contact@lexilingala.fr" class="email-link">
+              contact@lexilingala.fr
             </a>
           </span>
         </li>
@@ -247,7 +247,7 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Contribuer à Lexikongo est un processus simple et structuré&nbsp;:
+        Contribuer à Lexilingala est un processus simple et structuré&nbsp;:
       </p>
 
       <ol class="lk-doc-list lk-doc-list--ordered">
@@ -255,7 +255,7 @@
           <strong>Inscrivez-vous :</strong>
           créez un compte sur notre plateforme
           <NuxtLink to="/register">
-            Lexikongo
+            Lexilingala
           </NuxtLink>.
         </li>
         <li>
@@ -305,9 +305,9 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Imaginez une plateforme où le Kikongo devient une langue centrale pour
+        Imaginez une plateforme où le Lingala devient une langue centrale pour
         l’éducation, la recherche et la culture. Imaginez des étudiants
-        apprenant à coder, à innover, à enseigner les sciences en Kikongo. C’est
+        apprenant à coder, à innover, à enseigner les sciences en Lingala. C’est
         une vision ambitieuse, mais réalisable grâce à votre soutien.
       </p>
       <p class="lk-doc-paragraph">
@@ -317,8 +317,8 @@
         investissement dans l’avenir d’une culture millénaire.
       </p>
       <p class="lk-doc-paragraph">
-        Lexikongo aspire à devenir une plateforme révolutionnaire pour les
-        apprenants, les chercheurs et les locuteurs de la langue Kikongo. Grâce
+        Lexilingala aspire à devenir une plateforme révolutionnaire pour les
+        apprenants, les chercheurs et les locuteurs de la langue Lingala. Grâce
         à vos contributions, nous pouvons&nbsp;:
       </p>
       <ul class="lk-doc-list">
@@ -360,7 +360,7 @@
           pour nous soutenir.
         </li>
         <li>
-          <strong>Partager Lexikongo :</strong>
+          <strong>Partager Lexilingala :</strong>
           faites connaître notre plateforme à votre entourage et sur vos réseaux
           sociaux.
         </li>
@@ -372,13 +372,13 @@
 
       <div
         class="lk-contrib-cta"
-        aria-label="Autres façons de contribuer à Lexikongo"
+        aria-label="Autres façons de contribuer à Lexilingala"
       >
         <h3 class="lk-contrib-cta__title">
           Autres formes de contribution
         </h3>
         <p class="lk-doc-paragraph">
-          Il existe plusieurs façons de soutenir Lexikongo :
+          Il existe plusieurs façons de soutenir Lexilingala :
         </p>
 
         <div class="lk-contrib-cta__actions">
@@ -387,7 +387,7 @@
             class="lk-btn lk-btn--primary"
           >
             <i class="fas fa-hand-holding-usd" aria-hidden="true"></i>
-            <span>Faire un don à Lexikongo</span>
+            <span>Faire un don à Lexilingala</span>
           </NuxtLink>
 
           <NuxtLink
@@ -409,7 +409,7 @@
 
         <p class="lk-doc-paragraph">
           Votre contribution, qu’elle soit financière ou intellectuelle, est
-          précieuse pour bâtir un futur où le Kikongo est à la fois préservé et
+          précieuse pour bâtir un futur où le Lingala est à la fois préservé et
           modernisé.
         </p>
       </div>
@@ -444,13 +444,13 @@
         <li>
           <strong>Production de contenu éducatif :</strong>
           développement de cours, guides, vidéos et autres supports
-          pédagogiques pour promouvoir l’apprentissage du Kikongo.
+          pédagogiques pour promouvoir l’apprentissage du Lingala.
         </li>
         <li>
           <strong>Extension linguistique :</strong>
           ajout de dialectes, de nouvelles langues africaines, de traductions
           dans d’autres langues, pour enrichir le réseau linguistique de
-          Lexikongo.
+          Lexilingala.
         </li>
         <li>
           <strong>Formation et soutien des contributeurs :</strong>
@@ -480,15 +480,15 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Notre vision dépasse la préservation linguistique. Lexikongo ambitionne
-        de devenir une plateforme où le Kikongo est utilisé pour enseigner,
+        Notre vision dépasse la préservation linguistique. Lexilingala ambitionne
+        de devenir une plateforme où le Lingala est utilisé pour enseigner,
         communiquer et innover. Grâce à votre soutien, nous pourrons construire
         une base de données dynamique et accessible, tout en inspirant les
         générations futures à embrasser cette langue unique.
       </p>
       <p class="lk-doc-paragraph">
         Rejoignez-nous dans ce voyage fascinant, où chaque contribution
-        rapproche le Kikongo d’une place centrale dans le monde numérique.
+        rapproche le Lingala d’une place centrale dans le monde numérique.
       </p>
     </section>
   </main>
@@ -521,25 +521,25 @@ const secondaryCta = computed(() => ({
 
 const seoTitle =
   t('docContrib.meta.title') ||
-  'Rejoignez la communauté – Contributeurs Lexikongo';
+  'Rejoignez la communauté – Contributeurs Lexilingala';
 const seoDescription =
   t('docContrib.meta.description') ||
-  "Devenez contributeur Lexikongo pour enrichir le lexique Kikongo, préserver cette langue unique et participer à un projet culturel et éducatif ambitieux.";
+  "Devenez contributeur Lexilingala pour enrichir le lexique Lingala, préserver cette langue unique et participer à un projet culturel et éducatif ambitieux.";
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Rejoignez la communauté – Contributeurs de Lexikongo',
+  name: 'Rejoignez la communauté – Contributeurs de Lexilingala',
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/documentation/for-contributors',
+  url: 'https://lexilingala.vercel.app/documentation/for-contributors',
   inLanguage: 'fr',
-  image: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+  image: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
+    name: 'Lexilingala',
     logo: {
       '@type': 'ImageObject',
-      url: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      url: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
       width: 200,
       height: 200,
     },
@@ -547,8 +547,8 @@ const jsonLd = {
   mainEntity: {
     '@type': 'CreativeWork',
     headline:
-      "Rejoignez Lexikongo – Participez à la préservation et à l’enrichissement du lexique Kikongo",
-    text: 'Découvrez comment rejoindre notre communauté de contributeurs et aider à préserver la langue Kikongo. Devenez un acteur clé dans la création d’une ressource linguistique et culturelle inestimable.',
+      "Rejoignez Lexilingala – Participez à la préservation et à l’enrichissement du lexique Lingala",
+    text: 'Découvrez comment rejoindre notre communauté de contributeurs et aider à préserver la langue Lingala. Devenez un acteur clé dans la création d’une ressource linguistique et culturelle inestimable.',
   },
 };
 
@@ -559,22 +559,22 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, contributeurs, langue Kikongo, préservation linguistique, lexique Kikongo, culture africaine, langue africaine, communauté linguistique',
+        'Lexilingala, contributeurs, langue Lingala, préservation linguistique, lexique Lingala, culture africaine, langue africaine, communauté linguistique',
     },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
     {
       property: 'og:description',
       content:
-        'Participez activement à la préservation de la langue Kikongo en rejoignant notre communauté de contributeurs passionnés.',
+        'Participez activement à la préservation de la langue Lingala en rejoignant notre communauté de contributeurs passionnés.',
     },
     {
       property: 'og:image',
-      content: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      content: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
     },
     {
       property: 'og:url',
-      content: 'https://www.lexikongo.fr/documentation/for-contributors',
+      content: 'https://lexilingala.vercel.app/documentation/for-contributors',
     },
     { property: 'og:type', content: 'website' },
     { name: 'twitter:card', content: 'summary_large_image' },
@@ -582,17 +582,17 @@ useHead({
     {
       name: 'twitter:description',
       content:
-        "Découvrez comment contribuer à Lexikongo pour enrichir le lexique Kikongo, préserver cette langue unique et participer à un projet culturel ambitieux.",
+        "Découvrez comment contribuer à Lexilingala pour enrichir le lexique Lingala, préserver cette langue unique et participer à un projet culturel ambitieux.",
     },
     {
       name: 'twitter:image',
-      content: 'https://www.lexikongo.fr/images/text_logo@1x.webp',
+      content: 'https://lexilingala.vercel.app/images/text_logo@1x.webp',
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/documentation/for-contributors',
+      href: 'https://lexilingala.vercel.app/documentation/for-contributors',
     },
   ],
   script: [

@@ -409,10 +409,10 @@ const search = ref('');
 useSeoMeta({
   title: () =>
     t('contributor.submissions.meta.title') ||
-    'Espace contributeur · Soumissions – Lexikongo',
+    'Espace contributeur · Soumissions – Lexilingala',
   description: () =>
     t('contributor.submissions.meta.description') ||
-    'Consultez l’historique de vos soumissions de mots et de verbes en kikongo.',
+    'Consultez l’historique de vos soumissions de mots et de verbes en Lingala.',
   ogTitle: () =>
     t('contributor.submissions.meta.ogTitle') ||
     t('contributor.submissions.meta.title'),

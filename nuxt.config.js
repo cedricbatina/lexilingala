@@ -76,10 +76,10 @@ export default defineNuxtConfig({
     // publiques (exposées au client)
     public: {
       siteUrl: SITE_URL,
-      siteName: process.env.NUXT_PUBLIC_SITE_NAME || "Lexikongo",
+      siteName: process.env.NUXT_PUBLIC_SITE_NAME || "Lexilingala",
       siteDescription:
         process.env.NUXT_PUBLIC_SITE_DESC ||
-        "Dictionnaire Kikongo · FR/EN & phonétique",
+        "Dictionnaire Lingala · FR/EN & phonétique",
       defaultLocale: process.env.NUXT_PUBLIC_DEFAULT_LOCALE || "fr",
 
       // Paiements
@@ -145,8 +145,8 @@ export default defineNuxtConfig({
     registerType: "autoUpdate",
     includeAssets: ["icon.svg", "apple-touch-icon.png", "pwa-maskable.png"],
     manifest: {
-      name: "Lexikongo",
-      short_name: "Lexikongo",
+      name: "Lexilingala",
+      short_name: "Lexilingala",
       description: "Dictionnaire Lingala — Français/Anglais & phonétique",
       theme_color: "#0f766e",
       background_color: "#ffffff",

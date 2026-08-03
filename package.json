@@ -1,5 +1,5 @@
 {
-  "name": "lexikongo-fr-en-dictionnary",
+  "name": "lexilingala-app",
   "type": "module",
   "private": true,
   "engines": {
@@ -12,6 +12,9 @@
   "postinstall": "nuxt prepare",
 
   "generate:sitemap": "node scripts/generate-sitemap-lexikongo.cjs",
+
+  "import:lingala:candidates": "node scripts/lingala-ocr-parse-candidates.mjs",
+  "import:lingala:daily": "node scripts/lingala-daily-submit.mjs",
 
   "build": "npm run generate:sitemap && nuxt build"
 }

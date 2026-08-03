@@ -17,7 +17,7 @@
           {{
             tt(
               'auth.register.subtitle',
-              "Rejoignez Lexikongo pour contribuer au dictionnaire Kikongo."
+              "Rejoignez Lexilingala pour contribuer au dictionnaire Lingala."
             )
           }}
         </p>

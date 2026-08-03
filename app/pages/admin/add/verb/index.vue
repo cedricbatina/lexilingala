@@ -4,7 +4,7 @@
     <LkPageHero
       id="admin-add-verb-title"
       :eyebrow="t('details.verb.label') || 'Verbe'"
-      :title="t('admin.verb.add.title') || 'Ajouter un verbe en kikongo'"
+      :title="t('admin.verb.add.title') || 'Ajouter un verbe en Lingala'"
       :description="t('admin.verb.add.subtitle') || fallbackSubtitle"
       :side-aria-label="t('pageHero.sideAria')"
       :show-last-expressions="false"
@@ -42,10 +42,10 @@
       </header>
 
       <form class="admin-edit-form" @submit.prevent="onSubmit">
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="admin-edit-fieldset">
           <legend>
-            {{ t('admin.verb.add.legendKikongo') || (t('details.common.kikongoData') || 'Données en kikongo') }}
+            {{ t('admin.verb.add.legendLingala') || (t('details.common.LingalaData') || 'Données en Lingala') }}
           </legend>
 
           <!-- Infinitif (sans "ku") -->
@@ -214,15 +214,15 @@ const error = ref('');
 const success = ref('');
 
 const fallbackSubtitle =
-  'Ajoutez un nouveau verbe en kikongo avec sa phonétique et ses traductions en français et en anglais.';
+  'Ajoutez un nouveau verbe en Lingala avec sa phonétique et ses traductions en français et en anglais.';
 
 useSeoMeta({
   title: () =>
     t('admin.verb.add.seoTitle') ||
-    'Admin · Ajouter un verbe en kikongo – Lexikongo',
+    'Admin · Ajouter un verbe en Lingala – Lexilingala',
   description: () =>
     t('admin.verb.add.seoDescription') ||
-    'Tableau de bord admin · ajout d’un verbe en kikongo (infinitif, phonétique, traductions).',
+    'Tableau de bord admin · ajout d’un verbe en Lingala (infinitif, phonétique, traductions).',
 });
 
 /**

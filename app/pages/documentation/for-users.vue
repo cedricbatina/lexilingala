@@ -29,7 +29,7 @@
 
           <section
             class="lk-user-side"
-            aria-label="Espace utilisateur Lexikongo"
+            aria-label="Espace utilisateur Lexilingala"
           >
             <h2 class="lk-user-side__title">
               <i class="fas fa-user" aria-hidden="true"></i>
@@ -72,13 +72,13 @@
           id="doc-users-intro-title"
           class="lk-doc-section__title"
         >
-          Guide des utilisateurs Lexikongo
+          Guide des utilisateurs Lexilingala
         </h2>
       </header>
 
       <p class="lk-doc-paragraph">
-        Lexikongo est une plateforme accessible à tous pour consulter un
-        lexique trilingue en Kikongo, Français et Anglais. Que vous soyez
+        Lexilingala est une plateforme accessible à tous pour consulter un
+        lexique trilingue en Lingala, Français et Anglais. Que vous soyez
         simple visiteur, apprenant, enseignant ou passionné de langues, ce
         guide décrit les fonctionnalités disponibles en fonction de votre type
         de compte.
@@ -105,18 +105,18 @@
 
       <ul class="lk-doc-list">
         <li>
-          Consulter le lexique pour explorer les mots et les verbes en Kikongo
+          Consulter le lexique pour explorer les mots et les verbes en Lingala
           ainsi que leurs traductions en français et en anglais.
         </li>
         <li>
           Utiliser la recherche pour trouver des expressions, découvrir de
-          nouveaux termes et enrichir leur connaissance du Kikongo.
+          nouveaux termes et enrichir leur connaissance du Lingala.
         </li>
       </ul>
 
       <p class="lk-doc-paragraph">
         L’accès à ces fonctionnalités ne nécessite pas d’inscription&nbsp;:
-        Lexikongo reste ouvert à tous ceux qui souhaitent découvrir la langue
+        Lexilingala reste ouvert à tous ceux qui souhaitent découvrir la langue
         et la culture Kongo.
       </p>
     </section>
@@ -178,7 +178,7 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Les utilisateurs peuvent également soutenir Lexikongo en
+        Les utilisateurs peuvent également soutenir Lexilingala en
         contribuant financièrement. Ces dons permettent d’améliorer
         l’application et de développer de nouvelles fonctionnalités
         (recherche avancée, outils pédagogiques, statistiques, etc.).
@@ -194,7 +194,7 @@
         </li>
         <li>
           Ou via des plateformes de type “Buy me a coffee” lorsque cela est
-          proposé par l’équipe Lexikongo.
+          proposé par l’équipe Lexilingala.
         </li>
       </ul>
 
@@ -231,21 +231,21 @@ const secondaryCta = computed(() => ({
 }));
 
 const seoTitle =
-  t('docUsers.meta.title') || 'Guide des utilisateurs – Lexikongo';
+  t('docUsers.meta.title') || 'Guide des utilisateurs – Lexilingala';
 const seoDescription =
   t('docUsers.meta.description') ||
-  "Guide pour les utilisateurs de Lexikongo : fonctionnalités disponibles avec ou sans compte, consultation du lexique et soutien au projet.";
+  "Guide pour les utilisateurs de Lexilingala : fonctionnalités disponibles avec ou sans compte, consultation du lexique et soutien au projet.";
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Guide des utilisateurs – Lexikongo',
+  name: 'Guide des utilisateurs – Lexilingala',
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/documentation/for-users',
+  url: 'https://lexilingala.vercel.app/documentation/for-users',
   inLanguage: 'fr',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
+    name: 'Lexilingala',
   },
 };
 
@@ -256,21 +256,21 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, guide utilisateur, dictionnaire Kikongo, consulter le lexique, langue Kikongo',
+        'Lexilingala, guide utilisateur, dictionnaire Lingala, consulter le lexique, langue Lingala',
     },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
     { property: 'og:description', content: seoDescription },
     {
       property: 'og:url',
-      content: 'https://www.lexikongo.fr/documentation/for-users',
+      content: 'https://lexilingala.vercel.app/documentation/for-users',
     },
     { property: 'og:type', content: 'article' },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/documentation/for-users',
+      href: 'https://lexilingala.vercel.app/documentation/for-users',
     },
   ],
   script: [

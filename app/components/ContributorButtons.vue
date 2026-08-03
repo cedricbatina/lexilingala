@@ -3,7 +3,7 @@
   <div
     v-if="isContributor"
     class="lk-actions"
-    aria-label="Actions contributeur Lexikongo"
+    aria-label="Actions contributeur Lexilingala"
   >
     <button
       type="button"

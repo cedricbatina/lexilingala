@@ -1,0 +1,2144 @@
+{
+  "generated_at": "2026-08-03T10:15:59.571Z",
+  "product": "lexilingala",
+  "mode": "dry-run",
+  "apply": false,
+  "hold_infomaniak": true,
+  "pages": [
+    "063",
+    "064",
+    "065",
+    "066"
+  ],
+  "counts": {
+    "candidates": 145,
+    "pages_ok": 4
+  },
+  "reports": [
+    {
+      "page": 63,
+      "candidates": 30,
+      "chars": 1113
+    },
+    {
+      "page": 64,
+      "candidates": 35,
+      "chars": 1594
+    },
+    {
+      "page": 65,
+      "candidates": 39,
+      "chars": 1482
+    },
+    {
+      "page": 66,
+      "candidates": 41,
+      "chars": 1319
+    }
+  ],
+  "candidates": [
+    {
+      "source_page": 63,
+      "headword_fr": "abaisser",
+      "gloss_fr": ". faire descendre, sunisa, kitisa.",
+      "ln_candidates": [
+        "sunisa",
+        "kitisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abaisser (s’)",
+      "gloss_fr": ". suna, kita. : ‘",
+      "ln_candidates": [
+        "suna",
+        "kita"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abandonner",
+      "gloss_fr": "lv. a. quitter, laisser; tika; renoncer a : ila.",
+      "ln_candidates": [
+        "tika",
+        "ila"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abattre",
+      "gloss_fr": ". jeter par terre : bwaka o nse;",
+      "ln_candidates": [
+        "jeter",
+        "terre",
+        "bwaka",
+        "nse"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abattre",
+      "gloss_fr": "d’un coup de hache : kwete; faire crouler : .kwisa, , kitisa; démolir : tongola,kakola;",
+      "ln_candidates": [
+        "kwete",
+        "kwisa",
+        "kitisa",
+        "molir",
+        "tongola",
+        "kakola"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "tuer",
+      "gloss_fr": ": boma.",
+      "ln_candidates": [
+        "boma"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abattre (s’)",
+      "gloss_fr": ", kwa, kita.",
+      "ln_candidates": [
+        "kwa",
+        "kita"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abcés",
+      "gloss_fr": "n. monkole, litutu.",
+      "ln_candidates": [
+        "monkole",
+        "litutu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abeille",
+      "gloss_fr": "n. mondjoi.",
+      "ln_candidates": [
+        "mondjoi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abhorrer",
+      "gloss_fr": ". lyina.",
+      "ln_candidates": [
+        "lyina"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abime",
+      "gloss_fr": "in. libela.",
+      "ln_candidates": [
+        "libela"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abimer",
+      "gloss_fr": ". gdter : bebisa; briser, détruire :  : boma.",
+      "ln_candidates": [
+        "gdter",
+        "bebisa",
+        "truire",
+        "boma"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abimer (s’)",
+      "gloss_fr": ", se giter : beba; se briser, étre",
+      "ln_candidates": [
+        "giter",
+        "beba",
+        "tre"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "étruit",
+      "gloss_fr": ": wa.",
+      "ln_candidates": [
+        "wa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abolir",
+      "gloss_fr": ". boma, longola, limbisa, bungisa.",
+      "ln_candidates": [
+        "boma",
+        "longola",
+        "limbisa",
+        "bungisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abolir (s’)",
+      "gloss_fr": ". wa, longwa, limba, bunga.",
+      "ln_candidates": [
+        "wa",
+        "longwa",
+        "limba",
+        "bunga"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abondamment",
+      "gloss_fr": "adv. boike, boingi.",
+      "ln_candidates": [
+        "boike",
+        "boingi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abondance",
+      "gloss_fr": "n. boike.",
+      "ln_candidates": [
+        "boike"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abondant",
+      "gloss_fr": "adj. -ike, -ingi. .",
+      "ln_candidates": [
+        "ike",
+        "ingi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abonder",
+      "gloss_fr": ". /yikana, bula.",
+      "ln_candidates": [
+        "yikana",
+        "bula"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abord (d’)",
+      "gloss_fr": "adv. yambo, na boso.",
+      "ln_candidates": [
+        "yambo",
+        "boso"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abordage",
+      "gloss_fr": "in, Bosemi.",
+      "ln_candidates": [
+        "bosemi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "aborder",
+      "gloss_fr": ". seme; faire aborder : semisa.",
+      "ln_candidates": [
+        "seme",
+        "semisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "aboutir",
+      "gloss_fr": ". koma, yetela.",
+      "ln_candidates": [
+        "koma",
+        "yetela"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "aboyer",
+      "gloss_fr": ". jgboma. :",
+      "ln_candidates": [
+        "jgboma"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abreuver",
+      "gloss_fr": ". melisa mai, noisa mai.",
+      "ln_candidates": [
+        "melisa",
+        "mai",
+        "noisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abreuver (s’)",
+      "gloss_fr": ". mela, noa mai.",
+      "ln_candidates": [
+        "mela",
+        "noa",
+        "mai"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "abroger",
+      "gloss_fr": ". v. abolir.",
+      "ln_candidates": [],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "low",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "absent",
+      "gloss_fr": "adj. il est absent : adjali te.",
+      "ln_candidates": [
+        "il",
+        "est",
+        "adjali",
+        "te"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 63,
+      "headword_fr": "absorber",
+      "gloss_fr": ". mela, 3.",
+      "ln_candidates": [
+        "mela"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "absoudre",
+      "gloss_fr": ". limbisa, bungisa.",
+      "ln_candidates": [
+        "limbisa",
+        "bungisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "abstenir (s’)",
+      "gloss_fr": ". kila -kila boli, jeiner; -kila ma-",
+      "ln_candidates": [
+        "kila",
+        "boli",
+        "jeiner",
+        "ma"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "bele",
+      "gloss_fr": ": étre sevré; -f.c. kilisa :",
+      "ln_candidates": [
+        "tre",
+        "sevr",
+        "kilisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "faire",
+      "gloss_fr": "s’abstenir; kilisa mabele : sevrer; -kilisa ekila : défendre",
+      "ln_candidates": [
+        "abstenir",
+        "kilisa",
+        "mabele",
+        "sevrer",
+        "ekila",
+        "fendre"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "un",
+      "gloss_fr": "mets, prescrire abstinence.",
+      "ln_candidates": [
+        "mets",
+        "prescrire",
+        "abstinence"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "abuser",
+      "gloss_fr": ". tromper, djimba, kosa.",
+      "ln_candidates": [
+        "tromper",
+        "djimba",
+        "kosa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accepter",
+      "gloss_fr": ". prendre, kamata, kwa; recevoir : kula, djwa; croire : yamba.",
+      "ln_candidates": [
+        "prendre",
+        "kamata",
+        "kwa",
+        "recevoir",
+        "kula",
+        "djwa",
+        "croire",
+        "yamba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accommoder",
+      "gloss_fr": ". jajuster, arranger : bongisa, yenge- binya, longibinya.",
+      "ln_candidates": [
+        "jajuster",
+        "arranger",
+        "bongisa",
+        "yenge",
+        "binya",
+        "longibinya"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accompagner",
+      "gloss_fr": "v..a. aller é compagnie : kende elongo : (na...); -un chant : yembisa.",
+      "ln_candidates": [
+        "aller",
+        "compagnie",
+        "kende",
+        "elongo",
+        "chant",
+        "yembisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accomplir",
+      "gloss_fr": ". Jachever : shilisa; s’- : . shila.",
+      "ln_candidates": [
+        "jachever",
+        "shilisa",
+        "shila"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accordéon",
+      "gloss_fr": "n. endanda, nkosi.",
+      "ln_candidates": [
+        "endanda",
+        "nkosi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accorder",
+      "gloss_fr": ". Joctroyer; pese; permettre : lingisa.",
+      "ln_candidates": [
+        "joctroyer",
+        "pese",
+        "permettre",
+        "lingisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accorder (s’)",
+      "gloss_fr": ". longobana, bongo; vivre en paix : bembana.",
+      "ln_candidates": [
+        "longobana",
+        "bongo",
+        "vivre",
+        "paix",
+        "bembana"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accouchée",
+      "gloss_fr": "n. femme- : mwekele.",
+      "ln_candidates": [
+        "femme",
+        "mwekele"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accoucher",
+      "gloss_fr": "de . bota.",
+      "ln_candidates": [
+        "bota"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accoucheuse",
+      "gloss_fr": "jn. mobotisi.",
+      "ln_candidates": [
+        "jn",
+        "mobotisi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accoutumer",
+      "gloss_fr": "(s’)/. mesene.",
+      "ln_candidates": [
+        "mesene"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accrocher",
+      "gloss_fr": "v..a. kakia; s’accrocher : kakema.",
+      "ln_candidates": [
+        "kakia",
+        "accrocher",
+        "kakema"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accroitre",
+      "gloss_fr": ". Jaugmenter : bulisa, botinya; s’- (.) bula botana.",
+      "ln_candidates": [
+        "jaugmenter",
+        "bulisa",
+        "botinya",
+        "bula",
+        "botana"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accroupir (s’)",
+      "gloss_fr": ". sotoma, sondeme, sondama.",
+      "ln_candidates": [
+        "sotoma",
+        "sondeme",
+        "sondama"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accueillir",
+      "gloss_fr": ". yamba.",
+      "ln_candidates": [
+        "yamba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accumuler",
+      "gloss_fr": ". yikinia.",
+      "ln_candidates": [
+        "yikinia"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accumuler (s’)",
+      "gloss_fr": ". yikana (rac. ike).",
+      "ln_candidates": [
+        "yikana",
+        "rac",
+        "ike"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "accuser",
+      "gloss_fr": "v..a. {tuba, sangela.",
+      "ln_candidates": [
+        "tuba",
+        "sangela"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "achat",
+      "gloss_fr": "n. ndumba.",
+      "ln_candidates": [
+        "ndumba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acheter",
+      "gloss_fr": ". sumba.",
+      "ln_candidates": [
+        "sumba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acheteur",
+      "gloss_fr": "n. mosumbi.",
+      "ln_candidates": [
+        "mosumbi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acerbe",
+      "gloss_fr": "adj. nkangi, ngai.",
+      "ln_candidates": [
+        "nkangi",
+        "ngai"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "achever",
+      "gloss_fr": ". shilisa, kokisa; - quant 4 une",
+      "ln_candidates": [
+        "shilisa",
+        "kokisa",
+        "quant"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "limite",
+      "gloss_fr": ": sukisa. ;",
+      "ln_candidates": [
+        "sukisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "achever (s’)",
+      "gloss_fr": ". shila, koka; - quant & une limite : suka.",
+      "ln_candidates": [
+        "shila",
+        "koka",
+        "quant",
+        "limite",
+        "suka"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acide",
+      "gloss_fr": "adj. ngai.",
+      "ln_candidates": [
+        "ngai"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acidité",
+      "gloss_fr": "n, — bongai, nkangi.",
+      "ln_candidates": [
+        "bongai",
+        "nkangi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acquérir",
+      "gloss_fr": ". kula, djwa.",
+      "ln_candidates": [
+        "kula",
+        "djwa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 64,
+      "headword_fr": "acquitter",
+      "gloss_fr": ". -une dette : futa; -au tribunal : longisa; étre acquitté. : longa.",
+      "ln_candidates": [
+        "dette",
+        "futa",
+        "tribunal",
+        "longisa",
+        "tre",
+        "acquitt",
+        "longa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "actuellement",
+      "gloss_fr": "adv. bebe, bobo. : adolescent, n. mondjenga.",
+      "ln_candidates": [
+        "bebe",
+        "bobo",
+        "adolescent",
+        "mondjenga"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adapter",
+      "gloss_fr": ". jajuster : bongisa, longibinya;-",
+      "ln_candidates": [
+        "jajuster",
+        "bongisa",
+        "longibinya"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "appliquer",
+      "gloss_fr": ": bandja.",
+      "ln_candidates": [
+        "bandja"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adapter (s‘)",
+      "gloss_fr": ". se trouver ajuster : bongo, longo- bana; étre appliqué : bandema.",
+      "ln_candidates": [
+        "trouver",
+        "ajuster",
+        "bongo",
+        "longo",
+        "bana",
+        "tre",
+        "appliqu",
+        "bandema"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adhérer",
+      "gloss_fr": ". banda; f.c. bandja.",
+      "ln_candidates": [
+        "banda",
+        "bandja"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adjacent",
+      "gloss_fr": "© adj. bele bele na.",
+      "ln_candidates": [
+        "bele"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adopter",
+      "gloss_fr": ". ]yamba, amba.",
+      "ln_candidates": [
+        "yamba",
+        "amba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adresse",
+      "gloss_fr": "= =n. mayele, bwanya.",
+      "ln_candidates": [
+        "mayele",
+        "bwanya"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adroit",
+      "gloss_fr": "adj. na mayele, na bwanya.",
+      "ln_candidates": [
+        "mayele",
+        "bwanya"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adulte",
+      "gloss_fr": "n. mpomba (plur. : ba); mokulu. ,",
+      "ln_candidates": [
+        "mpomba",
+        "plur",
+        "ba",
+        "mokulu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adultére",
+      "gloss_fr": "n. bokali.",
+      "ln_candidates": [
+        "bokali"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "adultérin",
+      "gloss_fr": "adj. jenfant- : mbotela (pére esclave,",
+      "ln_candidates": [
+        "jenfant",
+        "mbotela",
+        "re",
+        "esclave"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "mere",
+      "gloss_fr": "libre.",
+      "ln_candidates": [
+        "libre"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affaire",
+      "gloss_fr": "n. mpo, djambi, mbembo.",
+      "ln_candidates": [
+        "mpo",
+        "djambi",
+        "mbembo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affamer",
+      "gloss_fr": ". yorisa nzala; étre- : yoka nzala, : { wa na nzula.",
+      "ln_candidates": [
+        "yorisa",
+        "nzala",
+        "tre",
+        "yoka",
+        "wa",
+        "nzula"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affermir",
+      "gloss_fr": ". kolisa, kotisa.",
+      "ln_candidates": [
+        "kolisa",
+        "kotisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affermir (s’)",
+      "gloss_fr": ". kola.",
+      "ln_candidates": [
+        "kola"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affirmer",
+      "gloss_fr": ". ndima.",
+      "ln_candidates": [
+        "ndima"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "afflger",
+      "gloss_fr": ". . faire souffrir : tumola, tungisa;",
+      "ln_candidates": [
+        "souffrir",
+        "tumola",
+        "tungisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "contrister",
+      "gloss_fr": ": yokisa mawa.",
+      "ln_candidates": [
+        "yokisa",
+        "mawa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affliger (s’)",
+      "gloss_fr": ". jyoka mawa, tunga.",
+      "ln_candidates": [
+        "jyoka",
+        "mawa",
+        "tunga"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affranchir",
+      "gloss_fr": "vy. a. quelqu’unen le rachetant : sikola.",
+      "ln_candidates": [
+        "vy",
+        "quelqu",
+        "unen",
+        "rachetant",
+        "sikola"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affreux",
+      "gloss_fr": "adj. jun étre affreux : ekanga.",
+      "ln_candidates": [
+        "jun",
+        "tre",
+        "affreux",
+        "ekanga"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "affront",
+      "gloss_fr": "n. nsoni. .",
+      "ln_candidates": [
+        "nsoni"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "agacer",
+      "gloss_fr": ". tungisa, tumola, nyokolo.",
+      "ln_candidates": [
+        "tungisa",
+        "tumola",
+        "nyokolo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "agenouiller (s’)",
+      "gloss_fr": ". djala o mabongo; umba, yumba,",
+      "ln_candidates": [
+        "djala",
+        "mabongo",
+        "umba",
+        "yumba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "kumba",
+      "gloss_fr": "mabolongo.",
+      "ln_candidates": [
+        "mabolongo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "agiter",
+      "gloss_fr": ". nyinginya; kulumba (roeren). '",
+      "ln_candidates": [
+        "nyinginya",
+        "kulumba",
+        "roeren"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "agiter (s’)",
+      "gloss_fr": ". nyingana.",
+      "ln_candidates": [
+        "nyingana"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aider",
+      "gloss_fr": ". salisa; aider 4 se rend souvent",
+      "ln_candidates": [
+        "salisa",
+        "aider",
+        "rend",
+        "souvent"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "par",
+      "gloss_fr": "la forme en isa.",
+      "ln_candidates": [
+        "forme",
+        "isa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aigle",
+      "gloss_fr": "n. — jesp. nkombe, lilelembe.",
+      "ln_candidates": [
+        "jesp",
+        "nkombe",
+        "lilelembe"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aigre",
+      "gloss_fr": "adj. jnkangi, ngai, nkali.",
+      "ln_candidates": [
+        "jnkangi",
+        "ngai",
+        "nkali"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aigreur",
+      "gloss_fr": "n. — nkangi, bongai, nkali.",
+      "ln_candidates": [
+        "nkangi",
+        "bongai",
+        "nkali"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aigu",
+      "gloss_fr": "adj. na mpia, - opotu.",
+      "ln_candidates": [
+        "mpia",
+        "opotu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aiguille",
+      "gloss_fr": "n. [nt’onga.",
+      "ln_candidates": [
+        "nt",
+        "onga"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aiguiser",
+      "gloss_fr": ". seba, (sebe, eba) étre- : .—étre aigu.",
+      "ln_candidates": [
+        "seba",
+        "sebe",
+        "eba",
+        "tre",
+        "aigu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "aile",
+      "gloss_fr": "in. lipapu, lifafu. {",
+      "ln_candidates": [
+        "lipapu",
+        "lifafu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 65,
+      "headword_fr": "ailleurs",
+      "gloss_fr": "adv. lo esika esusu. i",
+      "ln_candidates": [
+        "lo",
+        "esika",
+        "esusu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "aimer",
+      "gloss_fr": ". flinga. 4",
+      "ln_candidates": [
+        "flinga"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ainé",
+      "gloss_fr": "n. frére ainé, ainé quelc. : mpomba.",
+      "ln_candidates": [
+        "fr",
+        "re",
+        "ain",
+        "quelc",
+        "mpomba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ainsi",
+      "gloss_fr": "conj. bongo, boye.",
+      "ln_candidates": [
+        "conj",
+        "bongo",
+        "boye"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "air",
+      "gloss_fr": ": n, jen mouvement : mompepe; respi-",
+      "ln_candidates": [
+        "jen",
+        "mouvement",
+        "mompepe",
+        "respi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ration",
+      "gloss_fr": ": mpema; espace, es",
+      "ln_candidates": [
+        "mpema",
+        "espace",
+        "es"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "airs",
+      "gloss_fr": "; mouli; prendre de grands",
+      "ln_candidates": [
+        "mouli",
+        "prendre",
+        "grands"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "airs",
+      "gloss_fr": ": funda. :",
+      "ln_candidates": [
+        "funda"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "aisselle",
+      "gloss_fr": "n. — lisasamba.",
+      "ln_candidates": [
+        "lisasamba"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ajouter",
+      "gloss_fr": ". bakisa (bakia) tiya.",
+      "ln_candidates": [
+        "bakisa",
+        "bakia",
+        "tiya"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ajuster",
+      "gloss_fr": ". longibinia, yengebinia, bongisa.",
+      "ln_candidates": [
+        "longibinia",
+        "yengebinia",
+        "bongisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "albinos",
+      "gloss_fr": "n. — mbundju. .",
+      "ln_candidates": [
+        "mbundju"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "aligner",
+      "gloss_fr": "v; a. tia o molongo, longia o molongo.",
+      "ln_candidates": [
+        "tia",
+        "molongo",
+        "longia"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "aliment",
+      "gloss_fr": "n. boli, bieka.",
+      "ln_candidates": [
+        "boli",
+        "bieka"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "allaiter",
+      "gloss_fr": ". nungisa.",
+      "ln_candidates": [
+        "nungisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "aller",
+      "gloss_fr": ". kende, ke tambola.",
+      "ln_candidates": [
+        "kende",
+        "ke",
+        "tambola"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "aller (s’en)",
+      "gloss_fr": ". {kende, ke tambola.",
+      "ln_candidates": [
+        "kende",
+        "ke",
+        "tambola"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "alliance",
+      "gloss_fr": "n. deux hom. mar, a des sceurs + deux fem. mar. a des fréres mbanda. - allumer . pelisa, lolisa (moto). ; .",
+      "ln_candidates": [
+        "deux",
+        "hom",
+        "mar",
+        "sceurs",
+        "fem",
+        "fr",
+        "res",
+        "mbanda"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "allumer",
+      "gloss_fr": "(s’)) . lola.",
+      "ln_candidates": [
+        "lola"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "allumette",
+      "gloss_fr": "n. fofolo.",
+      "ln_candidates": [
+        "fofolo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amabilité",
+      "gloss_fr": "n. boboto. .",
+      "ln_candidates": [
+        "boboto"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amaigrir",
+      "gloss_fr": ". {tunga f..c. tungisa. -",
+      "ln_candidates": [
+        "tunga",
+        "tungisa"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amarrer",
+      "gloss_fr": ". kanga se trouver- : kangema,",
+      "ln_candidates": [
+        "kanga",
+        "trouver",
+        "kangema"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amas",
+      "gloss_fr": "n. - libondo.",
+      "ln_candidates": [
+        "libondo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amasser",
+      "gloss_fr": ". lyanginya. .",
+      "ln_candidates": [
+        "lyanginya"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ame",
+      "gloss_fr": "in. molimo.",
+      "ln_candidates": [
+        "molimo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amender",
+      "gloss_fr": ". pamela.",
+      "ln_candidates": [
+        "pamela"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amener",
+      "gloss_fr": ". yela, kamba tirer 4 soi : benda.",
+      "ln_candidates": [
+        "yela",
+        "kamba",
+        "tirer",
+        "soi",
+        "benda"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amer",
+      "gloss_fr": "adj. bololo, na ou - a bololo.",
+      "ln_candidates": [
+        "bololo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amertume",
+      "gloss_fr": "n. bololo. :",
+      "ln_candidates": [
+        "bololo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ami",
+      "gloss_fr": "n. ndeko, koi.",
+      "ln_candidates": [
+        "ndeko",
+        "koi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amiable",
+      "gloss_fr": "n. na boboto.",
+      "ln_candidates": [
+        "boboto"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amitié",
+      "gloss_fr": "n. bondeko. ,",
+      "ln_candidates": [
+        "bondeko"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ancre",
+      "gloss_fr": "n. longo pl. ndjongo.",
+      "ln_candidates": [
+        "longo",
+        "pl",
+        "ndjongo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amont (en)",
+      "gloss_fr": "adv. o likolo.",
+      "ln_candidates": [
+        "likolo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amour",
+      "gloss_fr": "in. bolingo.",
+      "ln_candidates": [
+        "bolingo"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "amputer",
+      "gloss_fr": "vy. a, tena, kata.",
+      "ln_candidates": [
+        "vy",
+        "tena",
+        "kata"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "an",
+      "gloss_fr": "n. felanga, mobu. ,",
+      "ln_candidates": [
+        "felanga",
+        "mobu"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ananas",
+      "gloss_fr": "in. ananasi.",
+      "ln_candidates": [
+        "ananasi"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ancétres",
+      "gloss_fr": "n. pl. bankoko.",
+      "ln_candidates": [
+        "pl",
+        "bankoko"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "ancien",
+      "gloss_fr": ": -a kala kala.",
+      "ln_candidates": [
+        "kala"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "source_page": 66,
+      "headword_fr": "anciennement",
+      "gloss_fr": ": kala kala.",
+      "ln_candidates": [
+        "kala"
+      ],
+      "en_proposal": null,
+      "pt_proposal": null,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    }
+  ]
+}

@@ -61,10 +61,10 @@
         class="lk-contrib-form"
         @submit.prevent="onSubmit"
       >
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="lk-contrib-fieldset">
           <legend class="lk-contrib-legend">
-            {{ t('contributor.addWord.sections.kikongo') || t('details.common.kikongoData') }}
+            {{ t('contributor.addWord.sections.Lingala') || t('details.common.kikongoData') }}
           </legend>
 
           <!-- Singulier -->
@@ -89,7 +89,7 @@
             <p class="lk-contrib-hint">
               {{
                 t('contributor.addWord.hints.singular')
-                  || 'Le mot au singulier, tel qu’il est utilisé en kikongo.'
+                  || 'Le mot au singulier, tel qu’il est utilisé en Lingala.'
               }}
             </p>
           </div>
@@ -618,10 +618,10 @@ const baseVerbSearch = ref('');
 useSeoMeta({
   title: () =>
     t('contributor.addWord.meta.title') ||
-    'Contributeur · Proposer un mot en kikongo – Lexikongo',
+    'Contributeur · Proposer un mot en Lingala – Lexilingala',
   description: () =>
     t('contributor.addWord.meta.description') ||
-    'Proposez un nouveau mot en kikongo avec sa classe nominale, sa phonétique et ses traductions.',
+    'Proposez un nouveau mot en Lingala avec sa classe nominale, sa phonétique et ses traductions.',
 });
 
 // --------- Nominal classes (SSR-friendly) ---------

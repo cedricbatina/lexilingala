@@ -3,7 +3,7 @@
     class="page search-page"
     aria-labelledby="search-words-title"
   >
-    <!-- Hero Lexikongo -->
+    <!-- Hero Lexilingala -->
     <LkPageHero
       id="search-words-title"
       :eyebrow="t('search.word.eyebrow')"
@@ -274,10 +274,10 @@ const pageSize = 20;
 // SEO
 useSeoMeta({
   title: () =>
-    t("search.word.metaTitle") || "Rechercher des mots en Kikongo | Lexikongo",
+    t("search.word.metaTitle") || "Rechercher des mots en Lingala | Lexilingala",
   description: () =>
     t("search.word.metaDescription") ||
-    "Recherchez des mots en Kikongo avec leurs traductions en français, en anglais et leur phonétique dans le dictionnaire Lexikongo.",
+    "Recherchez des mots en Lingala avec leurs traductions en français, en anglais et leur phonétique dans le dictionnaire Lexilingala.",
 });
 
 // Liste filtrée en fonction de la recherche (singulier / pluriel / FR / EN)

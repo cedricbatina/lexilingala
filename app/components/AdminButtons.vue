@@ -3,7 +3,7 @@
   <div
     v-if="isAdmin"
     class="lk-actions"
-    aria-label="Actions administrateur Lexikongo"
+    aria-label="Actions administrateur Lexilingala"
   >
     <button
       type="button"

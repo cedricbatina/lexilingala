@@ -4,7 +4,7 @@
     <LkPageHero
       id="home-title"
       :eyebrow="t('home.hero.badge')"
-      title="Lexikongo"
+      title="Lexilingala"
       :description="t('home.hero.subtitle')"
         :show-last-expressions="true"
     >
@@ -219,7 +219,7 @@ const accountBody = computed(() => {
   }
   return tt(
     'home.cards.account.userBody',
-    'Retrouvez votre profil, vos favoris et votre activité sur Lexikongo.'
+    'Retrouvez votre profil, vos favoris et votre activité sur Lexilingala.'
   );
 });
 
@@ -250,8 +250,8 @@ useSeoMeta({
   ogTitle: () => t('home.seo.ogTitle'),
   ogDescription: () => t('home.seo.ogDescription'),
   ogType: 'website',
-  ogSiteName: 'Lexikongo',
-  ogUrl: 'https://lexikongo.fr/',
+  ogSiteName: 'Lexilingala',
+  ogUrl: 'https://lexilingala.vercel.app/',
   twitterCard: 'summary_large_image',
 });
 </script>

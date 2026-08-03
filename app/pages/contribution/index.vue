@@ -4,11 +4,11 @@
     <header class="text-center mb-5">
       <h1 class="display-4 text-primary mb-4 mt-4">
         <i class="fas fa-hands-helping me-2"></i> Rejoignez la Communauté
-        Lexikongo
+        Lexilingala
       </h1>
       <p class="lead text-default">
         Devenez un acteur clé dans la préservation et la promotion de la langue
-        Kikongo. Enrichissez notre lexique, partagez vos connaissances et
+        Lingala. Enrichissez notre lexique, partagez vos connaissances et
         participez à ce projet unique pour préserver un patrimoine culturel
         inestimable.
       </p>
@@ -20,7 +20,7 @@
       <AdminButtons />
     </section>
     <p class="lead text-default">
-      Le Kikongo, une langue bantu parlée par des millions de personnes, est
+      Le Lingala, une langue bantu parlée par des millions de personnes, est
       riche de plus de 350 000 mots et verbes. Ce lexique a un immense potentiel
       pour enrichir l'éducation, les sciences et les arts. Ensemble,
       transformons cette vision en réalité.
@@ -31,19 +31,19 @@
         <i class="fas fa-question-circle me-2"></i> Pourquoi contribuer ?
       </h2>
       <p>
-        En rejoignant Lexikongo, vous devenez une pièce essentielle dans la
+        En rejoignant Lexilingala, vous devenez une pièce essentielle dans la
         sauvegarde d'une langue qui incarne l'histoire, la culture et l'identité
         d'un peuple. Contribuer, c’est :
       </p>
       <ul>
         <li>
-          <strong>Préserver un trésor linguistique :</strong> La langue Kikongo
+          <strong>Préserver un trésor linguistique :</strong> La langue Lingala
           est bien plus qu’un moyen de communication. Elle porte en elle des
           valeurs, des philosophies et des expressions uniques.
         </li>
         <li>
           <strong>Créer des mots modernes :</strong> Grâce à la logique et à la
-          structure du Kikongo, nous pouvons créer des mots pour des concepts
+          structure du Lingala, nous pouvons créer des mots pour des concepts
           modernes en science, technologie et éducation.
         </li>
         <li>
@@ -52,7 +52,7 @@
         </li>
       </ul>
       <p>
-        Imaginez un monde où le Kikongo est enseigné dans les écoles, utilisé
+        Imaginez un monde où le Lingala est enseigné dans les écoles, utilisé
         dans les innovations technologiques et reconnu internationalement. Ce
         rêve commence avec vos contributions.
       </p>
@@ -65,19 +65,19 @@
       </h2>
       <p>
         Pour garantir la qualité de notre base de données, voici les prérequis
-        pour rejoindre Lexikongo :
+        pour rejoindre Lexilingala :
       </p>
       <ul>
         <li>
           <strong>Connaissances linguistiques :</strong> Avoir une maîtrise de
-          base du Kikongo ou suivre notre
+          base du Lingala ou suivre notre
           <a
-            href="https://longoka.fr/cours/apprenez-les-bases-du-kikongo-classique/"
+            href="https://longoka.fr/cours/apprenez-les-bases-du-Lingala-classique/"
             target="_blank"
             rel="noopener noreferrer"
             class="text-primary fw-bold"
           >
-            cours sur le Kikongo classique</a
+            cours sur le Lingala classique</a
           >.
         </li>
         <li>
@@ -99,7 +99,7 @@
       <h2 class="text-primary">
         <i class="fas fa-pencil-alt me-2"></i> Comment contribuer ?
       </h2>
-      <p>Contribuer à Lexikongo est un processus simple et structuré :</p>
+      <p>Contribuer à Lexilingala est un processus simple et structuré :</p>
       <ol>
         <li>
           <strong>Inscrivez-vous :</strong> Créez un compte sur notre
@@ -134,11 +134,11 @@
     <!-- Plus qu'une contribution -->
     <section class="mb-5">
       <h2 class="text-primary">
-        <i class="fas fa-lightbulb me-2"></i> Lexikongo : Plus qu’un lexique
+        <i class="fas fa-lightbulb me-2"></i> Lexilingala : Plus qu’un lexique
       </h2>
       <p>
-        Lexikongo aspire à devenir une plateforme révolutionnaire pour les
-        apprenants, les chercheurs et les locuteurs de la langue Kikongo. Grâce
+        Lexilingala aspire à devenir une plateforme révolutionnaire pour les
+        apprenants, les chercheurs et les locuteurs de la langue Lingala. Grâce
         à vos contributions, nous pouvons :
       </p>
       <ul>
@@ -168,7 +168,7 @@
           >.
         </li>
         <li>
-          <strong>Partager Lexikongo :</strong> Faites connaître notre
+          <strong>Partager Lexilingala :</strong> Faites connaître notre
           plateforme à votre entourage et sur vos réseaux sociaux.
         </li>
         <li>

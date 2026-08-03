@@ -5,18 +5,18 @@
   >
     <LkPageHero
       id="register-hero-title"
-      :eyebrow="tt('auth.register.kicker', 'Lexikongo · Compte gratuit')"
-      :title="tt('auth.register.pageTitle', 'Créer un compte Lexikongo')"
+      :eyebrow="tt('auth.register.kicker', 'Lexilingala · Compte gratuit')"
+      :title="tt('auth.register.pageTitle', 'Créer un compte Lexilingala')"
       :description="
         tt(
           'auth.register.heroDescription',
-          'Créez votre compte gratuit pour contribuer au dictionnaire kikongo, suivre vos contributions et retrouver vos favoris.'
+          'Créez votre compte gratuit pour contribuer au dictionnaire Lingala, suivre vos contributions et retrouver vos favoris.'
         )
       "
       :side-aria-label="
         tt(
           'auth.register.sideAria',
-          'Informations complémentaires et formulaire de création de compte Lexikongo'
+          'Informations complémentaires et formulaire de création de compte Lexilingala'
         )
       "
     >
@@ -70,7 +70,7 @@
               {{
                 tt(
                   'auth.register.sideTitle',
-                  'Votre espace Lexikongo'
+                  'Votre espace Lexilingala'
                 )
               }}
             </h2>
@@ -81,7 +81,7 @@
                   {{
                     tt(
                       'auth.register.sideBenefit1',
-                      'Proposer des mots, verbes et expressions en kikongo.'
+                      'Proposer des mots, verbes et expressions en Lingala.'
                     )
                   }}
                 </span>
@@ -148,12 +148,12 @@ const tt = (key, fallback) => {
 // SEO
 const seoTitle = tt(
   'auth.register.meta.title',
-  'Créer un compte · Dictionnaire Kikongo Lexikongo'
+  'Créer un compte · Dictionnaire Lingala Lexilingala'
 );
 
 const seoDescription = tt(
   'auth.register.meta.description',
-  "Créez votre compte Lexikongo pour proposer des mots, verbes et expressions en kikongo, suivre vos contributions et retrouver vos favoris. Un e-mail d’activation vous sera envoyé."
+  "Créez votre compte Lexilingala pour proposer des mots, verbes et expressions en Lingala, suivre vos contributions et retrouver vos favoris. Un e-mail d’activation vous sera envoyé."
 );
 
 useSeoMeta({
@@ -162,8 +162,8 @@ useSeoMeta({
   ogTitle: seoTitle,
   ogDescription: seoDescription,
   ogType: 'website',
-  ogUrl: 'https://www.lexikongo.fr/register',
-  ogSiteName: 'Lexikongo',
+  ogUrl: 'https://lexilingala.vercel.app/register',
+  ogSiteName: 'Lexilingala',
   twitterTitle: seoTitle,
   twitterDescription: seoDescription,
   twitterCard: 'summary',
@@ -175,16 +175,16 @@ const jsonLd = {
   '@type': 'WebPage',
   name: seoTitle,
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/register',
+  url: 'https://lexilingala.vercel.app/register',
   inLanguage: 'fr',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
   },
   potentialAction: {
     '@type': 'RegisterAction',
-    target: 'https://www.lexikongo.fr/register',
+    target: 'https://lexilingala.vercel.app/register',
   },
 };
 
@@ -192,7 +192,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/register',
+      href: 'https://lexilingala.vercel.app/register',
     },
   ],
   script: [

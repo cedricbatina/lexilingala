@@ -7,7 +7,7 @@
       <!-- Brand + tagline -->
       <section class="lk-footer__brand">
         <div class="lk-footer__logo-wrap">
-          <LogoSlogan class="lk-footer__logo" />
+          <LogoFooter class="lk-footer__logo" />
         </div>
         <p
           id="lk-footer-title"
@@ -199,10 +199,10 @@
         <p class="lk-footer__copy">
           &copy; {{ currentYear }}
           <a
-            href="https://www.lexikongo.fr"
+            href="https://lexilingala.vercel.app"
             class="lk-footer__brand-link"
           >
-            Lexikongo
+            Lexilingala
           </a>
           · {{ t('footer.rights') }}
         </p>

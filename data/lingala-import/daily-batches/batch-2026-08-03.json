@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-08-03T10:39:17.995Z",
+  "product": "lexilingala",
+  "attention": "QUOTA = 5/jour — ne pas copier Lexikongo Laman (~40–50/jour)",
+  "daily_max": 5,
+  "day": "2026-08-03",
+  "dry_run": true,
+  "apply": false,
+  "hold_infomaniak": true,
+  "already_today": 0,
+  "selected": 5,
+  "cursor_before": 0,
+  "cursor_after": 5,
+  "batch": [
+    {
+      "kind": "word",
+      "headword_fr": "abaisser",
+      "lemma_ln": "sunisa",
+      "ln_alternates": [
+        "kitisa"
+      ],
+      "gloss_fr": ". faire descendre, sunisa, kitisa.",
+      "en": {
+        "text": "[EN stub from FR] abaisser",
+        "gloss_hint": ". faire descendre, sunisa, kitisa.",
+        "status": "stub",
+        "needs_admin": true,
+        "source": "lexilingala-daily-stub"
+      },
+      "pt": {
+        "text": null,
+        "status": "optional",
+        "needs_admin": true
+      },
+      "source_page": 63,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "kind": "word",
+      "headword_fr": "abaisser (s )",
+      "lemma_ln": "suna",
+      "ln_alternates": [
+        "kita"
+      ],
+      "gloss_fr": ". suna, kita. :",
+      "en": {
+        "text": "[EN stub from FR] abaisser (s )",
+        "gloss_hint": ". suna, kita. :",
+        "status": "stub",
+        "needs_admin": true,
+        "source": "lexilingala-daily-stub"
+      },
+      "pt": {
+        "text": null,
+        "status": "optional",
+        "needs_admin": true
+      },
+      "source_page": 63,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "kind": "word",
+      "headword_fr": "abandonner",
+      "lemma_ln": "ila",
+      "ln_alternates": [
+        "tika"
+      ],
+      "gloss_fr": ". a. quitter, laisser; tika; renoncer a : ila.",
+      "en": {
+        "text": "[EN stub from FR] abandonner",
+        "gloss_hint": ". a. quitter, laisser; tika; renoncer a : ila.",
+        "status": "stub",
+        "needs_admin": true,
+        "source": "lexilingala-daily-stub"
+      },
+      "pt": {
+        "text": null,
+        "status": "optional",
+        "needs_admin": true
+      },
+      "source_page": 63,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "kind": "word",
+      "headword_fr": "abattre",
+      "lemma_ln": "bwaka",
+      "ln_alternates": [
+        "nse"
+      ],
+      "gloss_fr": ". jeter par terre : bwaka o nse;",
+      "en": {
+        "text": "[EN stub from FR] abattre",
+        "gloss_hint": ". jeter par terre : bwaka o nse;",
+        "status": "stub",
+        "needs_admin": true,
+        "source": "lexilingala-daily-stub"
+      },
+      "pt": {
+        "text": null,
+        "status": "optional",
+        "needs_admin": true
+      },
+      "source_page": 63,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    },
+    {
+      "kind": "word",
+      "headword_fr": "abattre",
+      "lemma_ln": "kwete",
+      "ln_alternates": [
+        "kwisa",
+        "kitisa",
+        "tongola",
+        "kakola"
+      ],
+      "gloss_fr": "d un coup de hache : kwete; faire crouler : .kwisa, , kitisa; démolir : tongola,kakola;",
+      "en": {
+        "text": "[EN stub from FR] abattre",
+        "gloss_hint": "d un coup de hache : kwete; faire crouler : .kwisa, , kitisa; démolir : tongola,kakola;",
+        "status": "stub",
+        "needs_admin": true,
+        "source": "lexilingala-daily-stub"
+      },
+      "pt": {
+        "text": null,
+        "status": "optional",
+        "needs_admin": true
+      },
+      "source_page": 63,
+      "confidence": "medium",
+      "status": "dry-run",
+      "needs_admin": true
+    }
+  ]
+}

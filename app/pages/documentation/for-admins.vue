@@ -29,7 +29,7 @@
 
           <section
             class="lk-admin-side"
-            aria-label="Espace administrateur Lexikongo"
+            aria-label="Espace administrateur Lexilingala"
           >
             <h2 class="lk-admin-side__title">
               <i class="fas fa-tools" aria-hidden="true"></i>
@@ -72,13 +72,13 @@
           id="doc-admins-intro-title"
           class="lk-doc-section__title"
         >
-          Rôle des administrateurs dans Lexikongo
+          Rôle des administrateurs dans Lexilingala
         </h2>
       </header>
 
       <p class="lk-doc-paragraph">
         Les administrateurs ont un rôle crucial dans la gestion et la modération
-        des contributions de mots et de verbes sur la plateforme Lexikongo. Ce
+        des contributions de mots et de verbes sur la plateforme Lexilingala. Ce
         guide détaille leurs responsabilités, les outils de modération, et les
         étapes pour devenir administrateur.
       </p>
@@ -103,16 +103,16 @@
       </p>
 
       <ul class="lk-doc-list">
-        <li>Créer un compte utilisateur sur Lexikongo.</li>
+        <li>Créer un compte utilisateur sur Lexilingala.</li>
         <li>Faire une demande via le formulaire de contact.</li>
         <li>
-          Être un expert en Kikongo ou avoir terminé le cours&nbsp;
+          Être un expert en Lingala ou avoir terminé le cours&nbsp;
           <a
-            href="https://longoka.fr/cours/apprenez-les-bases-du-kikongo-classique/"
+            href="https://longoka.fr/cours/apprenez-les-bases-du-Lingala-classique/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Apprenez les bases du Kikongo classique
+            Apprenez les bases du Lingala classique
           </a>.
         </li>
       </ul>
@@ -288,21 +288,21 @@ const secondaryCta = computed(() => ({
 }));
 
 const seoTitle =
-  t('docAdmins.meta.title') || 'Guide des administrateurs – Lexikongo';
+  t('docAdmins.meta.title') || 'Guide des administrateurs – Lexilingala';
 const seoDescription =
   t('docAdmins.meta.description') ||
-  "Guide complet pour les administrateurs de Lexikongo : modération des contributions, archivage, gestion des utilisateurs et pistes d'évolution.";
+  "Guide complet pour les administrateurs de Lexilingala : modération des contributions, archivage, gestion des utilisateurs et pistes d'évolution.";
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Guide des administrateurs – Lexikongo',
+  name: 'Guide des administrateurs – Lexilingala',
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/documentation/for-admins',
+  url: 'https://lexilingala.vercel.app/documentation/for-admins',
   inLanguage: 'fr',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
+    name: 'Lexilingala',
   },
 };
 
@@ -313,21 +313,21 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, administrateur, modération, dictionnaire Kikongo, gestion des contributions',
+        'Lexilingala, administrateur, modération, dictionnaire Lingala, gestion des contributions',
     },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
     { property: 'og:description', content: seoDescription },
     {
       property: 'og:url',
-      content: 'https://www.lexikongo.fr/documentation/for-admins',
+      content: 'https://lexilingala.vercel.app/documentation/for-admins',
     },
     { property: 'og:type', content: 'article' },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/documentation/for-admins',
+      href: 'https://lexilingala.vercel.app/documentation/for-admins',
     },
   ],
   script: [

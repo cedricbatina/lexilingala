@@ -28,7 +28,7 @@
         <template #meta>
           <p class="lk-hero-meta">
             <i class="fas fa-language" aria-hidden="true"></i>
-            <span>{{ $t('details.common.kikongoData') || 'Données en Kikongo' }}</span>
+            <span>{{ $t('details.common.kikongoData') || 'Données en Lingala' }}</span>
           </p>
         </template>
 
@@ -46,7 +46,7 @@
     <section
     
       class="entry-card"
-      :aria-label="isWord ? 'Détail du mot en Kikongo' : 'Détail du verbe en Kikongo'"
+      :aria-label="isWord ? 'Détail du mot en Lingala' : 'Détail du verbe en Lingala'"
     >
       <!-- Header -->
       <header class="entry-card__header">
@@ -86,9 +86,9 @@
             {{
               isWord
                 ? ($t('details.word.subtitle') ||
-                  'Fiche détaillée du mot en Kikongo avec sa phonétique et ses traductions.')
+                  'Fiche détaillée du mot en Lingala avec sa phonétique et ses traductions.')
                 : ($t('details.verb.subtitle') ||
-                  'Fiche détaillée du verbe en Kikongo avec sa phonétique, ses racines et ses traductions.')
+                  'Fiche détaillée du verbe en Lingala avec sa phonétique, ses racines et ses traductions.')
             }}
           </p>
         </div>
@@ -117,7 +117,7 @@
         <section class="entry-panel">
           <h2 class="entry-panel__title">
             <i class="fas fa-language" aria-hidden="true"></i>
-            <span>{{ $t('details.common.kikongoData') || 'Données en Kikongo' }}</span>
+            <span>{{ $t('details.common.kikongoData') || 'Données en Lingala' }}</span>
           </h2>
 
           <dl class="entry-panel__dl">
@@ -126,7 +126,7 @@
 <template v-if="isWord">
   <div class="entry-row">
     <dt>{{ $t('details.word.singular') || 'Singulier' }}</dt>
-    <dd class="entry-value entry-value--kikongo">
+    <dd class="entry-value entry-value--Lingala">
       {{ details.singular || '—' }}
     </dd>
   </div>
@@ -136,7 +136,7 @@
     class="entry-row"
   >
     <dt>{{ $t('details.word.plural') || 'Pluriel' }}</dt>
-    <dd class="entry-value entry-value--kikongo">
+    <dd class="entry-value entry-value--Lingala">
       {{ details.plural }}
     </dd>
   </div>
@@ -179,7 +179,7 @@
             <template v-else>
               <div class="entry-row">
                 <dt>{{ $t('details.verb.infinitive') || 'Infinitif' }}</dt>
-                <dd class="entry-value entry-value--kikongo">
+                <dd class="entry-value entry-value--Lingala">
                   ku {{ details.name || '—' }}
                 </dd>
               </div>
@@ -382,12 +382,12 @@ const heroDescription = computed(() => {
   if (isWord.value) {
     return (
       t('details.word.subtitle') ||
-      'Fiche détaillée du mot en Kikongo avec sa phonétique et ses traductions.'
+      'Fiche détaillée du mot en Lingala avec sa phonétique et ses traductions.'
     );
   }
   return (
     t('details.verb.subtitle') ||
-    'Fiche détaillée du verbe en Kikongo avec sa phonétique, ses racines et ses traductions.'
+    'Fiche détaillée du verbe en Lingala avec sa phonétique, ses racines et ses traductions.'
   );
 });
 
@@ -435,48 +435,48 @@ useSeoMeta({
   title: () => {
     if (!mainLabel.value) {
       return isWord.value
-        ? 'Mot en Kikongo – Fiche détaillée | Lexikongo'
-        : 'Verbe en Kikongo – Fiche détaillée | Lexikongo';
+        ? 'Mot en Lingala – Fiche détaillée | Lexilingala'
+        : 'Verbe en Lingala – Fiche détaillée | Lexilingala';
     }
     return isWord.value
-      ? `Mot en Kikongo « ${mainLabel.value} » – Lexikongo`
-      : `Verbe en Kikongo « ${mainLabel.value} » – Lexikongo`;
+      ? `Mot en Lingala « ${mainLabel.value} » – Lexilingala`
+      : `Verbe en Lingala « ${mainLabel.value} » – Lexilingala`;
   },
   description: () => {
     if (!details.value) {
-      return 'Fiche détaillée en Kikongo avec phonétique et traductions en français et en anglais.';
+      return 'Fiche détaillée en Lingala avec phonétique et traductions en français et en anglais.';
     }
     const fr = details.value.translation_fr || '';
     const en = details.value.translation_en || '';
     if (isWord.value) {
-      return `Mot en Kikongo « ${details.value.singular} » avec sa phonétique et ses traductions en français (${fr}) et en anglais (${en}).`;
+      return `Mot en Lingala « ${details.value.singular} » avec sa phonétique et ses traductions en français (${fr}) et en anglais (${en}).`;
     }
-    return `Verbe en Kikongo « ${details.value.name} » avec sa phonétique, ses racines éventuelles et ses traductions en français (${fr}) et en anglais (${en}).`;
+    return `Verbe en Lingala « ${details.value.name} » avec sa phonétique, ses racines éventuelles et ses traductions en français (${fr}) et en anglais (${en}).`;
   },
   ogTitle: () => {
     if (!mainLabel.value) {
       return isWord.value || isVerb
-        ? 'Mot en Kikongo – Fiche détaillée | Lexikongo'
-        : 'Verbe en Kikongo – Fiche détaillée | Lexikongo';
+        ? 'Mot en Lingala – Fiche détaillée | Lexilingala'
+        : 'Verbe en Lingala – Fiche détaillée | Lexilingala';
     }
     return isWord.value || isVerb
-      ? `Mot en Kikongo « ${mainLabel.value} » – Lexikongo`
-      : `Verbe en Kikongo « ${mainLabel.value} » – Lexikongo`;
+      ? `Mot en Lingala « ${mainLabel.value} » – Lexilingala`
+      : `Verbe en Lingala « ${mainLabel.value} » – Lexilingala`;
   },
   ogDescription: () => {
     if (!details.value) {
-      return 'Découvrez la fiche détaillée en Kikongo avec phonétique et traductions en français et en anglais.';
+      return 'Découvrez la fiche détaillée en Lingala avec phonétique et traductions en français et en anglais.';
     }
     const fr = details.value.translation_fr || '';
     const en = details.value.translation_en || '';
     return isWord.value
-      ? `Détails du mot « ${details.value.singular} » en Kikongo. Traductions : FR = ${fr}, EN = ${en}.`
-      : `Détails du verbe « ${details.value.name} » en Kikongo. Traductions : FR = ${fr}, EN = ${en}.`;
+      ? `Détails du mot « ${details.value.singular} » en Lingala. Traductions : FR = ${fr}, EN = ${en}.`
+      : `Détails du verbe « ${details.value.name} » en Lingala. Traductions : FR = ${fr}, EN = ${en}.`;
   },
   ogType: 'article',
   ogUrl: () =>
-    `https://www.lexikongo.fr/details/${type.value}/${slug.value}`,
-  ogSiteName: 'Lexikongo',
+    `https://lexilingala.vercel.app/details/${type.value}/${slug.value}`,
+  ogSiteName: 'Lexilingala',
 });
 
 // JSON-LD “jsontraduction”
@@ -492,8 +492,8 @@ const updateJsonLd = (data) => {
     name: isWordEntry ? data.singular : `ku ${data.name}`,
     inLanguage: 'kg',
     description: isWordEntry
-      ? `Mot en Kikongo « ${data.singular} ». Traduction FR : ${fr}. Traduction EN : ${en}.`
-      : `Verbe en Kikongo « ku ${data.name} ». Traduction FR : ${fr}. Traduction EN : ${en}.`,
+      ? `Mot en Lingala « ${data.singular} ». Traduction FR : ${fr}. Traduction EN : ${en}.`
+      : `Verbe en Lingala « ku ${data.name} ». Traduction FR : ${fr}. Traduction EN : ${en}.`,
     termCode: slug.value,
     author: data.author
       ? {
@@ -775,7 +775,7 @@ onMounted(fetchDetails);
   color: var(--text-default, #111827);
 }
 
-.entry-value--kikongo {
+.entry-value--Lingala {
   font-weight: 600;
   color: var(--primary, #0d6efd);
 }

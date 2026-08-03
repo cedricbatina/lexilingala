@@ -35,7 +35,7 @@
         <aside class="profile-hero-side">
           <section
             class="profile-hero-card profile-hero-card--muted"
-            aria-label="Lexikongo – Actions rapides et raccourcis"
+            aria-label="Lexilingala – Actions rapides et raccourcis"
           >
             <LkActionsBar />
           </section>
@@ -329,7 +329,7 @@ useSeoMeta({
   ogTitle: () => t('profile.meta.ogTitle'),
   ogDescription: () => t('profile.meta.ogDescription'),
   ogType: 'website',
-  ogSiteName: 'Lexikongo',
+  ogSiteName: 'Lexilingala',
   robots: 'noindex, nofollow, noimageindex',
 });
 </script>

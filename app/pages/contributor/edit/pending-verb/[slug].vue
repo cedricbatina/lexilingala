@@ -157,10 +157,10 @@
         class="lk-contrib-form"
         @submit.prevent="onSubmit"
       >
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="lk-contrib-fieldset">
           <legend class="lk-contrib-legend">
-            {{ t('contributor.addVerb.sections.kikongo') || 'Forme en kikongo' }}
+            {{ t('contributor.addVerb.sections.Lingala') || 'Forme en Lingala' }}
           </legend>
 
           <!-- Infinitif sans ku -->
@@ -551,10 +551,10 @@ const isReadOnly = computed(
 useSeoMeta({
   title: () =>
     t('contributor.editPendingVerb.meta.title')
-    || 'Contributeur · Modifier un verbe en attente – Lexikongo',
+    || 'Contributeur · Modifier un verbe en attente – Lexilingala',
   description: () =>
     t('contributor.editPendingVerb.meta.description')
-    || 'Modifiez une soumission de verbe en kikongo tant qu’elle est encore en attente de validation.',
+    || 'Modifiez une soumission de verbe en Lingala tant qu’elle est encore en attente de validation.',
 });
 
 // --- Chargement de la soumission (GET pending-verb) ---

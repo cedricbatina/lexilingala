@@ -17,7 +17,7 @@
           {{
             tt(
               'auth.login.subtitle',
-              'Connectez-vous pour accéder à votre espace Lexikongo.'
+              'Connectez-vous pour accéder à votre espace Lexilingala.'
             )
           }}
         </p>

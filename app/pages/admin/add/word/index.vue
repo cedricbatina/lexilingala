@@ -35,9 +35,9 @@
       </header>
 
       <form class="admin-edit-form" @submit.prevent="onSubmit">
-        <!-- Kikongo -->
+        <!-- Lingala -->
         <fieldset class="admin-edit-fieldset">
-          <legend>{{ t('details.common.kikongoData') || 'Données en kikongo' }}</legend>
+          <legend>{{ t('details.common.LingalaData') || 'Données en Lingala' }}</legend>
 
           <div class="admin-edit-row">
             <label for="singular">
@@ -241,7 +241,7 @@ const error = ref('');
 const success = ref('');
 
 const fallbackSubtitle =
-  'Fiche détaillée d’un mot en kikongo avec sa phonétique, sa classe nominale et ses traductions.';
+  'Fiche détaillée d’un mot en Lingala avec sa phonétique, sa classe nominale et ses traductions.';
 
 const pageTitle = computed(
   () =>
@@ -252,10 +252,10 @@ const pageTitle = computed(
 useSeoMeta({
   title: () =>
     t('admin.word.add.seoTitle') ||
-    'Admin · Ajouter un mot – Lexikongo',
+    'Admin · Ajouter un mot – Lexilingala',
   description: () =>
     t('admin.word.add.seoDescription') ||
-    'Tableau de bord admin · ajout d’un mot en kikongo (forme, classe nominale, phonétique, traductions).',
+    'Tableau de bord admin · ajout d’un mot en Lingala (forme, classe nominale, phonétique, traductions).',
 });
 
 /**

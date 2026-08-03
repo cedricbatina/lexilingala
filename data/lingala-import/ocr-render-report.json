@@ -1,0 +1,45 @@
+{
+  "product": "lexilingala",
+  "pdf": "D:\\works\\lectures\\lexilingala-app\\grammaire-vocabulaire-lingala-francais.pdf",
+  "range": {
+    "from": 67,
+    "to": 70
+  },
+  "pages": [
+    {
+      "page": 67,
+      "png": "D:\\works\\lectures\\lexilingala-app\\data\\lingala-import\\ocr-pages\\page-067.png",
+      "native_chars": 0,
+      "ocr_chars": 1304,
+      "tesseract": true
+    },
+    {
+      "page": 68,
+      "png": "D:\\works\\lectures\\lexilingala-app\\data\\lingala-import\\ocr-pages\\page-068.png",
+      "native_chars": 0,
+      "ocr_chars": 1431,
+      "tesseract": true
+    },
+    {
+      "page": 69,
+      "png": "D:\\works\\lectures\\lexilingala-app\\data\\lingala-import\\ocr-pages\\page-069.png",
+      "native_chars": 0,
+      "ocr_chars": 1147,
+      "tesseract": true
+    },
+    {
+      "page": 70,
+      "png": "D:\\works\\lectures\\lexilingala-app\\data\\lingala-import\\ocr-pages\\page-070.png",
+      "native_chars": 0,
+      "ocr_chars": 1357,
+      "tesseract": true
+    }
+  ],
+  "tesseract_available": true,
+  "generated_at": "2026-08-03T10:17:38.613299+00:00",
+  "next": [
+    "Install tesseract if ocr_chars=0",
+    "Parse LN+FR lines → JSON candidats",
+    "EN/PT proposals + pending admin (local dry-run)"
+  ]
+}

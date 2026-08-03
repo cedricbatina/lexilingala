@@ -218,11 +218,11 @@
         class="lk-contrib-form"
         @submit.prevent="onSubmit"
       >
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="lk-contrib-fieldset">
           <legend class="lk-contrib-legend">
             {{
-              t('contributor.addWord.sections.kikongo')
+              t('contributor.addWord.sections.Lingala')
               || t('details.common.kikongoData')
             }}
           </legend>
@@ -253,7 +253,7 @@
             <p class="lk-contrib-hint">
               {{
                 t('contributor.addWord.hints.singular')
-                || 'Le mot au singulier, tel qu’il est utilisé en kikongo.'
+                || 'Le mot au singulier, tel qu’il est utilisé en Lingala.'
               }}
             </p>
           </div>
@@ -880,7 +880,7 @@ useSeoMeta({
   title: () =>
     t('admin.editPendingWord.meta.title')
     || t('contributor.editPendingWord.meta.title')
-    || 'Admin · Modifier un mot proposé – Lexikongo',
+    || 'Admin · Modifier un mot proposé – Lexilingala',
   description: () =>
     t('admin.editPendingWord.meta.description')
     || t('contributor.editPendingWord.meta.description')

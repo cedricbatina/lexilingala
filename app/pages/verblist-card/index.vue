@@ -16,7 +16,7 @@
       <template #meta>
         <p class="lk-hero-meta">
           <i class="fas fa-language" aria-hidden="true"></i>
-          <span>Kikongo · Français · Anglais · Phonétique</span>
+          <span>Lingala · Français · Anglais · Phonétique</span>
         </p>
       </template>
 

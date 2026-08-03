@@ -1,0 +1,112 @@
+{
+  "pt": {
+    "hosting": {
+      "title": "Alojamento do sítio",
+      "body": "O alojamento do sítio e das bases de dados Lexilingala é assegurado pela Infomaniak Network SA, prestador sediado na Suíça, em centros de dados situados em território suíço. A Suíça beneficia de uma decisão de adequação da Comissão Europeia, o que significa que oferece um nível de proteção de dados pessoais considerado equivalente ao da União Europeia.\n\nA Infomaniak fornece a infraestrutura de hardware, as cópias de segurança e parte dos registos técnicos necessários ao bom funcionamento e à segurança do serviço."
+    },
+    "legalBasis": {
+      "title": "Bases legais e finalidades do tratamento",
+      "body": "O Lexilingala trata os seus dados pessoais para várias finalidades:\n\n• Fornecer o serviço de dicionário online (consulta, pesquisa, apresentação de palavras, verbos e expressões).\n• Gerir a criação, autenticação e acompanhamento das contas de utilizador (login, segurança, papéis, histórico mínimo).\n• Permitir a contribuição para o léxico (submissão, validação, moderação e publicação de conteúdos da comunidade).\n• Assegurar a segurança do sítio, prevenir usos fraudulentos, combater abusos e melhorar a estabilidade técnica.\n• Responder a pedidos enviados através de formulários de contacto ou assistência.\n\nAs principais bases legais ao abrigo do RGPD são:\n• Execução do contrato (prestação do serviço quando cria uma conta e usa o Lexilingala como utilizador registado).\n• Interesse legítimo do Lexilingala (segurança da plataforma, melhoria contínua, combate à fraude e aos abusos).\n• Consentimento, quando necessário para funcionalidades opcionais (por exemplo uma eventual newsletter ou cookies não essenciais se os acrescentarmos no futuro)."
+    },
+    "data": {
+      "title": "Dados pessoais recolhidos",
+      "items": {
+        "account": "Dados de conta: pseudónimo / nome de utilizador, endereço de e-mail, palavra-passe cifrada, papéis (utilizador, contribuidor, admin), definições de língua, datas de criação e atualização da conta.",
+        "usage": "Dados de utilização: páginas consultadas, pesquisas no dicionário, preferências de apresentação e algumas informações técnicas do navegador (tipo de navegador, sistema operativo, carimbos de data/hora). Os registos técnicos podem conter um endereço IP truncado ou pseudonimizado.",
+        "contributions": "Dados de contribuição: palavras, verbos, expressões e outros conteúdos que propõe, bem como metadados (data de submissão, estado de moderação, histórico de validações ou rejeições).",
+        "technical": "Dados técnicos e cookies: tokens de autenticação (JWT) em cookies seguros, identificadores de sessão, preferências (língua, vista, filtros), informações de segurança (tentativas de login, bloqueio de IP em caso de abuso)."
+      }
+    },
+    "retention": {
+      "title": "Prazos de conservação dos dados",
+      "body": "O Lexilingala aplica prazos de conservação proporcionais às finalidades prosseguidas:\n\n• Conta de utilizador: os dados da conta são conservados enquanto a conta estiver ativa. Em caso de inatividade prolongada ou pedido de eliminação, algumas informações podem ser arquivadas por um período limitado (por exemplo até 3 anos) por razões legais ou de prova.\n• Contribuições (palavras, verbos, expressões): os conteúdos publicados podem ser conservados de forma duradoura para preservar a coerência do dicionário. Em caso de retirada, os dados podem ser pseudonimizados ou anonimizados quando possível.\n• Registos técnicos e de segurança: os registos de login e segurança são conservados por um período limitado (geralmente alguns meses) para detetar incidentes, prevenir abusos e melhorar a estabilidade.\n• Cookies e tokens: o token de acesso (JWT) tem uma duração curta (cerca de 15 minutos), enquanto o token de atualização pode ser válido até 14 dias. Depois, será pedida nova autenticação."
+    },
+    "recipients": {
+      "title": "Destinatários e subprocessadores",
+      "body": "O acesso aos seus dados pessoais limita-se às pessoas e organismos que deles necessitam para as suas missões:\n\n• O editor e mantenedor do Lexilingala (Artful Batina Creative Studios / Cédric Batina), para desenvolvimento, manutenção, segurança e administração editorial.\n• O alojador Infomaniak Network SA, para infraestrutura técnica, cópias de segurança e registos de acesso.\n• Se for caso disso, prestadores especializados (por exemplo pagamentos ou ferramentas de e-mail), sujeitos a obrigações de confidencialidade e segurança.\n\nO Lexilingala não vende nem aluga os seus dados pessoais. As transmissões a terceiros ocorrem apenas no âmbito das finalidades descritas nesta política ou para cumprir obrigações legais (pedidos de autoridade competente, decisões judiciais, etc.)."
+    },
+    "transfers": {
+      "title": "Transferências de dados fora da União Europeia",
+      "body": "Os dados relacionados com o Lexilingala estão principalmente alojados na Suíça, junto da Infomaniak Network SA. A Suíça beneficia de uma decisão de adequação da Comissão Europeia, oferecendo um nível de proteção equivalente ao da União Europeia.\n\nSe alguns prestadores técnicos (por exemplo pagamentos ou e-mail) estiverem fora da UE ou de países adequados, o Lexilingala assegura salvaguardas adequadas (cláusulas contratuais-tipo, enquadramento contratual reforçado, medidas técnicas complementares) para proteger os seus dados."
+    },
+    "security": {
+      "title": "Medidas de segurança",
+      "body": "O Lexilingala aplica medidas técnicas e organizacionais razoáveis para proteger os seus dados contra perda, acesso não autorizado, divulgação ou destruição:\n\n• Comunicação cifrada entre o navegador e o sítio (HTTPS / TLS).\n• Palavras-passe armazenadas com hash, nunca em claro.\n• Gestão de papéis (utilizador, contribuidor, administrador) para limitar o acesso a dados sensíveis.\n• Registo de eventos técnicos importantes (erros, logins, ações sensíveis) para detetar anomalias.\n• Atualizações regulares dos componentes técnicos da plataforma.\n\nNenhuma medida oferece segurança absoluta; recomendamos também uma palavra-passe robusta e que não a reutilize noutros sítios."
+    },
+    "cookies": {
+      "title": "Cookies, JWT e outros rastreadores",
+      "body": "O Lexilingala utiliza principalmente cookies e tokens (JWT) estritamente necessários ao funcionamento do sítio e à segurança das contas:\n\n• Cookies de autenticação: ao iniciar sessão, um token de acesso (JWT) é guardado num cookie HTTPOnly seguro, válido cerca de 15 minutos, para verificar que está ligado.\n• Cookie de atualização: um token de atualização, também em cookie seguro, pode prolongar a sessão até 14 dias para evitar reintroduzir credenciais com demasiada frequência.\n• Cookies de preferências: alguns cookies podem memorizar as suas escolhas (língua da interface, opções de apresentação).\n\nNão se utilizam cookies publicitários. Se forem adicionadas ferramentas de medição ou análise no futuro, esta secção será atualizada para as descrever e, se for caso disso, permitir aceitá-las ou recusá-las."
+    },
+    "rights": {
+      "title": "Os seus direitos sobre os dados (RGPD)",
+      "body": "Nos termos do RGPD e da lei francesa de proteção de dados, dispõe nomeadamente dos seguintes direitos:\n\n• Direito de acesso: obter confirmação de que existe tratamento que lhe diz respeito e receber uma cópia.\n• Direito de retificação: pedir a correção de dados inexatos ou incompletos (por exemplo pseudónimo ou e-mail).\n• Direito ao apagamento: pedir a eliminação de certos dados, nos limites legais (por exemplo eliminação da conta).\n• Direito de oposição: opor-se, por motivos legítimos, a certos tratamentos baseados no interesse legítimo.\n• Direito à limitação: pedir a suspensão temporária de certos tratamentos quando conteste a exatidão ou a licitude.\n• Direito à portabilidade: quando aplicável, receber os dados que forneceu num formato estruturado, de uso corrente e legível por máquina.\n\nAlgumas contribuições públicas (palavras, verbos, expressões) podem ser conservadas de forma pseudonimizada ou anonimizada para preservar a coerência editorial do dicionário, respeitando os seus direitos."
+    },
+    "contact": {
+      "title": "Exercer os seus direitos ou colocar uma questão",
+      "body": "Para qualquer questão relativa aos seus dados pessoais, ou para exercer os seus direitos (acesso, retificação, apagamento, oposição, etc.), contacte-nos em: contact (at) lexilingala.fr.\n\nPara facilitar o pedido, indique:\n• O endereço de e-mail usado no Lexilingala.\n• O direito ou direitos que deseja exercer.\n\nPodemos pedir informações adicionais para verificar a sua identidade. Uma resposta será dada no prazo indicativo de um mês. Se, após nos contactar, considerar que os seus direitos não são respeitados, pode apresentar reclamação à autoridade de controlo competente: a CNIL (cnil.fr) em França."
+    },
+    "law": {
+      "title": "Lei aplicável e foro competente",
+      "body": "A presente política de privacidade está sujeita ao direito francês e ao RGPD. Em caso de dificuldade persistente relativa à proteção dos dados pessoais, após contacto com o Lexilingala e, se for caso disso, com a CNIL, serão competentes apenas os tribunais franceses. A título indicativo, o tribunal material e territorialmente competente é o de Bordéus, dada a sede do responsável em Gradignan (França)."
+    },
+    "update": {
+      "title": "Atualizações desta política",
+      "body": "A presente política de privacidade pode evoluir para refletir desenvolvimentos do Lexilingala, alterações regulamentares ou novas funcionalidades (por exemplo novos modos de contribuição ou parcerias).\n\nConvidamo-lo a consultá-la regularmente. Em caso de alteração importante, poderá ser apresentada uma informação bem visível no sítio. Última atualização: 3 de agosto de 2026."
+    }
+  },
+  "es": {
+    "hosting": {
+      "title": "Alojamiento del sitio",
+      "body": "El alojamiento del sitio y de las bases de datos de Lexilingala lo proporciona Infomaniak Network SA, proveedor con sede en Suiza, en centros de datos situados en territorio suizo. Suiza se beneficia de una decisión de adecuación de la Comisión Europea, lo que significa que ofrece un nivel de protección de datos personales considerado equivalente al de la Unión Europea.\n\nInfomaniak aporta la infraestructura de hardware, las copias de seguridad y parte de los registros técnicos necesarios para el buen funcionamiento y la seguridad del servicio."
+    },
+    "legalBasis": {
+      "title": "Bases legales y finalidades del tratamiento",
+      "body": "Lexilingala trata sus datos personales con varias finalidades:\n\n• Prestar el servicio de diccionario en línea (consulta, búsqueda, visualización de palabras, verbos y expresiones).\n• Gestionar la creación, autenticación y seguimiento de cuentas de usuario (inicio de sesión, seguridad, roles, historial mínimo).\n• Permitir la contribución al léxico (envío, validación, moderación y publicación de contenidos de la comunidad).\n• Garantizar la seguridad del sitio, prevenir usos fraudulentos, combatir abusos y mejorar la estabilidad técnica.\n• Responder a las solicitudes enviadas mediante formularios de contacto o asistencia.\n\nLas principales bases legales conforme al RGPD son:\n• Ejecución del contrato (prestación del servicio cuando crea una cuenta y usa Lexilingala como usuario registrado).\n• Interés legítimo de Lexilingala (seguridad de la plataforma, mejora continua, lucha contra el fraude y los abusos).\n• Consentimiento, cuando sea necesario para funciones opcionales (por ejemplo una posible newsletter o cookies no esenciales si las añadimos en el futuro)."
+    },
+    "data": {
+      "title": "Datos personales recogidos",
+      "items": {
+        "account": "Datos de cuenta: seudónimo / nombre de usuario, correo electrónico, contraseña cifrada, roles (usuario, colaborador, admin), ajustes de idioma, fechas de creación y actualización de la cuenta.",
+        "usage": "Datos de uso: páginas consultadas, búsquedas en el diccionario, preferencias de visualización y cierta información técnica del navegador (tipo de navegador, sistema operativo, marcas de tiempo). Los registros técnicos pueden contener una IP truncada o seudonimizada.",
+        "contributions": "Datos de contribución: palabras, verbos, expresiones y otros contenidos que propone, con metadatos (fecha de envío, estado de moderación, historial de validaciones o rechazos).",
+        "technical": "Datos técnicos y cookies: tokens de autenticación (JWT) en cookies seguras, identificadores de sesión, preferencias (idioma, vista, filtros), información de seguridad (intentos de acceso, bloqueo de IP en caso de abuso)."
+      }
+    },
+    "retention": {
+      "title": "Plazos de conservación de los datos",
+      "body": "Lexilingala aplica plazos de conservación proporcionados a las finalidades perseguidas:\n\n• Cuenta de usuario: los datos de la cuenta se conservan mientras la cuenta esté activa. Tras inactividad prolongada o una solicitud de eliminación, cierta información puede archivarse durante un tiempo limitado (por ejemplo hasta 3 años) por motivos legales o de prueba.\n• Contribuciones (palabras, verbos, expresiones): los contenidos publicados pueden conservarse de forma duradera para preservar la coherencia del diccionario. En caso de retirada, los datos pueden seudonimizarse o anonimizarse cuando sea posible.\n• Registros técnicos y de seguridad: los registros de acceso y seguridad se conservan un tiempo limitado (generalmente unos meses) para detectar incidentes, prevenir abusos y mejorar la estabilidad.\n• Cookies y tokens: el token de acceso (JWT) tiene una vida corta (unos 15 minutos), mientras que el de actualización puede valer hasta 14 días. Después se pedirá una nueva autenticación."
+    },
+    "recipients": {
+      "title": "Destinatarios y encargados del tratamiento",
+      "body": "El acceso a sus datos personales se limita a las personas y organismos que los necesitan para sus misiones:\n\n• El editor y mantenedor de Lexilingala (Artful Batina Creative Studios / Cédric Batina), para desarrollo, mantenimiento, seguridad y administración editorial.\n• El alojador Infomaniak Network SA, para infraestructura técnica, copias de seguridad y registros de acceso.\n• En su caso, proveedores especializados (por ejemplo pagos o herramientas de correo), sujetos a obligaciones de confidencialidad y seguridad.\n\nLexilingala no vende ni alquila sus datos personales. Las transmisiones a terceros solo se realizan en el marco de las finalidades de esta política o para cumplir obligaciones legales (requerimientos de autoridad competente, resoluciones judiciales, etc.)."
+    },
+    "transfers": {
+      "title": "Transferencias de datos fuera de la Unión Europea",
+      "body": "Los datos relacionados con Lexilingala se alojan principalmente en Suiza, en Infomaniak Network SA. Suiza se beneficia de una decisión de adecuación de la Comisión Europea, por lo que ofrece un nivel de protección equivalente al de la Unión Europea.\n\nSi algunos proveedores técnicos (por ejemplo pagos o correo) están fuera de la UE o de países adecuados, Lexilingala garantiza salvaguardas apropiadas (cláusulas contractuales tipo, marco contractual reforzado, medidas técnicas complementarias) para proteger sus datos."
+    },
+    "security": {
+      "title": "Medidas de seguridad",
+      "body": "Lexilingala aplica medidas técnicas y organizativas razonables para proteger sus datos frente a pérdida, acceso no autorizado, divulgación o destrucción:\n\n• Comunicación cifrada entre el navegador y el sitio (HTTPS / TLS).\n• Contraseñas almacenadas con hash, nunca en claro.\n• Gestión de roles (usuario, colaborador, administrador) para limitar el acceso a datos sensibles.\n• Registro de eventos técnicos importantes (errores, accesos, acciones sensibles) para detectar anomalías.\n• Actualizaciones regulares de los componentes técnicos de la plataforma.\n\nNinguna medida ofrece seguridad absoluta; también le recomendamos una contraseña robusta y no reutilizarla en otros sitios."
+    },
+    "cookies": {
+      "title": "Cookies, JWT y otros rastreadores",
+      "body": "Lexilingala utiliza principalmente cookies y tokens (JWT) estrictamente necesarios para el funcionamiento del sitio y la seguridad de las cuentas:\n\n• Cookies de autenticación: al iniciar sesión, un token de acceso (JWT) se almacena en una cookie HTTPOnly segura, válida unos 15 minutos, para verificar que está conectado.\n• Cookie de actualización: un token de actualización, también en cookie segura, puede prolongar la sesión hasta 14 días para no introducir credenciales con demasiada frecuencia.\n• Cookies de preferencias: algunas cookies pueden recordar sus elecciones (idioma de la interfaz, opciones de visualización).\n\nNo se usan cookies publicitarias. Si en el futuro se añaden herramientas de medición o análisis, esta sección se actualizará para describirlas y, en su caso, permitir aceptarlas o rechazarlas."
+    },
+    "rights": {
+      "title": "Sus derechos sobre los datos (RGPD)",
+      "body": "Conforme al RGPD y a la ley francesa de protección de datos, dispone en particular de los siguientes derechos:\n\n• Derecho de acceso: obtener confirmación de que se trata un dato que le concierne y recibir una copia.\n• Derecho de rectificación: pedir la corrección de datos inexactos o incompletos (por ejemplo seudónimo o correo).\n• Derecho de supresión: pedir la eliminación de ciertos datos, dentro de los límites legales (por ejemplo eliminar la cuenta).\n• Derecho de oposición: oponerse, por motivos legítimos, a ciertos tratamientos basados en el interés legítimo.\n• Derecho de limitación: pedir la suspensión temporal de ciertos tratamientos cuando impugne la exactitud o la licitud.\n• Derecho a la portabilidad: cuando proceda, recibir los datos que haya facilitado en un formato estructurado, de uso común y lectura mecánica.\n\nAlgunas contribuciones públicas (palabras, verbos, expresiones) pueden conservarse de forma seudonimizada o anonimizada para preservar la coherencia editorial del diccionario respetando sus derechos."
+    },
+    "contact": {
+      "title": "Ejercer sus derechos o formular una pregunta",
+      "body": "Para cualquier pregunta sobre sus datos personales, o para ejercer sus derechos (acceso, rectificación, supresión, oposición, etc.), contáctenos en: contact (at) lexilingala.fr.\n\nPara facilitar la solicitud, indique:\n• La dirección de correo usada en Lexilingala.\n• El derecho o derechos que desea ejercer.\n\nPodemos pedirle información adicional para verificar su identidad. Se responderá en un plazo indicativo de un mes. Si, tras contactarnos, estima que sus derechos no se respetan, puede presentar una reclamación ante la autoridad de control competente: la CNIL (cnil.fr) en Francia."
+    },
+    "law": {
+      "title": "Ley aplicable y jurisdicción competente",
+      "body": "La presente política de privacidad se rige por el derecho francés y el RGPD. En caso de dificultad persistente relativa a la protección de datos personales, tras contactar a Lexilingala y, en su caso, a la CNIL, serán competentes únicamente los tribunales franceses. A título indicativo, el tribunal material y territorialmente competente es el de Burdeos, dada la sede del responsable en Gradignan (Francia)."
+    },
+    "update": {
+      "title": "Actualizaciones de esta política",
+      "body": "La presente política de privacidad puede evolucionar para reflejar desarrollos de Lexilingala, cambios normativos o nuevas funciones (por ejemplo nuevos modos de contribución o asociaciones).\n\nLe invitamos a consultarla con regularidad. En caso de cambio importante, podrá mostrarse un aviso visible en el sitio. Última actualización: 3 de agosto de 2026."
+    }
+  }
+}

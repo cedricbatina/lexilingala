@@ -160,7 +160,7 @@ const updateSEO = () => {
   useHead({
     title: `${type.value === "word" ? "Détails du mot" : "Détails du verbe"} ${
       details.value.singular || ""
-    } - Lexikongo`,
+    } - Lexilingala`,
     meta: [
       {
         name: "description",
@@ -172,7 +172,7 @@ const updateSEO = () => {
         name: "og:title",
         content: `Détails du ${type.value === "word" ? "mot" : "verbe"} ${
           details.value.singular || ""
-        } - Lexikongo`,
+        } - Lexilingala`,
       },
     ],
   });

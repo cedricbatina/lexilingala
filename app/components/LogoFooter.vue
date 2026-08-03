@@ -1,14 +1,14 @@
 
 <template>
-  <div class="logo-footer" aria-label="Logo du site Lexikongo">
+  <div class="logo-footer" aria-label="Logo du site Lexilingala">
     <NuxtLink
       to="/"
       class="logo-footer__link"
-      aria-label="Retour à l'accueil de Lexikongo"
+      aria-label="Retour à l'accueil de Lexilingala"
     >
       <img
-        src="/images/lexikongo_logo@2x.webp"
-        alt="Logo Lexikongo"
+        src="/images/lexilingala_wordmark.png"
+        alt="Logo Lexilingala"
         class="logo-footer__image"
         loading="lazy"
       />

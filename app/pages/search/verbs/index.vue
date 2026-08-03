@@ -3,7 +3,7 @@
     class="page search-page"
     aria-labelledby="search-verbs-title"
   >
-    <!-- Hero Lexikongo -->
+    <!-- Hero Lexilingala -->
     <LkPageHero
       id="search-verbs-title"
       :eyebrow="t('search.verb.eyebrow')"
@@ -257,10 +257,10 @@ const pageSize = 20;
 // SEO
 useSeoMeta({
   title: () =>
-    t("search.verb.metaTitle") || "Rechercher des verbes en Kikongo | Lexikongo",
+    t("search.verb.metaTitle") || "Rechercher des verbes en Lingala | Lexilingala",
   description: () =>
     t("search.verb.metaDescription") ||
-    "Recherchez des verbes en Kikongo (infinitif ku + racine) avec leurs traductions en français et en anglais dans le dictionnaire Lexikongo.",
+    "Recherchez des verbes en Lingala (infinitif ku + racine) avec leurs traductions en français et en anglais dans le dictionnaire Lexilingala.",
 });
 
 // Helper pour obtenir le label du verbe (en fonction de ce que renvoie l’API)

@@ -3,7 +3,7 @@
   "app.tagline": "Lingala · Francés · Inglés · Fonética",
   "home.title": "Lexilingala — Diccionario Lingala",
   "home.description": "Diccionario Lingala en ligne: mots, verbes, expressions, traducciones en français et en anglais, avec pronunciación et phonétique.",
-  "home.keywords": "lexikongo, diccionario lingala, lingala français, lingala anglais, lexique lingala, phonétique lingala",
+  "home.keywords": "lexilingala, diccionario lingala, lingala français, lingala anglais, lexique lingala, phonétique lingala",
   "layout.contact.phone": "Teléfono",
   "layout.contact.email": "Correo",
   "nav.home": "Inicio",
@@ -259,7 +259,7 @@
       "author": "Auteur",
       "unknown": "Inconnu",
       "createdAt": "Fecha de création",
-      "kikongoData": "Données en lingala",
+      "kikongoData": "Datos en lingala",
       "phonetic": "Fonética",
       "translations": "Traducciones",
       "fr": "Francés",
@@ -551,7 +551,7 @@
         "title": "Añadir un verbe en lingala",
         "subtitle": "Ajoutez un nouveau verbe en lingala avec sa phonétique et ses traducciones en français et en anglais.",
         "meta": "Admin · Ajout de verbe",
-        "legendKikongo": "Données en lingala",
+        "legendKikongo": "Datos en lingala",
         "legendTranslations": "Traducciones",
         "fields": {
           "infinitive": "Infinitif",
@@ -1180,140 +1180,140 @@
   },
   "privacy": {
     "page": {
-      "eyebrow": "Lexilingala · Données & vie privada",
+      "eyebrow": "Lexilingala · Datos y privacidad",
       "title": "Política de privacidad",
-      "subtitle": "Comment Lexilingala collecte, utilise et protège vos données personnelles.",
-      "metaHighlight": "Lexilingala est hébergé en Europe et respecte le RGPD.",
-      "primaryCta": "Buscar dans le diccionario",
-      "secondaryCta": "Nous contacter"
+      "subtitle": "Cómo Lexilingala recoge, utiliza y protege sus datos personales.",
+      "metaHighlight": "Lexilingala está alojado en Europa y respeta el RGPD.",
+      "primaryCta": "Buscar en el diccionario",
+      "secondaryCta": "Contactarnos"
     },
     "meta": {
       "title": "Política de privacidad | Lexilingala",
-      "description": "Découvrez comment Lexilingala collecte, utilise et protège vos données personnelles lors de l'utilisation du diccionario Lingala – Francés / Inglés & phonétique."
+      "description": "Cómo Lexilingala recoge, utiliza y protege sus datos personales al usar el diccionario Lingala – Francés / Inglés y fonética."
     },
     "sections": {
       "intro": {
-        "title": "Protection de vos données sur Lexilingala",
-        "lead": "La présente politique de confidentialité explique de manière claire et transparente comment le site lexikongo.fr collecte, utilise et protège vos données personnelles, conformément au Règlement Général sur la Protection des Données (RGPD) et au droit français en vigueur."
+        "title": "Protección de sus datos en Lexilingala",
+        "lead": "Esta política de privacidad explica de forma clara cómo Lexilingala (lexilingala.vercel.app) recoge, utiliza y protege sus datos personales, conforme al RGPD y al derecho francés aplicable."
       },
       "responsible": {
-        "title": "Responsable du traitement",
-        "body": "Le responsable du traitement des données collectées via le site lexikongo.fr est Artful Batina Creative Studios (représenté par Cédric Batina), établi à Gradignan (France). Lexilingala est une initiative éditoriale indépendante, dédiée à la préservation et à la valorisation de la idioma Lingala.\n\nPour toute question relative à vos données personnelles ou à cette politique, vous pouvez écrire à: contact (at) lexikongo.fr."
+        "title": "Responsable del tratamiento",
+        "body": "El responsable del tratamiento de los datos recogidos a través de Lexilingala es Artful Batina Creative Studios (Cédric Batina), con sede en Gradignan (Francia). Lexilingala es una iniciativa editorial independiente dedicada a preservar y valorar la lengua Lingala.\n\nPara cualquier pregunta sobre sus datos o esta política: contact (at) lexilingala.fr."
       },
       "hosting": {
-        "title": "Hébergement du site",
-        "body": "L'hébergement du site et des bases de données Lexilingala est assuré par Infomaniak Network SA, prestataire basé en Suisse, dans des centres de données situés sur le territoire suisse. La Suisse bénéficie d'une décision d'adéquation de la Commission européenne, ce qui signifie qu'elle offre un niveau de protection des données personnelles considéré comme équivalent à celui de l'Union européenne.\n\nInfomaniak fournit l'infrastructure matérielle, les sauvegardes et une partie des journaux techniques nécessaires au bon fonctionnement et à la sécurité du service."
+        "title": "Alojamiento del sitio",
+        "body": "El alojamiento del sitio y de las bases de datos de Lexilingala lo proporciona Infomaniak Network SA, proveedor con sede en Suiza, en centros de datos situados en territorio suizo. Suiza se beneficia de una decisión de adecuación de la Comisión Europea, lo que significa que ofrece un nivel de protección de datos personales considerado equivalente al de la Unión Europea.\n\nInfomaniak aporta la infraestructura de hardware, las copias de seguridad y parte de los registros técnicos necesarios para el buen funcionamiento y la seguridad del servicio."
       },
       "legalBasis": {
-        "title": "Bases légales et finalités du traitement",
-        "body": "Lexilingala traite vos données personnelles pour plusieurs finalités:\n\n• Fournir le service de diccionario en ligne (consultation, recherche, affichage des mots, verbes et expressions).\n• Gérer la création, l'authentification et le suivi des comptes usuarios (connexion, sécurité, roles, historique minimal).\n• Permettre la contribution au lexique (soumission, validation, modération et publication des contenus proposés par la communauté).\n• Assurer la sécurité du site, prévenir les usages frauduleux, lutter contre les abus et améliorer la stabilité technique.\n• Répondre à vos demandes envoyées via les formulaires de contact ou d'assistance.\n\nLes principales bases légales au sens du RGPD sont:\n• L'exécution du contrat (fourniture du service lorsque vous créez un compte et utilisez Lexilingala en tant qu'usuario inscrit).\n• L'intérêt légitime de Lexilingala (sécurisation de la plateforme, amélioration continue, lutte contre la fraude et les abus).\n• Le consentement, lorsque celui-ci est nécessaire pour certaines fonctionnalités optionnelles (par ejemplo, une éventuelle newsletter ou certains cookies no essentiels si nous en ajoutons à l'avenir)."
+        "title": "Bases legales y finalidades del tratamiento",
+        "body": "Lexilingala trata sus datos personales con varias finalidades:\n\n• Prestar el servicio de diccionario en línea (consulta, búsqueda, visualización de palabras, verbos y expresiones).\n• Gestionar la creación, autenticación y seguimiento de cuentas de usuario (inicio de sesión, seguridad, roles, historial mínimo).\n• Permitir la contribución al léxico (envío, validación, moderación y publicación de contenidos de la comunidad).\n• Garantizar la seguridad del sitio, prevenir usos fraudulentos, combatir abusos y mejorar la estabilidad técnica.\n• Responder a las solicitudes enviadas mediante formularios de contacto o asistencia.\n\nLas principales bases legales conforme al RGPD son:\n• Ejecución del contrato (prestación del servicio cuando crea una cuenta y usa Lexilingala como usuario registrado).\n• Interés legítimo de Lexilingala (seguridad de la plataforma, mejora continua, lucha contra el fraude y los abusos).\n• Consentimiento, cuando sea necesario para funciones opcionales (por ejemplo una posible newsletter o cookies no esenciales si las añadimos en el futuro)."
       },
       "data": {
-        "title": "Données personnelles collectées",
+        "title": "Datos personales recogidos",
         "items": {
-          "account": "Données de compte: pseudonyme / nom d'usuario, adresse e-mail, mot de passe chiffré, roles (usuario, colaborador, admin), paramètres de idioma, dates de création et de mise à jour du compte.",
-          "usage": "Données d'usage: páginas consultées, recherches effectuées dans le diccionario, préférences d'affichage, ainsi que certaines informations techniques fournies par votre navigateur (type de navigateur, système d'exploitation, horodatages). Des journaux techniques (logs) peuvent contenir votre adresse IP tronquée ou pseudonymisée.",
-          "contributions": "Données de contribution: mots, verbes, expressions et autres contenus que vous proposez, ainsi que leurs métadonnées (fecha de soumission, statut de modération, historique des validations ou rejets).",
-          "technical": "Données techniques et cookies: jetons d'authentification (JWT) stockés dans des cookies sécurisés, identifiants de session, préférences (idioma, vue, filtres), informations liées à la sécurité (tentatives de connexion, blocage d'adresses IP en cas d'abus)."
+          "account": "Datos de cuenta: seudónimo / nombre de usuario, correo electrónico, contraseña cifrada, roles (usuario, colaborador, admin), ajustes de idioma, fechas de creación y actualización de la cuenta.",
+          "usage": "Datos de uso: páginas consultadas, búsquedas en el diccionario, preferencias de visualización y cierta información técnica del navegador (tipo de navegador, sistema operativo, marcas de tiempo). Los registros técnicos pueden contener una IP truncada o seudonimizada.",
+          "contributions": "Datos de contribución: palabras, verbos, expresiones y otros contenidos que propone, con metadatos (fecha de envío, estado de moderación, historial de validaciones o rechazos).",
+          "technical": "Datos técnicos y cookies: tokens de autenticación (JWT) en cookies seguras, identificadores de sesión, preferencias (idioma, vista, filtros), información de seguridad (intentos de acceso, bloqueo de IP en caso de abuso)."
         }
       },
       "retention": {
-        "title": "Durée de conservation des données",
-        "body": "Lexilingala applique des durées de conservation proportionnées aux finalités poursuivies:\n\n• Cuenta usuario: vos données de compte sont conservées tant que votre compte est actif. En cas d'inactivité prolongée ou de demande de suppression, certaines informations peuvent être archivées pendant une durée limitée (par ejemplo jusqu'à 3 ans) pour des raisons légales ou de preuve.\n• Contribuciones (mots, verbes, expressions): les contenus publiés peuvent être conservés de manière durable afin de préserver la cohérence du diccionario. En cas de retrait, les données peuvent être pseudonymisées ou anonymisées lorsque cela est possible.\n• Journaux techniques et sécurité: les journaux de connexion et de sécurité sont conservés pendant une durée limitée (généralement quelques mois) afin de détecter les incidents, prévenir les abus et améliorer la stabilité du service.\n• Cookies et jetons: le jeton d'accès (JWT) a une durée de vie courte (environ 15 minutes), tandis que le jeton de rafraîchissement peut être valable jusqu'à 14 jours. Au-delà, une nouvelle authentification vous sera demandée."
+        "title": "Plazos de conservación de los datos",
+        "body": "Lexilingala aplica plazos de conservación proporcionados a las finalidades perseguidas:\n\n• Cuenta de usuario: los datos de la cuenta se conservan mientras la cuenta esté activa. Tras inactividad prolongada o una solicitud de eliminación, cierta información puede archivarse durante un tiempo limitado (por ejemplo hasta 3 años) por motivos legales o de prueba.\n• Contribuciones (palabras, verbos, expresiones): los contenidos publicados pueden conservarse de forma duradera para preservar la coherencia del diccionario. En caso de retirada, los datos pueden seudonimizarse o anonimizarse cuando sea posible.\n• Registros técnicos y de seguridad: los registros de acceso y seguridad se conservan un tiempo limitado (generalmente unos meses) para detectar incidentes, prevenir abusos y mejorar la estabilidad.\n• Cookies y tokens: el token de acceso (JWT) tiene una vida corta (unos 15 minutos), mientras que el de actualización puede valer hasta 14 días. Después se pedirá una nueva autenticación."
       },
       "recipients": {
-        "title": "Destinataires et sous-traitants",
-        "body": "L'accès à vos données personnelles est limité aux seules personnes et organismes qui en ont besoin pour accomplir leurs missions:\n\n• L'éditeur et mainteneur de Lexilingala (Artful Batina Creative Studios / Cédric Batina), pour le développement, la maintenance, la sécurité et l'administration éditoriale de la plateforme.\n• L'hébergeur Infomaniak Network SA, pour la fourniture de l'infrastructure technique, des sauvegardes et des journaux d'accès.\n• Le cas échéant, certains prestataires spécialisés (par ejemplo, prestataire de paiement pour les contributions financières ou outils d'envoi d'e-mails), soumis à des obligations de confidentialité et de sécurité.\n\nLexilingala ne revend ni ne loue vos données personnelles. Les transmissions à des tiers se font uniquement dans le cadre des finalités décrites dans cette politique ou pour répondre à des obligations légales (requêtes d'une autorité compétente, décisions de justice, etc.)."
+        "title": "Destinatarios y encargados del tratamiento",
+        "body": "El acceso a sus datos personales se limita a las personas y organismos que los necesitan para sus misiones:\n\n• El editor y mantenedor de Lexilingala (Artful Batina Creative Studios / Cédric Batina), para desarrollo, mantenimiento, seguridad y administración editorial.\n• El alojador Infomaniak Network SA, para infraestructura técnica, copias de seguridad y registros de acceso.\n• En su caso, proveedores especializados (por ejemplo pagos o herramientas de correo), sujetos a obligaciones de confidencialidad y seguridad.\n\nLexilingala no vende ni alquila sus datos personales. Las transmisiones a terceros solo se realizan en el marco de las finalidades de esta política o para cumplir obligaciones legales (requerimientos de autoridad competente, resoluciones judiciales, etc.)."
       },
       "transfers": {
-        "title": "Transferts de données hors Union européenne",
-        "body": "Les données liées à Lexilingala sont principalement hébergées en Suisse, auprès d'Infomaniak Network SA. La Suisse bénéficie d'une décision d'adéquation de la Commission européenne, ce qui signifie qu'elle offre un niveau de protection des données personnelles équivalent à celui de l'Union européenne.\n\nSi certains prestataires techniques (par ejemplo, services de paiement ou d'e-mailing) sont situés en dehors de l'Union européenne ou de pays reconnus comme adéquats, Lexilingala veille à ce que des garanties appropriées soient mises en place (clauses contractuelles types, encadrement contractuel renforcé, mesures techniques complémentaires) afin de protéger vos données."
+        "title": "Transferencias de datos fuera de la Unión Europea",
+        "body": "Los datos relacionados con Lexilingala se alojan principalmente en Suiza, en Infomaniak Network SA. Suiza se beneficia de una decisión de adecuación de la Comisión Europea, por lo que ofrece un nivel de protección equivalente al de la Unión Europea.\n\nSi algunos proveedores técnicos (por ejemplo pagos o correo) están fuera de la UE o de países adecuados, Lexilingala garantiza salvaguardas apropiadas (cláusulas contractuales tipo, marco contractual reforzado, medidas técnicas complementarias) para proteger sus datos."
       },
       "security": {
-        "title": "Mesures de sécurité",
-        "body": "Lexilingala met en œuvre des mesures techniques et organisationnelles raisonnables pour protéger vos données contre la perte, l'accès no autorisé, la divulgation ou la destruction:\n\n• Communication chiffrée entre votre navigateur et le site (HTTPS / TLS).\n• Stockage des mots de passe sous forme hachée et no en clair.\n• Gestion de roles (usuario, colaborador, administrador) pour limiter l'accès aux données sensibles.\n• Journalisation des événements techniques importants (erreurs, connexions, actions sensibles) pour détecter les anomalies.\n• Mises à jour régulières des composants techniques utilisés par la plateforme.\n\nNinguna mesure n'offrant une sécurité absolue, nous vous recommandons également d'utiliser un mot de passe robuste et de ne pas le réutiliser sur d'autres sites."
+        "title": "Medidas de seguridad",
+        "body": "Lexilingala aplica medidas técnicas y organizativas razonables para proteger sus datos frente a pérdida, acceso no autorizado, divulgación o destrucción:\n\n• Comunicación cifrada entre el navegador y el sitio (HTTPS / TLS).\n• Contraseñas almacenadas con hash, nunca en claro.\n• Gestión de roles (usuario, colaborador, administrador) para limitar el acceso a datos sensibles.\n• Registro de eventos técnicos importantes (errores, accesos, acciones sensibles) para detectar anomalías.\n• Actualizaciones regulares de los componentes técnicos de la plataforma.\n\nNinguna medida ofrece seguridad absoluta; también le recomendamos una contraseña robusta y no reutilizarla en otros sitios."
       },
       "cookies": {
-        "title": "Cookies, JWT et autres traceurs",
-        "body": "Lexilingala utilise principalement des cookies et des jetons (JWT) strictement nécessaires au fonctionnement du site et à la sécurité des comptes:\n\n• Cookies d'authentification: lors de votre connexion, un jeton d'accès (JWT) est stocké dans un cookie HTTPOnly et sécurisé, valable environ 15 minutes, permettant de vérifier que vous êtes bien connecté.\n• Cookie de rafraîchissement: un jeton de rafraîchissement, également stocké dans un cookie sécurisé, peut prolonger votre session jusqu'à 14 jours pour éviter de ressaisir trop fréquemment vos identifiants.\n• Cookies de préférences: certains cookies peuvent mémoriser vos choix (idioma d'interface, options d'affichage) afin d'améliorer votre confort d'utilisation.\n\nNinguno cookie publicitaire n'est utilisé. Si des outils de mesure d'audience ou d'analyse sont ajoutés à l'avenir, cette section sera mise à jour pour détailler leur fonctionnement et vous permettrait, le cas échéant, de les accepter ou de les rechazar."
+        "title": "Cookies, JWT y otros rastreadores",
+        "body": "Lexilingala utiliza principalmente cookies y tokens (JWT) estrictamente necesarios para el funcionamiento del sitio y la seguridad de las cuentas:\n\n• Cookies de autenticación: al iniciar sesión, un token de acceso (JWT) se almacena en una cookie HTTPOnly segura, válida unos 15 minutos, para verificar que está conectado.\n• Cookie de actualización: un token de actualización, también en cookie segura, puede prolongar la sesión hasta 14 días para no introducir credenciales con demasiada frecuencia.\n• Cookies de preferencias: algunas cookies pueden recordar sus elecciones (idioma de la interfaz, opciones de visualización).\n\nNo se usan cookies publicitarias. Si en el futuro se añaden herramientas de medición o análisis, esta sección se actualizará para describirlas y, en su caso, permitir aceptarlas o rechazarlas."
       },
       "rights": {
-        "title": "Vos droits sur vos données (RGPD)",
-        "body": "Conformément au RGPD et à la loi Informatique et Libertés, vous disposez notamment des droits siguientes:\n\n• Droit d'accès: obtenir la confirmation qu'un traitement de données vous concernant est effectué et en recevoir une copie.\n• Droit de rectification: demander la correction de données inexactes ou incomplètes (par ejemplo, votre pseudonyme ou votre adresse e-mail).\n• Droit à l'effacement: demander la suppression de certaines données vous concernant, dans les limites prévues par la loi (par ejemplo, suppression de votre compte).\n• Droit d'opposition: vous opposer, pour des motifs légitimes, à certains traitements fondés sur l'intérêt légitime.\n• Droit à la limitation du traitement: demander la suspension temporaire de certains traitements lorsque vous contestez l'exactitude des données ou la licéité du traitement.\n• Droit à la portabilité: recevoir, lorsque cela est applicable, les données que vous avez fournies dans un format structuré, couramment utilisé et lisible par machine.\n\nCertaines contributions publiques (mots, verbes, expressions) peuvent être conservées sous une forme pseudonymisée ou anonymisée afin de préserver la cohérence éditoriale du diccionario todo en respectant vos droits."
+        "title": "Sus derechos sobre los datos (RGPD)",
+        "body": "Conforme al RGPD y a la ley francesa de protección de datos, dispone en particular de los siguientes derechos:\n\n• Derecho de acceso: obtener confirmación de que se trata un dato que le concierne y recibir una copia.\n• Derecho de rectificación: pedir la corrección de datos inexactos o incompletos (por ejemplo seudónimo o correo).\n• Derecho de supresión: pedir la eliminación de ciertos datos, dentro de los límites legales (por ejemplo eliminar la cuenta).\n• Derecho de oposición: oponerse, por motivos legítimos, a ciertos tratamientos basados en el interés legítimo.\n• Derecho de limitación: pedir la suspensión temporal de ciertos tratamientos cuando impugne la exactitud o la licitud.\n• Derecho a la portabilidad: cuando proceda, recibir los datos que haya facilitado en un formato estructurado, de uso común y lectura mecánica.\n\nAlgunas contribuciones públicas (palabras, verbos, expresiones) pueden conservarse de forma seudonimizada o anonimizada para preservar la coherencia editorial del diccionario respetando sus derechos."
       },
       "contact": {
-        "title": "Exercer vos droits ou poser une question",
-        "body": "Pour toute question relative à vos données personnelles, ou pour exercer vos droits (accès, rectification, suppression, opposition, etc.), vous pouvez nous contacter à l'adresse siguiente: contact (at) lexikongo.fr.\n\nAfin de faciliter le traitement de votre demande, nous vous invitons à préciser les éléments siguientes:\n• L'adresse e-mail utilisée sur Lexilingala.\n• Le ou les droits que vous souhaitez exercer.\n\nNous pouvons être amenés à vous demander des informations complémentaires pour vérifier votre identité. Une réponse vous sera apportée dans un délai indicatif d'un mois. Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez déposer une réclamation auprès de l'autorité de contrôle compétente: la CNIL (cnil.fr) en France."
+        "title": "Ejercer sus derechos o formular una pregunta",
+        "body": "Para cualquier pregunta sobre sus datos personales, o para ejercer sus derechos (acceso, rectificación, supresión, oposición, etc.), contáctenos en: contact (at) lexilingala.fr.\n\nPara facilitar la solicitud, indique:\n• La dirección de correo usada en Lexilingala.\n• El derecho o derechos que desea ejercer.\n\nPodemos pedirle información adicional para verificar su identidad. Se responderá en un plazo indicativo de un mes. Si, tras contactarnos, estima que sus derechos no se respetan, puede presentar una reclamación ante la autoridad de control competente: la CNIL (cnil.fr) en Francia."
       },
       "law": {
-        "title": "Loi applicable et juridiction compétente",
-        "body": "La présente politique de confidentialité est soumise au droit français et au RGPD. En cas de difficulté persistante relative à la protection de vos données personnelles et après démarche auprès de Lexilingala et, le cas échéant, de la CNIL, les tribunaux français seront seuls compétents. À titre indicatif, le tribunal matériellement et territorialement compétent est celui de Bordeaux, compte tenu de l'établissement du responsable du traitement à Gradignan (France)."
+        "title": "Ley aplicable y jurisdicción competente",
+        "body": "La presente política de privacidad se rige por el derecho francés y el RGPD. En caso de dificultad persistente relativa a la protección de datos personales, tras contactar a Lexilingala y, en su caso, a la CNIL, serán competentes únicamente los tribunales franceses. A título indicativo, el tribunal material y territorialmente competente es el de Burdeos, dada la sede del responsable en Gradignan (Francia)."
       },
       "update": {
-        "title": "Mises à jour de cette politique",
-        "body": "La présente politique de confidentialité peut être amenée à évoluer pour refléter les développements du service Lexilingala, l'évolution de la réglementation ou la mise en place de nouvelles fonctionnalités (par ejemplo, de nouveaux modes de contribution ou de nouveaux partenariats).\n\nNous vous invitons à la consulter régulièrement. En cas de modification importante, une information pourra être affichée de manière visible sur le site. Fecha de dernière mise à jour: 8 décembre 2025."
+        "title": "Actualizaciones de esta política",
+        "body": "La presente política de privacidad puede evolucionar para reflejar desarrollos de Lexilingala, cambios normativos o nuevas funciones (por ejemplo nuevos modos de contribución o asociaciones).\n\nLe invitamos a consultarla con regularidad. En caso de cambio importante, podrá mostrarse un aviso visible en el sitio. Última actualización: 3 de agosto de 2026."
       }
     }
   },
   "faq": {
     "page": {
-      "eyebrow": "Ayuda · Preguntas frecuentes",
-      "title": "Questions fréquentes",
-      "subtitle": "Comprenez en un coup d'œil comment fonctionne Lexilingala: comptes, roles, contributions, modération et confidentialité.",
-      "meta": "Lexilingala est un diccionario collaboratif dédié au Lingala: voici comment l'utiliser sereinement.",
-      "primaryCta": "Buscar un mot ou un verbe",
-      "secondaryCta": "Découvrir l'espace colaborador"
+      "eyebrow": "Ayuda · FAQ",
+      "title": "Preguntas frecuentes",
+      "subtitle": "Cómo funciona Lexilingala: cuentas, roles, contribuciones, moderación y privacidad.",
+      "meta": "Lexilingala es un diccionario colaborativo dedicado al Lingala: así puedes usarlo con confianza.",
+      "primaryCta": "Buscar una palabra o un verbo",
+      "secondaryCta": "Descubrir el espacio de colaboradores"
     },
     "meta": {
-      "title": "Preguntas frecuentes Lexilingala – Questions fréquentes",
-      "description": "Todo savoir sur Lexilingala: comptes, roles, contributions, validation des mots et verbes, confidentialité et prochaines évolutions."
+      "title": "FAQ Lexilingala – Preguntas frecuentes",
+      "description": "Todo sobre Lexilingala: cuentas, roles, contribuciones, validación de palabras y verbos, privacidad y próximas novedades."
     },
     "sections": {
       "general": {
-        "title": "Général",
-        "description": "Les bases pour comprendre ce qu'est Lexilingala et à quoi sert la plateforme.",
+        "title": "General",
+        "description": "Lo básico para entender qué es Lexilingala y para qué sirve la plataforma.",
         "items": {
           "whatIsLexikongo": {
-            "q": "Qu'est-ce que Lexilingala ?",
-            "a": "Lexilingala est un diccionario collaboratif dédié à la idioma Lingala, avec des traducciones en français et en anglais, et une phonétique simplifiée pour faciliter l'apprentissage."
+            "q": "¿Qué es Lexilingala?",
+            "a": "Lexilingala es un diccionario colaborativo dedicado a la lengua Lingala, con traducciones al francés y al inglés, y una fonética simplificada para facilitar el aprendizaje."
           },
           "whichLanguages": {
-            "q": "Quelles idiomas sont prises en charge ?",
-            "a": "Hoy, Lexilingala se concentre sur le Lingala avec des traducciones vers le français et l'anglais. D'autres idiomas pourront être ajoutées progressivement."
+            "q": "¿Qué idiomas están admitidos?",
+            "a": "Hoy Lexilingala se centra en el Lingala con traducciones al francés y al inglés. Otros idiomas podrán añadirse progresivamente."
           },
           "whoIsItFor": {
-            "q": "À qui s'adresse Lexilingala ?",
-            "a": "Lexilingala s'adresse aux apprenants, aux locuteurs natifs, aux enseignants, aux chercheurs et à toute personne curieuse de découvrir la idioma Lingala."
+            "q": "¿A quién va dirigido Lexilingala?",
+            "a": "A aprendices, hablantes nativos, docentes, investigadores y a cualquiera que quiera descubrir la lengua Lingala."
           },
           "isItFree": {
-            "q": "L'utilisation de Lexilingala est-elle gratuite ?",
-            "a": "La consultation du lexique et la création d'un compte usuario sont actuellement gratuites. Vous pouvez soutenir le projet via les contributions et dons si vous le souhaitez."
+            "q": "¿El uso de Lexilingala es gratuito?",
+            "a": "Consultar el léxico y crear una cuenta de usuario son actualmente gratuitos. Puede apoyar el proyecto con contribuciones o donaciones si lo desea."
           }
         }
       },
       "accounts": {
-        "title": "Cuentas & roles",
-        "description": "Comprendre la différence entre usuario, colaborador et administrador.",
+        "title": "Cuentas y roles",
+        "description": "Entender la diferencia entre usuario, colaborador y administrador.",
         "items": {
           "roles": {
-            "q": "Quels sont les roles disponibles sur Lexilingala ?",
+            "q": "¿Qué roles hay en Lexilingala?",
             "a": {
-              "user": "• Usuario: peut consulter les mots, verbes et fiches publiques.",
-              "contributor": "• Colaborador: peut proposer de nouveaux mots et verbes qui seront validés par un administrador.",
-              "admin": "• Administrador: gère les soumissions, valide ou rejette les contenus et supervise la plateforme."
+              "user": "• Usuario: puede consultar palabras, verbos y fichas públicas.",
+              "contributor": "• Colaborador: puede proponer nuevas palabras y verbos que validará un administrador.",
+              "admin": "• Administrador: gestiona las propuestas, aprueba o rechaza contenidos y supervisa la plataforma."
             }
           },
           "needAccount": {
-            "q": "Ai-je besoin d'un compte pour utiliser Lexilingala ?",
-            "a": "Vous pouvez consulter le diccionario sans compte. En revanche, un compte est nécessaire pour proposer de nouveaux mots, verbes ou suivre vos soumissions."
+            "q": "¿Necesito una cuenta para usar Lexilingala?",
+            "a": "Puede consultar el diccionario sin cuenta. Se necesita una cuenta para proponer nuevas palabras o verbos y seguir sus envíos."
           },
           "becomeContributor": {
-            "q": "Comment devenir colaborador ou contributrice ?",
-            "a": "Créez un compte, puis signalez votre intérêt pour contribuer. Selon les besoins du projet, un administrador pourra vous attribuer le rol de colaborador."
+            "q": "¿Cómo convertirme en colaborador o colaboradora?",
+            "a": "Cree una cuenta e indique su interés por contribuir. Un administrador podrá asignarle el rol de colaborador según las necesidades del proyecto."
           },
           "emailVerification": {
-            "q": "Pourquoi dois-je vérifier mon adresse e-mail ?",
-            "a": "La vérification d'e-mail permet de sécuriser votre compte et de limiter les abus. Elle est utilisée uniquement pour l'authentification et la sécurité."
+            "q": "¿Por qué debo verificar mi correo electrónico?",
+            "a": "La verificación de correo protege su cuenta y limita abusos. Se usa solo para autenticación y seguridad."
           }
         }
       },

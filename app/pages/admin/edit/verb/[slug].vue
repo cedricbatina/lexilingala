@@ -34,9 +34,9 @@
       </header>
 
       <form class="admin-edit-form" @submit.prevent="onSubmit">
-        <!-- Données en kikongo -->
+        <!-- Données en Lingala -->
         <fieldset class="admin-edit-fieldset">
-          <legend>{{ t('details.common.kikongoData') || 'Données en kikongo' }}</legend>
+          <legend>{{ t('details.common.kikongoData') || 'Données en Lingala' }}</legend>
 
           <div class="admin-edit-row">
             <label for="name">
@@ -208,7 +208,7 @@ const success = ref('');
 const isDeleteModalOpen = ref(false);
 
 const fallbackSubtitle =
-  "Fiche détaillée d’un verbe en kikongo avec sa phonétique, sa racine et ses traductions.";
+  "Fiche détaillée d’un verbe en Lingala avec sa phonétique, sa racine et ses traductions.";
 
 const heroTitle = computed(() => {
   if (!details.value?.name) {
@@ -226,10 +226,10 @@ const deleteDescription = computed(
 useSeoMeta({
   title: () =>
     details.value?.name
-      ? `Admin · Éditer le verbe « ku ${details.value.name} » – Lexikongo`
-      : 'Admin · Éditer un verbe – Lexikongo',
+      ? `Admin · Éditer le verbe « ku ${details.value.name} » – Lexilingala`
+      : 'Admin · Éditer un verbe – Lexilingala',
   description: () =>
-    'Tableau de bord admin · édition d’un verbe en kikongo (infinitif, phonétique, racine, traductions).',
+    'Tableau de bord admin · édition d’un verbe en Lingala (infinitif, phonétique, racine, traductions).',
 });
 
 const loadDetails = async () => {

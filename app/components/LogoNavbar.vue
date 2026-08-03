@@ -1,12 +1,16 @@
 <template>
   <img
-    src="/images/lexikongo_true@3x.webp"
-    alt="logo du site"
-    style="width: 70%"
+    src="/images/lexilingala_wordmark.png"
+    alt="Lexilingala"
+    class="logo-navbar__image"
   />
 </template>
 <style scoped>
-img {
-  margin: 3px;
+.logo-navbar__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
 }
 </style>

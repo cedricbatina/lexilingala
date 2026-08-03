@@ -226,7 +226,7 @@
 
         <p class="bank__hint">
           {{ t('contribute.bank.afterTransfer') }}
-          <a href="mailto:info@lexikongo.fr">info@lexikongo.fr</a>
+          <a href="mailto:info@lexilingala.fr">info@lexilingala.fr</a>
         </p>
       </section>
 

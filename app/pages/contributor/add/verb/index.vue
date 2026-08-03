@@ -60,10 +60,10 @@
         class="lk-contrib-form"
         @submit.prevent="onSubmit"
       >
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="lk-contrib-fieldset">
           <legend class="lk-contrib-legend">
-            {{ t('contributor.addVerb.sections.kikongo') }}
+            {{ t('contributor.addVerb.sections.Lingala') }}
           </legend>
 
           <!-- Infinitif (sans "ku") -->

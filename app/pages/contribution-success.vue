@@ -3,7 +3,7 @@
     <h1>Merci pour votre soutien !</h1>
     <p>
       Votre contribution est précieuse pour préserver et promouvoir la langue
-      Kikongo.
+      Lingala.
     </p>
     <NuxtLink to="/" class="btn btn-primary mt-4">Retour à l'accueil</NuxtLink>
   </div>

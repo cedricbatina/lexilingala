@@ -29,7 +29,7 @@
 
           <section
             class="lk-dev-stack"
-            aria-label="Stack technique de Lexikongo"
+            aria-label="Stack technique de Lexilingala"
           >
             <h2 class="lk-dev-stack__title">
               <i class="fas fa-layer-group" aria-hidden="true"></i>
@@ -61,10 +61,10 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Lexikongo est une application Nuxt (SSR) conçue pour promouvoir et
-        préserver la langue Kikongo, avec des fonctionnalités collaboratives
+        Lexilingala est une application Nuxt (SSR) conçue pour promouvoir et
+        préserver la langue Lingala, avec des fonctionnalités collaboratives
         permettant aux utilisateurs de soumettre, valider et consulter des mots
-        et verbes en Kikongo, avec des traductions en français et anglais.
+        et verbes en Lingala, avec des traductions en français et anglais.
       </p>
       <p class="lk-doc-paragraph">
         L’application est construite pour être évolutive : ajout de nouvelles
@@ -88,7 +88,7 @@
           Architecture de la base de données (MySQL)
         </h2>
         <p class="lk-doc-section__subtitle">
-          Vue d’ensemble des principales tables utilisées par Lexikongo.
+          Vue d’ensemble des principales tables utilisées par Lexilingala.
         </p>
       </header>
 
@@ -203,7 +203,7 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Lexikongo s’appuie sur des rôles explicites pour contrôler l’accès aux
+        Lexilingala s’appuie sur des rôles explicites pour contrôler l’accès aux
         fonctionnalités critiques (modération, admin, etc.) :
       </p>
 
@@ -411,7 +411,7 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Lexikongo utilise la toolchain standard Nuxt (Vite). Quelques commandes
+        Lexilingala utilise la toolchain standard Nuxt (Vite). Quelques commandes
         utiles :
       </p>
 
@@ -445,7 +445,7 @@
       </header>
 
       <p class="lk-doc-paragraph">
-        Pour collaborer proprement sur Lexikongo, un workflow Git classique est
+        Pour collaborer proprement sur Lexilingala, un workflow Git classique est
         recommandé :
       </p>
 
@@ -490,26 +490,26 @@ const secondaryCta = computed(() => ({
 
 const seoTitle =
   t('docDevs.meta.title') ||
-  'Documentation développeurs – Lexikongo (Nuxt, MySQL, API, rôles)';
+  'Documentation développeurs – Lexilingala (Nuxt, MySQL, API, rôles)';
 const seoDescription =
   t('docDevs.meta.description') ||
-  "Guide technique pour contribuer au développement de Lexikongo : architecture Nuxt, schéma MySQL, API Nitro, rôles et flux de validation.";
+  "Guide technique pour contribuer au développement de Lexilingala : architecture Nuxt, schéma MySQL, API Nitro, rôles et flux de validation.";
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: 'Documentation pour les développeurs – Lexikongo',
+  headline: 'Documentation pour les développeurs – Lexilingala',
   description: seoDescription,
   inLanguage: 'fr',
   author: {
     '@type': 'Organization',
-    name: 'Lexikongo',
+    name: 'Lexilingala',
   },
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
+    name: 'Lexilingala',
   },
-  url: 'https://www.lexikongo.fr/documentation/for-devs',
+  url: 'https://lexilingala.vercel.app/documentation/for-devs',
 };
 
 useHead({
@@ -519,14 +519,14 @@ useHead({
     {
       name: 'keywords',
       content:
-        'Lexikongo, développeur, Nuxt, MySQL, JWT, API, dictionnaire Kikongo',
+        'Lexilingala, développeur, Nuxt, MySQL, JWT, API, dictionnaire Lingala',
     },
     { name: 'robots', content: 'index, follow' },
     { property: 'og:title', content: seoTitle },
     { property: 'og:description', content: seoDescription },
     {
       property: 'og:url',
-      content: 'https://www.lexikongo.fr/documentation/for-devs',
+      content: 'https://lexilingala.vercel.app/documentation/for-devs',
     },
     { property: 'og:type', content: 'article' },
   ],

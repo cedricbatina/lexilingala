@@ -31,7 +31,7 @@
     <!-- Section principale en 2 colonnes -->
     <section
       class="lk-page__section lk-page__section--contribute-grid"
-      aria-label="Soutenir Lexikongo"
+      aria-label="Soutenir Lexilingala"
     >
       <div class="contribute-grid">
         <!-- Colonne gauche : autres façons de soutenir -->
@@ -82,7 +82,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="contribute-share__btn contribute-share__btn--facebook"
-                  aria-label="Partager Lexikongo sur Facebook"
+                  aria-label="Partager Lexilingala sur Facebook"
                 >
                   <i class="fab fa-facebook-f" aria-hidden="true"></i>
                 </a>
@@ -91,7 +91,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="contribute-share__btn contribute-share__btn--twitter"
-                  aria-label="Partager Lexikongo sur X (Twitter)"
+                  aria-label="Partager Lexilingala sur X (Twitter)"
                 >
                   <i class="fab fa-twitter" aria-hidden="true"></i>
                 </a>
@@ -100,7 +100,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="contribute-share__btn contribute-share__btn--linkedin"
-                  aria-label="Partager Lexikongo sur LinkedIn"
+                  aria-label="Partager Lexilingala sur LinkedIn"
                 >
                   <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                 </a>
@@ -162,15 +162,15 @@ import PaymentForm from '@/components/PaymentForm.vue';
 const { t } = useI18n();
 const config = useRuntimeConfig();
 
-const siteUrl = config.public.siteUrl || 'https://www.lexikongo.fr';
+const siteUrl = config.public.siteUrl || 'https://lexilingala.vercel.app';
 const pageUrl = `${siteUrl}/contribute`;
 
 // ⚡ SEO
 const seoTitle =
-  t('contribute.meta.title') || 'Soutenez Lexikongo | Contributions';
+  t('contribute.meta.title') || 'Soutenez Lexilingala | Contributions';
 const seoDescription =
   t('contribute.meta.description') ||
-  "Apportez votre soutien à Lexikongo pour préserver et valoriser la langue Kikongo (dictionnaire Kikongo – Français/Anglais & phonétique).";
+  "Apportez votre soutien à Lexilingala pour préserver et valoriser la langue Lingala (dictionnaire Lingala – Français/Anglais & phonétique).";
 
 useSeoMeta({
   title: seoTitle,
@@ -179,7 +179,7 @@ useSeoMeta({
   ogDescription: seoDescription,
   ogType: 'website',
   ogUrl: pageUrl,
-  ogSiteName: config.public.siteName || 'Lexikongo',
+  ogSiteName: config.public.siteName || 'Lexilingala',
   ogImage: `${siteUrl}/images/contribute-banner.webp`,
   twitterCard: 'summary_large_image',
   twitterTitle: seoTitle,
@@ -190,7 +190,7 @@ useSeoMeta({
 // 🔗 Liens de partage
 const encodedUrl = encodeURIComponent(pageUrl);
 const encodedTitle = encodeURIComponent(
-  'Lexikongo — Dictionnaire Kikongo · FR/EN & phonétique'
+  'Lexilingala — Dictionnaire Lingala · FR/EN & phonétique'
 );
 
 const shareFacebook = computed(
@@ -240,7 +240,7 @@ useHead({
         inLanguage: 'fr',
         publisher: {
           '@type': 'Organization',
-          name: config.public.siteName || 'Lexikongo',
+          name: config.public.siteName || 'Lexilingala',
           url: siteUrl,
         },
       }),

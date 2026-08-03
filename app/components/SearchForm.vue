@@ -28,7 +28,7 @@
         aria-label="Sélection de la langue"
         @change="submitSearch"
       >
-        <option value="kikongo">Kikongo</option>
+        <option value="kikongo">Lingala</option>
         <option value="fr">Français</option>
         <option value="en">Anglais</option>
       </select>
@@ -55,7 +55,7 @@
 import { ref, computed } from "vue";
 
 const searchQuery = ref(""); // Champ de recherche
-const selectedLanguage = ref("kikongo"); // Langue par défaut : Kikongo
+const selectedLanguage = ref("kikongo"); // Clé API historique ; libellé affiché : Lingala
 
 const emit = defineEmits(["search"]);
 
@@ -82,7 +82,7 @@ const submitSearch = () => {
 // Fonction pour réinitialiser le formulaire
 const clearForm = () => {
   searchQuery.value = ""; // Vide le champ de recherche
-  selectedLanguage.value = "kikongo"; // Remet la langue par défaut
+  selectedLanguage.value = "kikongo"; // Remet la langue Lingala par défaut
   submitSearch(); // Relance une recherche avec le formulaire vide
 };
 
@@ -90,7 +90,7 @@ const clearForm = () => {
 const languageLabel = computed(() => {
   switch (selectedLanguage.value) {
     case "kikongo":
-      return "Kikongo";
+      return "Lingala";
     case "fr":
       return "Français";
     case "en":

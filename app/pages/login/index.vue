@@ -5,18 +5,18 @@
   >
     <LkPageHero
       id="login-hero-title"
-      :eyebrow="tt('auth.login.kicker', 'Lexikongo · Espace membre')"
-      :title="tt('auth.login.pageTitle', 'Connexion à votre compte Lexikongo')"
+      :eyebrow="tt('auth.login.kicker', 'Lexilingala · Espace membre')"
+      :title="tt('auth.login.pageTitle', 'Connexion à votre compte Lexilingala')"
       :description="
         tt(
           'auth.login.heroDescription',
-          'Connectez-vous pour proposer des mots, verbes et expressions en kikongo, suivre vos contributions et retrouver vos favoris.'
+          'Connectez-vous pour proposer des mots, verbes et expressions en Lingala, suivre vos contributions et retrouver vos favoris.'
         )
       "
       :side-aria-label="
         tt(
           'auth.login.sideAria',
-          'Formulaire de connexion et accès à votre espace Lexikongo'
+          'Formulaire de connexion et accès à votre espace Lexilingala'
         )
       "
     >
@@ -46,7 +46,7 @@
             {{
               tt(
                 'auth.login.metaSecurity',
-                'Votre adresse e-mail sert uniquement à la gestion de votre compte et à l’activation de votre profil Lexikongo.'
+                'Votre adresse e-mail sert uniquement à la gestion de votre compte et à l’activation de votre profil Lexilingala.'
               )
             }}
           </span>
@@ -60,7 +60,7 @@
               id="auth-side-login-title"
               class="auth-side__title"
             >
-              {{ tt('auth.login.sideTitle', 'Retrouvez votre espace Lexikongo') }}
+              {{ tt('auth.login.sideTitle', 'Retrouvez votre espace Lexilingala') }}
             </h2>
             <ul class="auth-side__list">
               <li>
@@ -69,7 +69,7 @@
                   {{
                     tt(
                       'auth.login.sideBenefit1',
-                      'Poursuivez vos contributions au dictionnaire kikongo.'
+                      'Poursuivez vos contributions au dictionnaire Lingala.'
                     )
                   }}
                 </span>
@@ -108,7 +108,7 @@
           <!-- Formulaire de connexion (composant Login.vue) -->
           <section
             class="auth-side__form-wrapper"
-            aria-label="Formulaire de connexion à Lexikongo"
+            aria-label="Formulaire de connexion à Lexilingala"
           >
             <Login />
           </section>
@@ -133,10 +133,10 @@ const tt = (key, fallback) => {
 };
 
 // SEO : titre + description i18n avec fallback FR
-const seoTitle = tt('auth.login.meta.title', 'Connexion à Lexikongo');
+const seoTitle = tt('auth.login.meta.title', 'Connexion à Lexilingala');
 const seoDescription = tt(
   'auth.login.meta.description',
-  "Connectez-vous à votre compte Lexikongo pour contribuer au dictionnaire kikongo et accéder à votre espace personnel."
+  "Connectez-vous à votre compte Lexilingala pour contribuer au dictionnaire Lingala et accéder à votre espace personnel."
 );
 
 // Balises meta / Open Graph
@@ -146,8 +146,8 @@ useSeoMeta({
   ogTitle: seoTitle,
   ogDescription: seoDescription,
   ogType: 'website',
-  ogUrl: 'https://www.lexikongo.fr/login',
-  ogSiteName: 'Lexikongo',
+  ogUrl: 'https://lexilingala.vercel.app/login',
+  ogSiteName: 'Lexilingala',
   // Page de login → en général on ne l’indexe pas
   robots: 'noindex, nofollow, noimageindex',
 });
@@ -158,12 +158,12 @@ const jsonLd = {
   '@type': 'WebPage',
   name: seoTitle,
   description: seoDescription,
-  url: 'https://www.lexikongo.fr/login',
+  url: 'https://lexilingala.vercel.app/login',
   inLanguage: 'fr',
   isPartOf: {
     '@type': 'WebSite',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
   },
 };
 

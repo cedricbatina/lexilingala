@@ -219,10 +219,10 @@
         class="lk-contrib-form"
         @submit.prevent="onSubmit"
       >
-        <!-- Bloc Kikongo -->
+        <!-- Bloc Lingala -->
         <fieldset class="lk-contrib-fieldset">
           <legend class="lk-contrib-legend">
-            {{ t('contributor.addVerb.sections.kikongo') || 'Forme en kikongo' }}
+            {{ t('contributor.addVerb.sections.Lingala') || 'Forme en Lingala' }}
           </legend>
 
           <!-- Infinitif -->
@@ -726,7 +726,7 @@ useSeoMeta({
   title: () =>
     t('admin.editPendingVerb.meta.title')
     || t('contributor.editPendingVerb.meta.title')
-    || 'Admin · Modifier un verbe proposé – Lexikongo',
+    || 'Admin · Modifier un verbe proposé – Lexilingala',
   description: () =>
     t('admin.editPendingVerb.meta.description')
     || t('contributor.editPendingVerb.meta.description')

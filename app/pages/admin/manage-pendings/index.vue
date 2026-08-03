@@ -563,10 +563,10 @@ const typeOptions = [
 useSeoMeta({
   title: () =>
     t('admin.managePendings.meta.title')
-    || 'Admin · Soumissions en attente – Lexikongo',
+    || 'Admin · Soumissions en attente – Lexilingala',
   description: () =>
     t('admin.managePendings.meta.description')
-    || 'Administration des soumissions de mots et verbes en kikongo (filtrage, recherche, accès aux fiches d’édition).',
+    || 'Administration des soumissions de mots et verbes en Lingala (filtrage, recherche, accès aux fiches d’édition).',
 });
 
 // Construction des paramètres pour coller à l’API /api/admin/manage-pendings

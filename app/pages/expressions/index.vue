@@ -117,10 +117,10 @@ const { t } = useI18n();
 // SEO basé sur i18n, avec fallback FR si jamais la clé manque
 const seoTitle =
   t('expressions.meta.title') ||
-  'Lexikongo – Liste des expressions en Kikongo';
+  'Lexilingala – Liste des expressions en Lingala';
 const seoDescription =
   t('expressions.meta.description') ||
-  'Découvrez la liste complète des expressions, mots et verbes en Kikongo avec leurs significations en français et en anglais.';
+  'Découvrez la liste complète des expressions, mots et verbes en Lingala avec leurs significations en français et en anglais.';
 
 // Balises meta classiques / Open Graph / Twitter
 useSeoMeta({
@@ -129,37 +129,37 @@ useSeoMeta({
   ogTitle: seoTitle,
   ogDescription: seoDescription,
   ogType: 'website',
-  ogUrl: 'https://www.lexikongo.fr/expressions',
-  ogSiteName: 'Lexikongo',
+  ogUrl: 'https://lexilingala.vercel.app/expressions',
+  ogSiteName: 'Lexilingala',
 });
 
 // JSON-LD + canonical
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Liste des expressions en Kikongo | Lexikongo',
+  name: 'Liste des expressions en Lingala | Lexilingala',
   description:
-    'Découvrez la liste complète des expressions, mots et verbes en Kikongo avec leurs significations en français et en anglais.',
-  url: 'https://www.lexikongo.fr/expressions',
-  image: 'https://www.lexikongo.fr/images/lexikongo_logo@2x.png',
+    'Découvrez la liste complète des expressions, mots et verbes en Lingala avec leurs significations en français et en anglais.',
+  url: 'https://lexilingala.vercel.app/expressions',
+  image: 'https://lexilingala.vercel.app/images/Lexilingala_logo@2x.png',
   inLanguage: 'fr',
   publisher: {
     '@type': 'Organization',
-    name: 'Lexikongo',
-    url: 'https://www.lexikongo.fr',
+    name: 'Lexilingala',
+    url: 'https://lexilingala.vercel.app',
     logo: {
       '@type': 'ImageObject',
-      url: 'https://www.lexikongo.fr/images/logo.webp',
+      url: 'https://lexilingala.vercel.app/images/logo.webp',
       width: 200,
       height: 200,
     },
   },
   about: {
     '@type': 'Thing',
-    name: 'Kikongo Language',
+    name: 'Lingala Language',
     sameAs: [
-      'https://en.wikipedia.org/wiki/Kikongo',
-      'https://fr.wikipedia.org/wiki/Kikongo',
+      'https://en.wikipedia.org/wiki/Lingala',
+      'https://fr.wikipedia.org/wiki/Lingala',
     ],
   },
 };
@@ -168,7 +168,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: 'https://www.lexikongo.fr/expressions',
+      href: 'https://lexilingala.vercel.app/expressions',
     },
   ],
   script: [
